@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T00:30:12.229Z",
+  "last_updated": "2026-11-29T01:00:13.260Z",
   "period_start": "2026-11-22",
   "period_end": "2026-11-29",
   "by_vin": {
@@ -15,7 +15,7 @@
     "4S4BSAKCXJ3314086": {
       "srp_views": 195,
       "vdp_views": 17,
-      "leads_email": 2,
+      "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 1,
@@ -87,7 +87,7 @@
     "WAUGFAFC8GN006353": {
       "srp_views": 378,
       "vdp_views": 58,
-      "leads_email": 1,
+      "leads_email": 0,
       "leads_phone": 1,
       "leads_chat": 0,
       "website_clicks": 0,
@@ -108,7 +108,7 @@
       "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
-      "website_clicks": 5,
+      "website_clicks": 0,
       "map_clicks": 0
     },
     "KNALN4D73F5184873": {
@@ -123,11 +123,11 @@
     "5XYZUDLB3FG235494": {
       "srp_views": 255,
       "vdp_views": 18,
-      "leads_email": 1,
+      "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,
-      "map_clicks": 1
+      "map_clicks": 0
     },
     "3VW217AU4GM047262": {
       "srp_views": 223,
