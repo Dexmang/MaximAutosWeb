@@ -411,21 +411,30 @@ function buildItem(v, pool = []) {
   // recommends a front-to-side ~45° main image and explicitly warns against a
   // rear angle, so the hero is photo[2] when it exists. Verified by eye on all
   // 7 units. Falls back to the first clean photo for short galleries.
+  //
+  // Gallery slot 9 (photo[8]) is the "Maxim Autos Difference" text slide, a
+  // promotional graphic Jerry approved for that slot on 2026-11-30. It is kept
+  // out of the feed for the same reason as photo[0]. DealerCenter photo URLs are
+  // opaque GUIDs, so the slide can only be recognized by its position. On a unit
+  // that does not carry the slide, Google simply gets one genuine photo fewer.
   // ---------------------------------------------------------------------------
-  const BRANDED_LEAD_PHOTOS = 1; // photo[0] carries the promotional overlay
+  const PROMO_SLOTS = new Set([0, 8]); // photo[0] hero overlay, photo[8] Difference slide
   const HERO_OFFSET = 1; // within cleanPhotos: the front-to-side ~45° shot
-  const cleanPhotos = (v.photoUrls || []).slice(BRANDED_LEAD_PHOTOS);
+  const cleanSlots = (v.photoUrls || [])
+    .map((url, i) => ({ url, i }))
+    .filter((p) => !PROMO_SLOTS.has(p.i));
+  const cleanPhotos = cleanSlots.map((p) => p.url);
   let heroIndex = cleanPhotos.length > HERO_OFFSET ? HERO_OFFSET : 0;
   // Per-VIN override (gmc-hero-overrides.json), expressed as a photoUrls index.
-  // Index 0 is the branded lead and is refused; out-of-range values are ignored
-  // with a warning so a stale entry can never blank a hero.
+  // A promotional slot is refused; out-of-range values are ignored with a
+  // warning so a stale entry can never blank a hero.
   const override = HERO_OVERRIDES[(v.vin || "").toUpperCase()];
   if (override !== undefined) {
-    const idx = Number(override) - BRANDED_LEAD_PHOTOS;
-    if (Number.isInteger(idx) && idx >= 0 && idx < cleanPhotos.length) {
+    const idx = cleanSlots.findIndex((p) => p.i === Number(override));
+    if (Number.isInteger(Number(override)) && idx >= 0) {
       heroIndex = idx;
     } else {
-      console.warn(`WARN ${v.slug} — hero override ${override} ignored (branded lead or out of range)`);
+      console.warn(`WARN ${v.slug} — hero override ${override} ignored (promotional slot or out of range)`);
     }
   }
   const imageLink = cleanPhotos[heroIndex];
