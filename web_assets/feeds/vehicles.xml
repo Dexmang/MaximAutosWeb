@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-01T00:30:15.211Z</lastBuildDate>
+  <lastBuildDate>2026-12-01T01:00:19.061Z</lastBuildDate>
   <item>
     <g:id>1G1PC5SB9E7454238</g:id>
     <g:title>2014 Chevrolet Cruze 1LT</g:title>
@@ -102,7 +102,7 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KNALN4D73F5184873</g:identifier>
+      <g:identifier>WAUGFAFC8GN006353</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -202,7 +202,7 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KNALN4D73F5184873</g:identifier>
+      <g:identifier>WAUGFAFC8GN006353</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -987,107 +987,7 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KNALN4D73F5184873</g:identifier>
-    </g:related_product>
-  </item>
-  <item>
-    <g:id>KNALN4D73F5184873</g:id>
-    <g:title>2015 Kia Cadenza Premium</g:title>
-    <g:description>2015 Kia Cadenza Premium: 3.3 liter V6 with 293 horsepower, leather, navigation, Infinity premium audio and heated front seats. White on cream leather, automatic, front wheel drive. A full size luxury sedan for the driver who wants a quiet, roomy highway car at a compact car price, with no dealer fees. Key features: EPA estimated 19 city and 28 highway MPG, 3.3 liter direct injection V6 with 293 horsepower and 255 pound feet of torque, 6 speed automatic transmission, leather seats, heated and power front seats, navigation system, Infinity sound system, rearview camera, parking sensors, smart key with push button start, Bluetooth, satellite radio ready, alloy wheels and cruise control. A 15.9 cubic foot trunk and rear seat legroom that rivals cars costing far more. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, North Shore Chicago. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
-    <g:link>https://www.maximautos.com/vehicle/2015-kia-cadenza-premium-j10292</g:link>
-    <g:link_template>https://www.maximautos.com/vehicle/2015-kia-cadenza-premium-j10292?store={store_code}</g:link_template>
-    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202611-344eda5dfb134297879771ce6894136a.jpg</g:image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-47b4494f7b224790b3ce1c75b5862d78.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-a95e516603bb4213b79f17efc3cf6910.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-0099d3eec43741f39ab601dae5527312.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-54ef8631dde440f1b17c9a858443c17b.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-90844fb8bdd94dcfa993a728d60b0016.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-f37304d599db4cedb85b1a0f5a3cfdf1.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-e4a6329629714f44829e58404bb34458.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-e6f42ca858994a24a5f2116c0f9dc991.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-58d37c97a5f14cb396810daea50a5fb4.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-bc7b33f016744af885cc83e2005c9cf8.jpg</g:additional_image_link>
-    <g:condition>used</g:condition>
-    <g:price>9495 USD</g:price>
-    <g:availability>in_stock</g:availability>
-    <g:brand>Kia</g:brand>
-    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
-    <g:excluded_destination>Shopping_ads</g:excluded_destination>
-    <g:excluded_destination>Free_listings</g:excluded_destination>
-    <g:vin>KNALN4D73F5184873</g:vin>
-    <g:year>2015</g:year>
-    <g:model>Cadenza</g:model>
-    <g:mileage>114984 Miles</g:mileage>
-    <g:store_code>08861907241419503398</g:store_code>
-    <g:vehicle_fulfillment>
-      <g:option>in_store</g:option>
-    </g:vehicle_fulfillment>
-    <g:color>White</g:color>
-    <g:trim>Premium</g:trim>
-    <g:body_style>sedan</g:body_style>
-    <g:custom_label_0>age_0_30</g:custom_label_0>
-    <g:custom_label_1>sedan</g:custom_label_1>
-    <g:custom_label_2>price_8k_to_12k</g:custom_label_2>
-    <g:custom_label_3>cg_fair_deal</g:custom_label_3>
-    <g:custom_label_4>two_wheel_drive</g:custom_label_4>
-    <g:question_and_answer>
-      <g:question>Is this used Kia Cadenza inspected before sale?</g:question>
-      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Does this Kia Cadenza come with a CARFAX report?</g:question>
-      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I get financing on this Kia Cadenza?</g:question>
-      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Are there dealer fees or doc fees on this Kia Cadenza?</g:question>
-      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I drive this Kia Cadenza home the same day?</g:question>
-      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Is this Kia Cadenza all wheel drive?</g:question>
-      <g:answer>No. This 2015 Kia Cadenza Premium is front wheel drive.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What transmission does this Kia Cadenza have?</g:question>
-      <g:answer>This 2015 Kia Cadenza Premium has an automatic transmission.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What is the fuel economy of this Kia Cadenza?</g:question>
-      <g:answer>EPA estimated 19 city and 28 highway MPG for this 2015 Kia Cadenza Premium.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What engine is in this Kia Cadenza?</g:question>
-      <g:answer>This 2015 Kia Cadenza Premium has a 3.3L V6 engine.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Where can I see this Kia Cadenza in person?</g:question>
-      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 3 PM to 7 PM, Saturday 10 AM to 3 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I trade in my current car toward this Kia Cadenza?</g:question>
-      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
-    </g:question_and_answer>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
       <g:identifier>WAUGFAFC8GN006353</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>1N4AL3AP5DC227543</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KNAFU4A25D5728313</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -1362,17 +1262,17 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KNALN4D73F5184873</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
       <g:identifier>1N4AL3AP5DC227543</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
       <g:identifier>KNAFU4A25D5728313</g:identifier>
+    </g:related_product>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>1G1PC5SB9E7454238</g:identifier>
     </g:related_product>
   </item>
   <item>

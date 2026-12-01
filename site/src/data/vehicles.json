@@ -1875,205 +1875,6 @@
     }
   },
   {
-    "year": 2015,
-    "make": "Kia",
-    "model": "Cadenza",
-    "trim": "Premium",
-    "price": 9495,
-    "mileage": 114984,
-    "exteriorColor": "White",
-    "interiorColor": "Cream",
-    "engine": "3.3L V6",
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "fuelType": "Gasoline",
-    "bodyStyle": "Sedan",
-    "bodyStyleSlug": "sedans",
-    "makeSlug": "kia",
-    "vin": "KNALN4D73F5184873",
-    "condition": "Used",
-    "inspected": true,
-    "inspection": true,
-    "carfax": true,
-    "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
-    "stockNumber": "J10292",
-    "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202611-633c31fdd90b40cdabf257a8d6b5df9c.jpg",
-    "photoUrls": [
-      "https://imagesdl.dealercenter.net/1289/856/202611-633c31fdd90b40cdabf257a8d6b5df9c.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-47b4494f7b224790b3ce1c75b5862d78.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-344eda5dfb134297879771ce6894136a.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-a95e516603bb4213b79f17efc3cf6910.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-0099d3eec43741f39ab601dae5527312.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-54ef8631dde440f1b17c9a858443c17b.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-90844fb8bdd94dcfa993a728d60b0016.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-f37304d599db4cedb85b1a0f5a3cfdf1.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-d211ef02e4f44eb6ad70c8b30ae79bc0.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-e4a6329629714f44829e58404bb34458.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-e6f42ca858994a24a5f2116c0f9dc991.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-58d37c97a5f14cb396810daea50a5fb4.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-bc7b33f016744af885cc83e2005c9cf8.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-49649007d16746af9d32e677979f4a75.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-948295a8c4604d9da55da2bd6f55d9af.jpg"
-    ],
-    "photos": {
-      "exterior": 15,
-      "interior": 0,
-      "source": "dealercenter"
-    },
-    "status": "available",
-    "slug": "2015-kia-cadenza-premium-j10292",
-    "dateAdded": "2026-11-24",
-    "featured": true,
-    "sortOrder": 0,
-    "dealRating": "FAIR_PRICE",
-    "priceSavings": -462,
-    "description": "2015 Kia Cadenza Premium: 3.3 liter V6 with 293 horsepower, leather, navigation, Infinity premium audio and heated front seats. White on cream leather, automatic, front wheel drive. A full size luxury sedan for the driver who wants a quiet, roomy highway car at a compact car price, with no dealer fees. Key features: EPA estimated 19 city and 28 highway MPG, 3.3 liter direct injection V6 with 293 horsepower and 255 pound feet of torque, 6 speed automatic transmission, leather seats, heated and power front seats, navigation system, Infinity sound system, rearview camera, parking sensors, smart key with push button start, Bluetooth, satellite radio ready, alloy wheels and cruise control. A 15.9 cubic foot trunk and rear seat legroom that rivals cars costing far more. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, North Shore Chicago. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
-    "highlights": [
-      "Premium trim",
-      "114,984 miles",
-      "Fully inspected, free CARFAX"
-    ],
-    "features": [
-      "Heated front seats",
-      "Leather seats",
-      "Backup camera",
-      "Navigation",
-      "Infinity audio",
-      "Push button start",
-      "Parking sensors",
-      "Bluetooth",
-      "Power driver seat",
-      "Alloy wheels",
-      "Cruise control",
-      "SiriusXM ready"
-    ],
-    "featureTiers": {
-      "headline": [
-        {
-          "label": "28 MPG highway",
-          "sub": "19 city, EPA estimate",
-          "icon": "local_gas_station"
-        }
-      ],
-      "love": [
-        {
-          "label": "Heated front seats",
-          "icon": "whatshot",
-          "group": "Winter ready"
-        },
-        {
-          "label": "Leather seats",
-          "icon": "chair",
-          "group": "Comfort"
-        },
-        {
-          "label": "Backup camera",
-          "icon": "photo_camera",
-          "group": "Safety"
-        },
-        {
-          "label": "Navigation",
-          "icon": "navigation",
-          "group": "Tech"
-        },
-        {
-          "label": "Infinity audio",
-          "icon": "speaker",
-          "group": "Tech"
-        },
-        {
-          "label": "Push button start",
-          "icon": "power_settings_new",
-          "group": "Comfort"
-        },
-        {
-          "label": "Parking sensors",
-          "icon": "sensors",
-          "group": "Safety"
-        }
-      ],
-      "comfort": [
-        "Bluetooth",
-        "Power driver seat",
-        "Alloy wheels",
-        "Cruise control",
-        "SiriusXM ready"
-      ],
-      "standard": [
-        "Air conditioning",
-        "Power locks",
-        "Power mirrors",
-        "Power windows",
-        "Rear defroster",
-        "AM/FM stereo",
-        "Aux input",
-        "CD player",
-        "ABS brakes",
-        "Automatic transmission",
-        "Overhead airbags",
-        "Side airbags",
-        "Traction control"
-      ],
-      "groups": {
-        "Winter ready": [
-          "Heated front seats"
-        ],
-        "Tech": [
-          "Navigation",
-          "Infinity audio",
-          "Bluetooth",
-          "SiriusXM ready"
-        ],
-        "Comfort": [
-          "Leather seats",
-          "Push button start",
-          "Power driver seat",
-          "Cruise control"
-        ],
-        "Safety": [
-          "Backup camera",
-          "Parking sensors"
-        ],
-        "Wheels and exterior": [
-          "Alloy wheels"
-        ],
-        "Standard": [
-          "Air conditioning",
-          "Power locks",
-          "Power mirrors",
-          "Power windows",
-          "Rear defroster",
-          "AM/FM stereo",
-          "Aux input",
-          "CD player",
-          "ABS brakes",
-          "Automatic transmission",
-          "Overhead airbags",
-          "Side airbags",
-          "Traction control"
-        ]
-      }
-    },
-    "mpg": "19 city / 28 hwy",
-    "mpgCity": 19,
-    "mpgHwy": 28,
-    "winter": {
-      "have": [
-        {
-          "key": "heated_front",
-          "label": "Heated front seats",
-          "icon": "whatshot"
-        }
-      ],
-      "count": 1,
-      "total": 6,
-      "extras": []
-    },
-    "photoPrefix": "2015-kia-cadenza-premium",
-    "photoPath": "",
-    "dealerCenterUrl": ""
-  },
-  {
     "year": 2016,
     "make": "Kia",
     "model": "Sedona",
@@ -3153,6 +2954,207 @@
       "total": 6,
       "extras": []
     }
+  },
+  {
+    "year": 2015,
+    "make": "Kia",
+    "model": "Cadenza",
+    "trim": "Premium",
+    "price": 9495,
+    "mileage": 114984,
+    "exteriorColor": "White",
+    "interiorColor": "Cream",
+    "engine": "3.3L V6",
+    "transmission": "Automatic",
+    "drivetrain": "FWD",
+    "fuelType": "Gasoline",
+    "bodyStyle": "Sedan",
+    "bodyStyleSlug": "sedans",
+    "makeSlug": "kia",
+    "vin": "KNALN4D73F5184873",
+    "condition": "Used",
+    "inspected": true,
+    "inspection": true,
+    "carfax": true,
+    "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
+    "stockNumber": "J10292",
+    "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202611-633c31fdd90b40cdabf257a8d6b5df9c.jpg",
+    "photoUrls": [
+      "https://imagesdl.dealercenter.net/1289/856/202611-633c31fdd90b40cdabf257a8d6b5df9c.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-47b4494f7b224790b3ce1c75b5862d78.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-344eda5dfb134297879771ce6894136a.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-a95e516603bb4213b79f17efc3cf6910.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-0099d3eec43741f39ab601dae5527312.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-54ef8631dde440f1b17c9a858443c17b.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-90844fb8bdd94dcfa993a728d60b0016.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-f37304d599db4cedb85b1a0f5a3cfdf1.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-d211ef02e4f44eb6ad70c8b30ae79bc0.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-e4a6329629714f44829e58404bb34458.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-e6f42ca858994a24a5f2116c0f9dc991.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-58d37c97a5f14cb396810daea50a5fb4.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-bc7b33f016744af885cc83e2005c9cf8.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-49649007d16746af9d32e677979f4a75.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-948295a8c4604d9da55da2bd6f55d9af.jpg"
+    ],
+    "photos": {
+      "exterior": 15,
+      "interior": 0,
+      "source": "dealercenter"
+    },
+    "status": "sold",
+    "slug": "2015-kia-cadenza-premium-j10292",
+    "dateAdded": "2026-11-24",
+    "featured": true,
+    "sortOrder": 0,
+    "dealRating": "FAIR_PRICE",
+    "priceSavings": -462,
+    "description": "2015 Kia Cadenza Premium: 3.3 liter V6 with 293 horsepower, leather, navigation, Infinity premium audio and heated front seats. White on cream leather, automatic, front wheel drive. A full size luxury sedan for the driver who wants a quiet, roomy highway car at a compact car price, with no dealer fees. Key features: EPA estimated 19 city and 28 highway MPG, 3.3 liter direct injection V6 with 293 horsepower and 255 pound feet of torque, 6 speed automatic transmission, leather seats, heated and power front seats, navigation system, Infinity sound system, rearview camera, parking sensors, smart key with push button start, Bluetooth, satellite radio ready, alloy wheels and cruise control. A 15.9 cubic foot trunk and rear seat legroom that rivals cars costing far more. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, North Shore Chicago. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
+    "highlights": [
+      "Premium trim",
+      "114,984 miles",
+      "Fully inspected, free CARFAX"
+    ],
+    "features": [
+      "Heated front seats",
+      "Leather seats",
+      "Backup camera",
+      "Navigation",
+      "Infinity audio",
+      "Push button start",
+      "Parking sensors",
+      "Bluetooth",
+      "Power driver seat",
+      "Alloy wheels",
+      "Cruise control",
+      "SiriusXM ready"
+    ],
+    "featureTiers": {
+      "headline": [
+        {
+          "label": "28 MPG highway",
+          "sub": "19 city, EPA estimate",
+          "icon": "local_gas_station"
+        }
+      ],
+      "love": [
+        {
+          "label": "Heated front seats",
+          "icon": "whatshot",
+          "group": "Winter ready"
+        },
+        {
+          "label": "Leather seats",
+          "icon": "chair",
+          "group": "Comfort"
+        },
+        {
+          "label": "Backup camera",
+          "icon": "photo_camera",
+          "group": "Safety"
+        },
+        {
+          "label": "Navigation",
+          "icon": "navigation",
+          "group": "Tech"
+        },
+        {
+          "label": "Infinity audio",
+          "icon": "speaker",
+          "group": "Tech"
+        },
+        {
+          "label": "Push button start",
+          "icon": "power_settings_new",
+          "group": "Comfort"
+        },
+        {
+          "label": "Parking sensors",
+          "icon": "sensors",
+          "group": "Safety"
+        }
+      ],
+      "comfort": [
+        "Bluetooth",
+        "Power driver seat",
+        "Alloy wheels",
+        "Cruise control",
+        "SiriusXM ready"
+      ],
+      "standard": [
+        "Air conditioning",
+        "Power locks",
+        "Power mirrors",
+        "Power windows",
+        "Rear defroster",
+        "AM/FM stereo",
+        "Aux input",
+        "CD player",
+        "ABS brakes",
+        "Automatic transmission",
+        "Overhead airbags",
+        "Side airbags",
+        "Traction control"
+      ],
+      "groups": {
+        "Winter ready": [
+          "Heated front seats"
+        ],
+        "Tech": [
+          "Navigation",
+          "Infinity audio",
+          "Bluetooth",
+          "SiriusXM ready"
+        ],
+        "Comfort": [
+          "Leather seats",
+          "Push button start",
+          "Power driver seat",
+          "Cruise control"
+        ],
+        "Safety": [
+          "Backup camera",
+          "Parking sensors"
+        ],
+        "Wheels and exterior": [
+          "Alloy wheels"
+        ],
+        "Standard": [
+          "Air conditioning",
+          "Power locks",
+          "Power mirrors",
+          "Power windows",
+          "Rear defroster",
+          "AM/FM stereo",
+          "Aux input",
+          "CD player",
+          "ABS brakes",
+          "Automatic transmission",
+          "Overhead airbags",
+          "Side airbags",
+          "Traction control"
+        ]
+      }
+    },
+    "mpg": "19 city / 28 hwy",
+    "mpgCity": 19,
+    "mpgHwy": 28,
+    "winter": {
+      "have": [
+        {
+          "key": "heated_front",
+          "label": "Heated front seats",
+          "icon": "whatshot"
+        }
+      ],
+      "count": 1,
+      "total": 6,
+      "extras": []
+    },
+    "photoPrefix": "2015-kia-cadenza-premium",
+    "photoPath": "",
+    "dealerCenterUrl": "",
+    "sold_date": "2026-12-01",
+    "missing_since": "2026-12-01T01:00:18.978Z"
   },
   {
     "year": 2015,
