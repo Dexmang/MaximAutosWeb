@@ -1,6 +1,6 @@
 {
   "source": "https://www.cargurus.com/Cars/m-Maxim-Autos-sp457703",
-  "fetchedAt": "2026-12-02T14:00:04Z",
+  "fetchedAt": "2026-12-02T14:30:03Z",
   "note": "CarGurus deal ratings read from the PKA machine (the GitHub runner gets HTTP 406). build-inventory.js uses this when its own fetch fails and only applies a rating whose cgPrice equals the DealerCenter price.",
   "by_vin": {
     "1G1PC5SB9E7454238": {
@@ -41,7 +41,7 @@
       "priceSavings": 1204,
       "cgPrice": 10950,
       "imv": 12154,
-      "daysOnMarket": 77
+      "daysOnMarket": 78
     },
     "5XYZUDLB3FG235494": {
       "stock": "J10289",
