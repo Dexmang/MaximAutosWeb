@@ -1,6 +1,6 @@
 {
   "source": "https://www.cargurus.com/Cars/m-Maxim-Autos-sp457703",
-  "fetchedAt": "2026-12-02T14:30:03Z",
+  "fetchedAt": "2026-12-03T03:30:04Z",
   "note": "CarGurus deal ratings read from the PKA machine (the GitHub runner gets HTTP 406). build-inventory.js uses this when its own fetch fails and only applies a rating whose cgPrice equals the DealerCenter price.",
   "by_vin": {
     "1G1PC5SB9E7454238": {
@@ -9,7 +9,7 @@
       "priceSavings": 319,
       "cgPrice": 5995,
       "imv": 6314,
-      "daysOnMarket": 26
+      "daysOnMarket": 27
     },
     "1N4AL3AP5DC227543": {
       "stock": "J10284",
@@ -17,7 +17,7 @@
       "priceSavings": 672,
       "cgPrice": 6950,
       "imv": 7622,
-      "daysOnMarket": 26
+      "daysOnMarket": 27
     },
     "3VVVX7B25RM005747": {
       "stock": "J10290",
@@ -25,7 +25,7 @@
       "priceSavings": 0,
       "cgPrice": 14995,
       "imv": null,
-      "daysOnMarket": 11
+      "daysOnMarket": 12
     },
     "3VW217AU4GM047262": {
       "stock": "J10291",
@@ -33,7 +33,7 @@
       "priceSavings": -121,
       "cgPrice": 9945,
       "imv": 9824,
-      "daysOnMarket": 8
+      "daysOnMarket": 9
     },
     "5N1AZ2MH6FN251280": {
       "stock": "J10251",
@@ -49,7 +49,7 @@
       "priceSavings": 501,
       "cgPrice": 9995,
       "imv": 10496,
-      "daysOnMarket": 12
+      "daysOnMarket": 13
     },
     "JN8AF5MR5FT510459": {
       "stock": "J10288",
@@ -81,7 +81,7 @@
       "priceSavings": 402,
       "cgPrice": 6495,
       "imv": 6897,
-      "daysOnMarket": 26
+      "daysOnMarket": 27
     },
     "KNDMB5C14G6201419": {
       "stock": "J10278",
@@ -105,7 +105,7 @@
       "priceSavings": 289,
       "cgPrice": 10995,
       "imv": 11284,
-      "daysOnMarket": 25
+      "daysOnMarket": 26
     },
     "YV4A22PK8G1072955": {
       "stock": "J10268",
@@ -113,7 +113,7 @@
       "priceSavings": -960,
       "cgPrice": 14495,
       "imv": 13535,
-      "daysOnMarket": 39
+      "daysOnMarket": 40
     }
   }
 }
