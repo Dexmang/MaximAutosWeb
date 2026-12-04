@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-04T09:26:13.219Z",
+  "last_updated": "2026-12-04T09:30:14.785Z",
   "period_start": "2026-11-27",
   "period_end": "2026-12-04",
   "by_vin": {
     "3VVVX7B25RM005747": {
       "srp_views": 148,
       "vdp_views": 47,
-      "leads_email": 0,
+      "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 2,
-      "map_clicks": 0
+      "map_clicks": 1
     },
     "5N1AZ2MH6FN251280": {
       "srp_views": 232,
@@ -24,7 +24,7 @@
     "WA1D7AFP0GA094726": {
       "srp_views": 424,
       "vdp_views": 31,
-      "leads_email": 0,
+      "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,
@@ -61,7 +61,7 @@
       "srp_views": 429,
       "vdp_views": 53,
       "leads_email": 1,
-      "leads_phone": 0,
+      "leads_phone": 1,
       "leads_chat": 0,
       "website_clicks": 0,
       "map_clicks": 0
@@ -78,7 +78,7 @@
     "JTEZT14R470027866": {
       "srp_views": 1446,
       "vdp_views": 139,
-      "leads_email": 0,
+      "leads_email": 2,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 3,
@@ -100,7 +100,7 @@
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 2,
-      "map_clicks": 0
+      "map_clicks": 1
     },
     "3VW217AU4GM047262": {
       "srp_views": 368,
