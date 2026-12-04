@@ -1,6 +1,6 @@
 {
   "source": "https://www.cargurus.com/Cars/m-Maxim-Autos-sp457703",
-  "fetchedAt": "2026-12-03T21:30:03Z",
+  "fetchedAt": "2026-12-04T09:30:04Z",
   "note": "CarGurus deal ratings read from the PKA machine (the GitHub runner gets HTTP 406). build-inventory.js uses this when its own fetch fails and only applies a rating whose cgPrice equals the DealerCenter price.",
   "by_vin": {
     "1G1PC5SB9E7454238": {
@@ -9,7 +9,7 @@
       "priceSavings": 319,
       "cgPrice": 5995,
       "imv": 6314,
-      "daysOnMarket": 27
+      "daysOnMarket": 28
     },
     "1N4AL3AP5DC227543": {
       "stock": "J10284",
@@ -17,7 +17,7 @@
       "priceSavings": 672,
       "cgPrice": 6950,
       "imv": 7622,
-      "daysOnMarket": 27
+      "daysOnMarket": 28
     },
     "3VVVX7B25RM005747": {
       "stock": "J10290",
@@ -25,7 +25,7 @@
       "priceSavings": 0,
       "cgPrice": 14995,
       "imv": null,
-      "daysOnMarket": 12
+      "daysOnMarket": 13
     },
     "3VW217AU4GM047262": {
       "stock": "J10291",
@@ -33,7 +33,7 @@
       "priceSavings": -121,
       "cgPrice": 9945,
       "imv": 9824,
-      "daysOnMarket": 9
+      "daysOnMarket": 10
     },
     "5N1AZ2MH6FN251280": {
       "stock": "J10251",
@@ -41,7 +41,7 @@
       "priceSavings": 1204,
       "cgPrice": 10950,
       "imv": 12154,
-      "daysOnMarket": 79
+      "daysOnMarket": 80
     },
     "5XYZUDLB3FG235494": {
       "stock": "J10289",
@@ -49,7 +49,7 @@
       "priceSavings": 501,
       "cgPrice": 9995,
       "imv": 10496,
-      "daysOnMarket": 13
+      "daysOnMarket": 14
     },
     "JN8AF5MR5FT510459": {
       "stock": "J10288",
@@ -57,7 +57,7 @@
       "priceSavings": -121,
       "cgPrice": 9995,
       "imv": 9874,
-      "daysOnMarket": 15
+      "daysOnMarket": 16
     },
     "JTEZT14R470027866": {
       "stock": "J10287",
@@ -65,7 +65,7 @@
       "priceSavings": -441,
       "cgPrice": 14950,
       "imv": 14509,
-      "daysOnMarket": 15
+      "daysOnMarket": 16
     },
     "KM8J3CA48HU259737": {
       "stock": "J10277",
@@ -73,7 +73,7 @@
       "priceSavings": 1224,
       "cgPrice": 10450,
       "imv": 11674,
-      "daysOnMarket": 37
+      "daysOnMarket": 38
     },
     "KNAFU4A25D5728313": {
       "stock": "J10283",
@@ -81,7 +81,7 @@
       "priceSavings": 402,
       "cgPrice": 6495,
       "imv": 6897,
-      "daysOnMarket": 27
+      "daysOnMarket": 28
     },
     "KNDMB5C14G6201419": {
       "stock": "J10278",
@@ -89,7 +89,7 @@
       "priceSavings": 580,
       "cgPrice": 7995,
       "imv": 8575,
-      "daysOnMarket": 37
+      "daysOnMarket": 38
     },
     "WA1D7AFP0GA094726": {
       "stock": "J10275",
@@ -97,7 +97,7 @@
       "priceSavings": 571,
       "cgPrice": 10450,
       "imv": 11021,
-      "daysOnMarket": 37
+      "daysOnMarket": 38
     },
     "WAUGFAFC8GN006353": {
       "stock": "J10282",
@@ -105,7 +105,7 @@
       "priceSavings": 289,
       "cgPrice": 10995,
       "imv": 11284,
-      "daysOnMarket": 26
+      "daysOnMarket": 27
     },
     "YV4A22PK8G1072955": {
       "stock": "J10268",
