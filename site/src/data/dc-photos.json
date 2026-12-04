@@ -1,6 +1,6 @@
 {
   "source": "pka_hub.db ma_vehicles",
-  "generated_at": "2026-12-03T10:30:05.600Z",
+  "generated_at": "2026-12-04T20:00:05.454Z",
   "by_vin": {
     "WA1L2AFP8GA046658": {
       "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202605-5a3a7b53ec574aeeb79048aec9ba6173/202604-6e50c97293ab4318bea70628625c02b9.jpg",
@@ -1403,23 +1403,23 @@
       "count": 40
     },
     "4S4BSAKCXJ3314086": {
-      "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202610-71856f41b0a747299c06670da7d6f9c3.jpg",
+      "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202612-ee7b6ae72f1f4371b29e3f24ee1aaa64.jpg",
       "photoUrls": [
-        "https://imagesdl.dealercenter.net/1289/856/202610-71856f41b0a747299c06670da7d6f9c3.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-ad00af510d0e437698af40185b2876b7.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-2e138188a05244ff8f6260aa6266fa69.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-98f2c429e196416ead19bcd2bc763661.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-40962e64d76947ce85113d603483b13f.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-61712f9950f14d1f8c654cf6face8574.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-fd9bb4d030104bb3a880eb1097829222.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-512a7ba76cdd4456ac42873a20b8b7df.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-41f17cca75004470bacc920bec83fee9.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-16e479d9417642a2b75032bdf6a01380.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-1704d78daa354ec0b55765bccb1d3c77.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-4508a915ce4440feab50d8e6b1dab6d2.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-e5c53959f5754bdaae49eed2112d8cae.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-8553781017874335800d4c51e166d03e.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202610-333203ec483e4a81b0753036c0c11b95.jpg"
+        "https://imagesdl.dealercenter.net/1289/856/202612-ee7b6ae72f1f4371b29e3f24ee1aaa64.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-b83426bf6c86444d87262daf12d9960d.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-505d5b42e1054c53863af2b9ec2e6f7b.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-e2f578910dd248dcaccb0352fca48ee3.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-2c6add38f95b4c57bae9af9e7c022b5d.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-336f8d0e5ce24ca8bd7cffc32f847eed.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-48a7480a27df4835a1e451c3ee3d714a.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-76e60fa2b2a84dd489ab98fd8e7b4c7f.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-b74ef5c97cc64f35bf59f3e8fdbb67c8.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-8d01aa9069ce474989c38c18f7f975f1.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-1207d45268f94c48878cf51d2592f3c4.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-cc08f8c087f84ab282c3f010bf2c6335.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-986bec34a19d4f039702676376cae64d.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-d27836b5e0b54315bbbe6c1ec1d149dd.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-199c97e399764703bcfd7af77691c24a.jpg"
       ],
       "count": 15
     },
@@ -1984,6 +1984,80 @@
         "https://imagesdl.dealercenter.net/1289/856/202611-948295a8c4604d9da55da2bd6f55d9af.jpg"
       ],
       "count": 15
+    },
+    "JM1DE1LY2E0176310": {
+      "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202612-42298c36d43c463aa18b5d82763f51ac.jpg",
+      "photoUrls": [
+        "https://imagesdl.dealercenter.net/1289/856/202612-42298c36d43c463aa18b5d82763f51ac.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-a5c40fc2c24942a89b21760114501f88.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-3dfcec44b8524525b4f9707ca16efb23.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-e688fc1fb15c4a3bb5a5e22328fef6f5.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-1999a0ec282c4bb6af676196a29d88d2.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-a5b4347539824bcb98ac46ffeb4e6c9f.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-4f5b775cdcb349bf9e2020dbbbdb3706.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-612ac2d39483412b8d0c3473f5f49c11.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-cc73d187be4441ce9afcae2f8f48441c.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-97361d0a70664250935225b5d75e234a.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-032904b6038e40efa7b11f2b6d65505e.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-c08c2b3aea4340ddab1f9ace7c1c2c08.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-7e3f444626c0447a987b1ab9ec196e69.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-569fa827e6d247e7a278e3993cf43ad7.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-a273a309a1934f9d9ddc4fa375266d8d.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-6117271d88624808a0d0046b58f5dc07.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-744ec45cae424bd0a8bcfe6bf5885ee5.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-f300bf20e20244eb8baccfc76ab18a81.jpg"
+      ],
+      "count": 18
+    },
+    "KM8J3CAL2MU288555": {
+      "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202612-eb72bc8dae974eca889200f0c5ed6518.jpg",
+      "photoUrls": [
+        "https://imagesdl.dealercenter.net/1289/856/202612-eb72bc8dae974eca889200f0c5ed6518.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-d0d0b0d843814313b5f65daff274d771.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-14151d08c71a44dd9745b0edd5a6943f.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-b3e6ae2be44245ecb398d58d83d5e63e.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-6eaa7d600f5f4d579ee42bc464123cca.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-4db21f41d78d453aa86d012f7c698ec3.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-dceaa3783ca64e6fbcdfff7f65b122a7.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-3bf8617580f24f81bb3d70351866598c.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-4f75102afec64f07a1825a1eb73488b0.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-d0d77d7f6251465bad3e06fe3e306f2f.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-8afe64f434414a9980b77a242a58c79b.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-4807c53120fa4a99a52ece063039a6ef.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-1dbd7a37b84a48e5991bf374984080b2.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-36c182d66741468e8550e2aeb735d0dd.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-fda5109d545c4a4db843cbced4394b8a.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-88f7f3b951da4c5abe2d5b0dfd619a77.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-425113b8fc344071a3de9c5b40c7a3be.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-1b646c683a774b36ac7196643914f699.jpg"
+      ],
+      "count": 18
+    },
+    "WDCTG4GB6JJ407110": {
+      "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202612-fadd0a67b123407f80bdbafdf48bd8ae.jpg",
+      "photoUrls": [
+        "https://imagesdl.dealercenter.net/1289/856/202612-fadd0a67b123407f80bdbafdf48bd8ae.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-08d46938c1a142fe979563cffbf16bbf.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-31d6fb6b682648dfa1a1fca097f8d549.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-8ac32f769cc648f1b8986e2a67912280.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-ac09b954a62a44c58a9b9de29ce04d34.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-d386e66d1b3f42fdac6602bfb6ef28a9.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-c540b0780aeb46288ab59f94c43ed99f.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-29145424960548fe91de99c436a7f3cf.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-47fb4f2e298f45149ae54f233f17c042.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-74a23741e163450485e9fbb4926e9f3a.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-efa93ba13ef34fb18dc0fd77ac7d20e9.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-875edd1df4144fd78511b1d6e1771b3f.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-a69e1550d9ac4785b7046406efab10a7.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-987aaa248d9a43a29b0f737e00eeb5ea.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-b3ec048318bb4f2dbb4f26c9d3eb6959.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-4f3796b3e66e4a508072c17f762aa9dc.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-2efdea0096d04353908f273b5085033f.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-5671a611f3b64097b52ca59afb4571a7.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-75fb530407cf4da79658ded23f748d96.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-9fbcbeb036884d9ead5e7e2067f75a9a.jpg"
+      ],
+      "count": 20
     }
   }
 }
