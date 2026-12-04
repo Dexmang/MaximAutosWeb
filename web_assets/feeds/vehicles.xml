@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-04T19:30:18.669Z</lastBuildDate>
+  <lastBuildDate>2026-12-04T20:00:16.698Z</lastBuildDate>
   <item>
     <g:id>1G1PC5SB9E7454238</g:id>
     <g:title>2014 Chevrolet Cruze 1LT</g:title>
@@ -302,7 +302,7 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>5N1AZ2MH6FN251280</g:identifier>
+      <g:identifier>WDCTG4GB6JJ407110</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -387,6 +387,96 @@
     </g:question_and_answer>
     <g:question_and_answer>
       <g:question>Can I trade in my current car toward this Volkswagen Golf?</g:question>
+      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
+    </g:question_and_answer>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>JM1DE1LY2E0176310</g:identifier>
+    </g:related_product>
+  </item>
+  <item>
+    <g:id>4S4BSAKCXJ3314086</g:id>
+    <g:title>2018 Subaru Outback 2.5i Limited</g:title>
+    <g:description>2018 Subaru Outback 2.5i Limited: Symmetrical all wheel drive, 32 mpg highway, 8.7 inches of ground clearance, perforated leather, heated front and rear seats, Harman Kardon audio, power liftgate, moonroof, Apple CarPlay and Android Auto. White on black, Lineartronic CVT, 2.5L boxer four. The all weather wagon Chicago buyers ask for by name, with no dealer fees. Key features: 2.5 liter boxer four with 175 horsepower, Lineartronic CVT, Subaru Symmetrical all wheel drive with X Mode and 8.7 inches of ground clearance, 25 city and 32 highway, perforated leather trimmed seats, heated front and rear seats, power driver seat with memory and power passenger seat, power rear liftgate with memory height, power moonroof, Harman Kardon 12 speaker premium audio, 8 inch Starlink touchscreen with Apple CarPlay and Android Auto, Bluetooth, blind spot detection with rear cross traffic alert, rear view camera, smart key with push button start, roof rails with integrated cross bars, factory tow hitch, rear spoiler, alloy wheels. 35.5 cubic feet of cargo behind the rear seat and 73.3 with the seats folded. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today No dealer fees, transparent all in pricing Financing for all credit levels Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore. Call or text (847) 510-8947 for a same day appointment. Every car inspected. Every price transparent. Every car documented.</g:description>
+    <g:link>https://www.maximautos.com/vehicle/2018-subaru-outback-2-5i-limited-j10271</g:link>
+    <g:link_template>https://www.maximautos.com/vehicle/2018-subaru-outback-2-5i-limited-j10271?store={store_code}</g:link_template>
+    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202612-505d5b42e1054c53863af2b9ec2e6f7b.jpg</g:image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-b83426bf6c86444d87262daf12d9960d.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-e2f578910dd248dcaccb0352fca48ee3.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-2c6add38f95b4c57bae9af9e7c022b5d.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-336f8d0e5ce24ca8bd7cffc32f847eed.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-48a7480a27df4835a1e451c3ee3d714a.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-76e60fa2b2a84dd489ab98fd8e7b4c7f.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-8d01aa9069ce474989c38c18f7f975f1.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-1207d45268f94c48878cf51d2592f3c4.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-cc08f8c087f84ab282c3f010bf2c6335.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-986bec34a19d4f039702676376cae64d.jpg</g:additional_image_link>
+    <g:condition>used</g:condition>
+    <g:price>14450 USD</g:price>
+    <g:availability>in_stock</g:availability>
+    <g:brand>Subaru</g:brand>
+    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
+    <g:excluded_destination>Shopping_ads</g:excluded_destination>
+    <g:excluded_destination>Free_listings</g:excluded_destination>
+    <g:vin>4S4BSAKCXJ3314086</g:vin>
+    <g:year>2018</g:year>
+    <g:model>Outback</g:model>
+    <g:mileage>85459 Miles</g:mileage>
+    <g:store_code>08861907241419503398</g:store_code>
+    <g:vehicle_fulfillment>
+      <g:option>in_store</g:option>
+    </g:vehicle_fulfillment>
+    <g:color>White</g:color>
+    <g:trim>2.5i Limited</g:trim>
+    <g:body_style>station_wagon</g:body_style>
+    <g:custom_label_0>age_0_30</g:custom_label_0>
+    <g:custom_label_1>station_wagon</g:custom_label_1>
+    <g:custom_label_2>price_12k_plus</g:custom_label_2>
+    <g:custom_label_3>cg_good_deal</g:custom_label_3>
+    <g:custom_label_4>awd_4wd</g:custom_label_4>
+    <g:question_and_answer>
+      <g:question>Is this used Subaru Outback inspected before sale?</g:question>
+      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Does this Subaru Outback come with a CARFAX report?</g:question>
+      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I get financing on this Subaru Outback?</g:question>
+      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Are there dealer fees or doc fees on this Subaru Outback?</g:question>
+      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I drive this Subaru Outback home the same day?</g:question>
+      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Is this Subaru Outback all wheel drive?</g:question>
+      <g:answer>Yes. This 2018 Subaru Outback 2.5i Limited is all wheel drive (AWD).</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What transmission does this Subaru Outback have?</g:question>
+      <g:answer>This 2018 Subaru Outback 2.5i Limited has a continuously variable automatic (CVT) transmission.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What is the fuel economy of this Subaru Outback?</g:question>
+      <g:answer>EPA estimated 25 city and 32 highway MPG for this 2018 Subaru Outback 2.5i Limited.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What engine is in this Subaru Outback?</g:question>
+      <g:answer>This 2018 Subaru Outback 2.5i Limited has a 175 hp 2.5L H4 engine.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Where can I see this Subaru Outback in person?</g:question>
+      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 3 PM to 7 PM, Saturday 10 AM to 3 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I trade in my current car toward this Subaru Outback?</g:question>
       <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
     </g:question_and_answer>
   </item>
@@ -482,12 +572,12 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WA1D7AFP0GA094726</g:identifier>
+      <g:identifier>5XYZUDLB3FG235494</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>5XYZUDLB3FG235494</g:identifier>
+      <g:identifier>JN8AF5MR5FT510459</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -587,7 +677,92 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WA1D7AFP0GA094726</g:identifier>
+      <g:identifier>5N1AZ2MH6FN251280</g:identifier>
+    </g:related_product>
+  </item>
+  <item>
+    <g:id>JM1DE1LY2E0176310</g:id>
+    <g:title>2014 Mazda Mazda2 Touring</g:title>
+    <g:description>2014 Mazda Mazda2 Touring: 33 MPG highway, Apple CarPlay touchscreen, alloy wheels, rear spoiler. Silver on black cloth, automatic transmission, 1.5 liter four cylinder. A nimble, easy to park hatchback for city commuting and first time buyers, with no dealer fees. Key features: EPA rated 28 city and 33 highway MPG, Apple CarPlay on an added dash touchscreen, steering wheel audio and cruise controls, power windows, locks and mirrors, air conditioning, rear defroster, ABS, traction control, and side and curtain airbags. The hatchback and fold down rear seat take groceries, luggage and sports gear in a car that fits any city parking spot. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
+    <g:link>https://www.maximautos.com/vehicle/2014-mazda-mazda2-touring-j10296</g:link>
+    <g:link_template>https://www.maximautos.com/vehicle/2014-mazda-mazda2-touring-j10296?store={store_code}</g:link_template>
+    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202612-3dfcec44b8524525b4f9707ca16efb23.jpg</g:image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-a5c40fc2c24942a89b21760114501f88.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-e688fc1fb15c4a3bb5a5e22328fef6f5.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-1999a0ec282c4bb6af676196a29d88d2.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-a5b4347539824bcb98ac46ffeb4e6c9f.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-4f5b775cdcb349bf9e2020dbbbdb3706.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-612ac2d39483412b8d0c3473f5f49c11.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-97361d0a70664250935225b5d75e234a.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-032904b6038e40efa7b11f2b6d65505e.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-c08c2b3aea4340ddab1f9ace7c1c2c08.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-7e3f444626c0447a987b1ab9ec196e69.jpg</g:additional_image_link>
+    <g:condition>used</g:condition>
+    <g:price>7495 USD</g:price>
+    <g:availability>in_stock</g:availability>
+    <g:brand>Mazda</g:brand>
+    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
+    <g:excluded_destination>Shopping_ads</g:excluded_destination>
+    <g:excluded_destination>Free_listings</g:excluded_destination>
+    <g:vin>JM1DE1LY2E0176310</g:vin>
+    <g:year>2014</g:year>
+    <g:model>Mazda2</g:model>
+    <g:mileage>89775 Miles</g:mileage>
+    <g:store_code>08861907241419503398</g:store_code>
+    <g:vehicle_fulfillment>
+      <g:option>in_store</g:option>
+    </g:vehicle_fulfillment>
+    <g:color>Silver</g:color>
+    <g:trim>Touring</g:trim>
+    <g:body_style>hatchback</g:body_style>
+    <g:custom_label_0>age_0_30</g:custom_label_0>
+    <g:custom_label_1>hatchback</g:custom_label_1>
+    <g:custom_label_2>price_under_8k</g:custom_label_2>
+    <g:custom_label_3>cg_good_deal</g:custom_label_3>
+    <g:question_and_answer>
+      <g:question>Is this used Mazda Mazda2 inspected before sale?</g:question>
+      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Does this Mazda Mazda2 come with a CARFAX report?</g:question>
+      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I get financing on this Mazda Mazda2?</g:question>
+      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Are there dealer fees or doc fees on this Mazda Mazda2?</g:question>
+      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I drive this Mazda Mazda2 home the same day?</g:question>
+      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What transmission does this Mazda Mazda2 have?</g:question>
+      <g:answer>This 2014 Mazda Mazda2 Touring has an automatic transmission.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What is the fuel economy of this Mazda Mazda2?</g:question>
+      <g:answer>EPA estimated 28 city and 33 highway MPG for this 2014 Mazda Mazda2 Touring.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What engine is in this Mazda Mazda2?</g:question>
+      <g:answer>This 2014 Mazda Mazda2 Touring has a 1.5L engine.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Where can I see this Mazda Mazda2 in person?</g:question>
+      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 3 PM to 7 PM, Saturday 10 AM to 3 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I trade in my current car toward this Mazda Mazda2?</g:question>
+      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
+    </g:question_and_answer>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>3VW217AU4GM047262</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -687,7 +862,7 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WA1D7AFP0GA094726</g:identifier>
+      <g:identifier>5N1AZ2MH6FN251280</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -787,7 +962,7 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>5N1AZ2MH6FN251280</g:identifier>
+      <g:identifier>WDCTG4GB6JJ407110</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -877,17 +1052,117 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WA1D7AFP0GA094726</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
       <g:identifier>5XYZUDLB3FG235494</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
       <g:identifier>JN8AF5MR5FT510459</g:identifier>
+    </g:related_product>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>5N1AZ2MH6FN251280</g:identifier>
+    </g:related_product>
+  </item>
+  <item>
+    <g:id>KM8J3CAL2MU288555</g:id>
+    <g:title>2021 Hyundai Tucson SEL</g:title>
+    <g:description>2021 Hyundai Tucson SEL AWD: all wheel drive, heated front seats, Apple CarPlay and Android Auto, blind spot monitor, 26 MPG highway. Gray on gray cloth, 6 speed automatic, 2.4 liter four cylinder with 181 hp. A compact SUV built for Chicago winters and family errands, with no dealer fees. Key features: all wheel drive, EPA rated 21 city and 26 highway MPG, heated front seats, power driver seat, Apple CarPlay and Android Auto, Bluetooth, rear view camera, blind spot monitor, lane departure warning, smart key with push button start, satellite radio ready, cruise control, alloy wheels, and power windows, locks and mirrors. Up to 61.9 cubic feet of cargo space with the rear seats folded. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
+    <g:link>https://www.maximautos.com/vehicle/2021-hyundai-tucson-sel-j10297</g:link>
+    <g:link_template>https://www.maximautos.com/vehicle/2021-hyundai-tucson-sel-j10297?store={store_code}</g:link_template>
+    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202612-14151d08c71a44dd9745b0edd5a6943f.jpg</g:image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-d0d0b0d843814313b5f65daff274d771.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-b3e6ae2be44245ecb398d58d83d5e63e.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-6eaa7d600f5f4d579ee42bc464123cca.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-4db21f41d78d453aa86d012f7c698ec3.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-dceaa3783ca64e6fbcdfff7f65b122a7.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-3bf8617580f24f81bb3d70351866598c.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-d0d77d7f6251465bad3e06fe3e306f2f.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-8afe64f434414a9980b77a242a58c79b.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-4807c53120fa4a99a52ece063039a6ef.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-1dbd7a37b84a48e5991bf374984080b2.jpg</g:additional_image_link>
+    <g:condition>used</g:condition>
+    <g:price>13450 USD</g:price>
+    <g:availability>in_stock</g:availability>
+    <g:brand>Hyundai</g:brand>
+    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
+    <g:excluded_destination>Shopping_ads</g:excluded_destination>
+    <g:excluded_destination>Free_listings</g:excluded_destination>
+    <g:vin>KM8J3CAL2MU288555</g:vin>
+    <g:year>2021</g:year>
+    <g:model>Tucson</g:model>
+    <g:mileage>112407 Miles</g:mileage>
+    <g:store_code>08861907241419503398</g:store_code>
+    <g:vehicle_fulfillment>
+      <g:option>in_store</g:option>
+    </g:vehicle_fulfillment>
+    <g:color>Gray</g:color>
+    <g:trim>SEL</g:trim>
+    <g:body_style>suv</g:body_style>
+    <g:custom_label_0>age_0_30</g:custom_label_0>
+    <g:custom_label_1>suv</g:custom_label_1>
+    <g:custom_label_2>price_12k_plus</g:custom_label_2>
+    <g:custom_label_3>cg_fair_deal</g:custom_label_3>
+    <g:custom_label_4>awd_4wd</g:custom_label_4>
+    <g:question_and_answer>
+      <g:question>Is this used Hyundai Tucson inspected before sale?</g:question>
+      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Does this Hyundai Tucson come with a CARFAX report?</g:question>
+      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I get financing on this Hyundai Tucson?</g:question>
+      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Are there dealer fees or doc fees on this Hyundai Tucson?</g:question>
+      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I drive this Hyundai Tucson home the same day?</g:question>
+      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Is this Hyundai Tucson all wheel drive?</g:question>
+      <g:answer>Yes. This 2021 Hyundai Tucson SEL is all wheel drive (AWD).</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What transmission does this Hyundai Tucson have?</g:question>
+      <g:answer>This 2021 Hyundai Tucson SEL has an automatic transmission.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What is the fuel economy of this Hyundai Tucson?</g:question>
+      <g:answer>EPA estimated 21 city and 26 highway MPG for this 2021 Hyundai Tucson SEL.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What engine is in this Hyundai Tucson?</g:question>
+      <g:answer>This 2021 Hyundai Tucson SEL has a 181 hp 2.4L I4 engine.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Where can I see this Hyundai Tucson in person?</g:question>
+      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 3 PM to 7 PM, Saturday 10 AM to 3 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I trade in my current car toward this Hyundai Tucson?</g:question>
+      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
+    </g:question_and_answer>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>WDCTG4GB6JJ407110</g:identifier>
+    </g:related_product>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>YV4A22PK8G1072955</g:identifier>
+    </g:related_product>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>JTEZT14R470027866</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -1076,106 +1351,6 @@
     </g:question_and_answer>
   </item>
   <item>
-    <g:id>WA1D7AFP0GA094726</g:id>
-    <g:title>2016 Audi Q5 3.0T Premium Plus</g:title>
-    <g:description>2016 Audi Q5 3.0T Premium Plus quattro: supercharged V6, quattro all wheel drive, S line, panoramic sunroof, navigation, heated leather seats. White over tan leather, 8 speed Tiptronic automatic, 3.0L supercharged V6. The compact luxury SUV for a North Shore winter, with sports sedan power and the grip to use it, and no dealer fees. Key features: 3.0L supercharged V6 with 272 horsepower and 295 lb ft of torque, quattro all wheel drive, 8 speed Tiptronic automatic, S line package with 20 inch alloy wheels, panoramic sunroof, navigation system, leather seats with heated and memory front seats, power seats, rear view camera with front and rear parking sensors, smart key, Bluetooth, satellite radio ready, power hatch, full roof rack, cruise control, side and overhead airbags, traction control and ABS. About 6 seconds to 60 and 18 city, 26 highway mpg. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
-    <g:link>https://www.maximautos.com/vehicle/2016-audi-q5-3-0t-premium-plus-j10275</g:link>
-    <g:link_template>https://www.maximautos.com/vehicle/2016-audi-q5-3-0t-premium-plus-j10275?store={store_code}</g:link_template>
-    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202610-cf19fe13da894a2f97f935b8df45ec86.jpg</g:image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-6afee34bf6ce4bc19ade79fad68400d0.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-d51e94df90484caa907d53a3fe7eef14.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-83be5b0650a843d4b41eb8ff2eea1163.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-f067105507c54d7cae9255c574182159.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-094507b36bc7469cae61e93e30fb353d.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-396f257ad24642738bfc1f402de926b7.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-823cabe8f0b54e9ab98cb30a9b393e15.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-4eb88d3bdd0e4b639af53ad38c42e8d0.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-88f81137c1234a10b15ef70bafadb9f2.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202610-40eb5cb775a1432bb7fd58bc9c6e49a9.jpg</g:additional_image_link>
-    <g:condition>used</g:condition>
-    <g:price>10450 USD</g:price>
-    <g:availability>in_stock</g:availability>
-    <g:brand>Audi</g:brand>
-    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
-    <g:excluded_destination>Shopping_ads</g:excluded_destination>
-    <g:excluded_destination>Free_listings</g:excluded_destination>
-    <g:vin>WA1D7AFP0GA094726</g:vin>
-    <g:year>2016</g:year>
-    <g:model>Q5</g:model>
-    <g:mileage>106207 Miles</g:mileage>
-    <g:store_code>08861907241419503398</g:store_code>
-    <g:vehicle_fulfillment>
-      <g:option>in_store</g:option>
-    </g:vehicle_fulfillment>
-    <g:color>White</g:color>
-    <g:trim>3.0T Premium Plus</g:trim>
-    <g:body_style>suv</g:body_style>
-    <g:custom_label_0>age_0_30</g:custom_label_0>
-    <g:custom_label_1>suv</g:custom_label_1>
-    <g:custom_label_2>price_8k_to_12k</g:custom_label_2>
-    <g:custom_label_3>cg_good_deal</g:custom_label_3>
-    <g:custom_label_4>awd_4wd</g:custom_label_4>
-    <g:question_and_answer>
-      <g:question>Is this used Audi Q5 inspected before sale?</g:question>
-      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Does this Audi Q5 come with a CARFAX report?</g:question>
-      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I get financing on this Audi Q5?</g:question>
-      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Are there dealer fees or doc fees on this Audi Q5?</g:question>
-      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I drive this Audi Q5 home the same day?</g:question>
-      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Is this Audi Q5 all wheel drive?</g:question>
-      <g:answer>Yes. This 2016 Audi Q5 3.0T Premium Plus is all wheel drive (AWD).</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What transmission does this Audi Q5 have?</g:question>
-      <g:answer>This 2016 Audi Q5 3.0T Premium Plus has an automatic transmission.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What is the fuel economy of this Audi Q5?</g:question>
-      <g:answer>EPA estimated 18 city and 26 highway MPG for this 2016 Audi Q5 3.0T Premium Plus.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What engine is in this Audi Q5?</g:question>
-      <g:answer>This 2016 Audi Q5 3.0T Premium Plus has a 272 hp 3.0L V6 engine.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Where can I see this Audi Q5 in person?</g:question>
-      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 3 PM to 7 PM, Saturday 10 AM to 3 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I trade in my current car toward this Audi Q5?</g:question>
-      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
-    </g:question_and_answer>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KM8J3CA48HU259737</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>5XYZUDLB3FG235494</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>JN8AF5MR5FT510459</g:identifier>
-    </g:related_product>
-  </item>
-  <item>
     <g:id>WAUGFAFC8GN006353</g:id>
     <g:title>2016 Audi A6 2.0T Premium Plus</g:title>
     <g:description>2016 Audi A6 2.0T Premium Plus quattro: quattro all wheel drive, navigation, sunroof, heated leather seats front and rear, heated steering wheel, blind spot monitor. White over black leather, 8 speed Tiptronic automatic, 2.0L turbocharged four cylinder. The midsize luxury sedan for a North Shore commuter who wants Audi quattro grip for winter and 32 highway mpg, with no dealer fees. Key features: 2.0L TFSI turbocharged four cylinder with 252 horsepower and 273 lb ft of torque, quattro all wheel drive, 8 speed Tiptronic automatic, 22 city and 32 highway mpg, Premium Plus with the Technology Package, MMI navigation system, leather seats with heated front and rear seats, heated steering wheel, memory power front seats, power sunroof, rear view camera with front and rear parking sensors, blind spot monitor, smart key with push button start, Bluetooth hands free phone and audio streaming, satellite radio ready, CD and auxiliary input, cruise control, alloy wheels, side and overhead airbags, traction control and ABS. Around 6 seconds to 60 and a 14.1 cubic foot trunk. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
@@ -1276,6 +1451,106 @@
     </g:related_product>
   </item>
   <item>
+    <g:id>WDCTG4GB6JJ407110</g:id>
+    <g:title>2018 Mercedes-Benz GLA250 GLA 250 4MATIC</g:title>
+    <g:description>2018 Mercedes-Benz GLA 250 4MATIC: panoramic sunroof, all wheel drive, heated front seats, Apple CarPlay, 31 MPG highway. White on black leatherette, 7 speed dual clutch automatic, 2.0 liter turbocharged four cylinder with 208 hp. A compact luxury SUV with sporty handling and winter confidence at a value price, with no dealer fees. Key features: 4MATIC all wheel drive, EPA rated 23 city and 31 highway MPG, panoramic sunroof, heated front seats, power seats with memory, leatherette upholstery, Apple CarPlay, Bluetooth, rear view camera, power liftgate, turbocharged engine with 258 lb ft of torque, alloy wheels with run flat tires, and cruise control. A compact footprint makes it easy to park in the city and sure footed in snow. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
+    <g:link>https://www.maximautos.com/vehicle/2018-mercedes-benz-gla250-gla-250-4matic-j10298</g:link>
+    <g:link_template>https://www.maximautos.com/vehicle/2018-mercedes-benz-gla250-gla-250-4matic-j10298?store={store_code}</g:link_template>
+    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202612-31d6fb6b682648dfa1a1fca097f8d549.jpg</g:image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-08d46938c1a142fe979563cffbf16bbf.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-8ac32f769cc648f1b8986e2a67912280.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-ac09b954a62a44c58a9b9de29ce04d34.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-d386e66d1b3f42fdac6602bfb6ef28a9.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-c540b0780aeb46288ab59f94c43ed99f.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-29145424960548fe91de99c436a7f3cf.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-74a23741e163450485e9fbb4926e9f3a.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-efa93ba13ef34fb18dc0fd77ac7d20e9.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-875edd1df4144fd78511b1d6e1771b3f.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-a69e1550d9ac4785b7046406efab10a7.jpg</g:additional_image_link>
+    <g:condition>used</g:condition>
+    <g:price>13995 USD</g:price>
+    <g:availability>in_stock</g:availability>
+    <g:brand>Mercedes-Benz</g:brand>
+    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
+    <g:excluded_destination>Shopping_ads</g:excluded_destination>
+    <g:excluded_destination>Free_listings</g:excluded_destination>
+    <g:vin>WDCTG4GB6JJ407110</g:vin>
+    <g:year>2018</g:year>
+    <g:model>GLA250</g:model>
+    <g:mileage>56854 Miles</g:mileage>
+    <g:store_code>08861907241419503398</g:store_code>
+    <g:vehicle_fulfillment>
+      <g:option>in_store</g:option>
+    </g:vehicle_fulfillment>
+    <g:color>White</g:color>
+    <g:trim>GLA 250 4MATIC</g:trim>
+    <g:body_style>suv</g:body_style>
+    <g:custom_label_0>age_0_30</g:custom_label_0>
+    <g:custom_label_1>suv</g:custom_label_1>
+    <g:custom_label_2>price_12k_plus</g:custom_label_2>
+    <g:custom_label_3>cg_great_deal</g:custom_label_3>
+    <g:custom_label_4>awd_4wd</g:custom_label_4>
+    <g:question_and_answer>
+      <g:question>Is this used Mercedes-Benz GLA250 inspected before sale?</g:question>
+      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Does this Mercedes-Benz GLA250 come with a CARFAX report?</g:question>
+      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I get financing on this Mercedes-Benz GLA250?</g:question>
+      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Are there dealer fees or doc fees on this Mercedes-Benz GLA250?</g:question>
+      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I drive this Mercedes-Benz GLA250 home the same day?</g:question>
+      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Is this Mercedes-Benz GLA250 all wheel drive?</g:question>
+      <g:answer>Yes. This 2018 Mercedes-Benz GLA250 GLA 250 4MATIC is all wheel drive (AWD).</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What transmission does this Mercedes-Benz GLA250 have?</g:question>
+      <g:answer>This 2018 Mercedes-Benz GLA250 GLA 250 4MATIC has an automatic transmission.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What is the fuel economy of this Mercedes-Benz GLA250?</g:question>
+      <g:answer>EPA estimated 23 city and 31 highway MPG for this 2018 Mercedes-Benz GLA250 GLA 250 4MATIC.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What engine is in this Mercedes-Benz GLA250?</g:question>
+      <g:answer>This 2018 Mercedes-Benz GLA250 GLA 250 4MATIC has a 208 hp 2.0L I4 engine.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Where can I see this Mercedes-Benz GLA250 in person?</g:question>
+      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 3 PM to 7 PM, Saturday 10 AM to 3 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I trade in my current car toward this Mercedes-Benz GLA250?</g:question>
+      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
+    </g:question_and_answer>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>YV4A22PK8G1072955</g:identifier>
+    </g:related_product>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>KM8J3CAL2MU288555</g:identifier>
+    </g:related_product>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>JTEZT14R470027866</g:identifier>
+    </g:related_product>
+  </item>
+  <item>
     <g:id>YV4A22PK8G1072955</g:id>
     <g:title>2016 Volvo XC90 T6 Momentum</g:title>
     <g:description>2016 Volvo XC90 T6 Momentum AWD: 316 horsepower supercharged and turbocharged 2.0 liter, all wheel drive, seven seats, leather, panoramic sunroof, heated steering wheel, navigation, adaptive cruise control. Gray on black, 8 speed Geartronic automatic, 2.0L T6. The three row Volvo with Scandinavian design and the safety technology families want, with no dealer fees. Key features: 2.0 liter T6 with a supercharger and a turbocharger making 316 horsepower and 295 lb-ft of torque, 8 speed Geartronic automatic, all wheel drive, leather seating for seven with a fold away third row, panoramic sunroof, heated front seats, heated steering wheel, memory driver seat, head up display, 9 inch vertical touchscreen with navigation, Bluetooth and satellite radio ready, blind spot monitor, lane departure warning, adaptive cruise control, front and rear parking sensors, rear view camera, power liftgate, rear air conditioning, Thor&apos;s hammer LED running lights, smart key with push button start, alloy wheels. 20 city and 25 highway from a four cylinder in a full size three row SUV. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today No dealer fees, transparent all in pricing Financing for all credit levels Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore. Call or text (847) 510-8947 for a same day appointment. Every car inspected. Every price transparent. Every car documented.</g:description>
@@ -1372,7 +1647,7 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>5N1AZ2MH6FN251280</g:identifier>
+      <g:identifier>WDCTG4GB6JJ407110</g:identifier>
     </g:related_product>
   </item>
 </channel>
