@@ -1,6 +1,6 @@
 {
   "source": "pka_hub.db ma_vehicles + vPIC",
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "by_vin": {
     "1G1PC5SB9E7454238": {
       "year": 2014,
@@ -785,8 +785,8 @@
       "dateAdded": "2026-12-04",
       "featured": true,
       "sortOrder": 0,
-      "dealRating": "",
-      "priceSavings": 0,
+      "dealRating": "GOOD_PRICE",
+      "priceSavings": 1470,
       "description": "2018 Subaru Outback 2.5i Limited: Symmetrical all wheel drive, 32 mpg highway, 8.7 inches of ground clearance, perforated leather, heated front and rear seats, Harman Kardon audio, power liftgate, moonroof, Apple CarPlay and Android Auto. White on black, Lineartronic CVT, 2.5L boxer four. The all weather wagon Chicago buyers ask for by name, with no dealer fees. Key features: 2.5 liter boxer four with 175 horsepower, Lineartronic CVT, Subaru Symmetrical all wheel drive with X Mode and 8.7 inches of ground clearance, 25 city and 32 highway, perforated leather trimmed seats, heated front and rear seats, power driver seat with memory and power passenger seat, power rear liftgate with memory height, power moonroof, Harman Kardon 12 speaker premium audio, 8 inch Starlink touchscreen with Apple CarPlay and Android Auto, Bluetooth, blind spot detection with rear cross traffic alert, rear view camera, smart key with push button start, roof rails with integrated cross bars, factory tow hitch, rear spoiler, alloy wheels. 35.5 cubic feet of cargo behind the rear seat and 73.3 with the seats folded. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today No dealer fees, transparent all in pricing Financing for all credit levels Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore. Call or text (847) 510-8947 for a same day appointment. Every car inspected. Every price transparent. Every car documented.",
       "highlights": [
         "2.5i Limited trim",
@@ -1534,11 +1534,13 @@
         "https://imagesdl.dealercenter.net/1289/856/202612-569fa827e6d247e7a278e3993cf43ad7.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-a273a309a1934f9d9ddc4fa375266d8d.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-6117271d88624808a0d0046b58f5dc07.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-744ec45cae424bd0a8bcfe6bf5885ee5.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-f300bf20e20244eb8baccfc76ab18a81.jpg"
+        "https://imagesdl.dealercenter.net/1289/856/202612-3edd8bf0986a417c9ab81cebbe9f66ab.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-02522ef3a4b947448bc14d81a2d84093.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-e4752232bb0740af9b311ead6ff50614.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-a0349a2c20724f94b6085b5557fc00a3.jpg"
       ],
       "photos": {
-        "exterior": 18,
+        "exterior": 20,
         "interior": 0,
         "source": "dealercenter"
       },
@@ -1547,8 +1549,8 @@
       "dateAdded": "2026-12-04",
       "featured": true,
       "sortOrder": 0,
-      "dealRating": "",
-      "priceSavings": 0,
+      "dealRating": "FAIR_PRICE",
+      "priceSavings": 204,
       "description": "2014 Mazda Mazda2 Touring: 33 MPG highway, Apple CarPlay touchscreen, alloy wheels, rear spoiler. Silver on black cloth, automatic transmission, 1.5 liter four cylinder. A nimble, easy to park hatchback for city commuting and first time buyers, with no dealer fees. Key features: EPA rated 28 city and 33 highway MPG, Apple CarPlay on an added dash touchscreen, steering wheel audio and cruise controls, power windows, locks and mirrors, air conditioning, rear defroster, ABS, traction control, and side and curtain airbags. The hatchback and fold down rear seat take groceries, luggage and sports gear in a car that fits any city parking spot. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
       "highlights": [
         "Touring trim",
@@ -2207,8 +2209,8 @@
       "dateAdded": "2026-12-04",
       "featured": true,
       "sortOrder": 0,
-      "dealRating": "",
-      "priceSavings": 0,
+      "dealRating": "FAIR_PRICE",
+      "priceSavings": -299,
       "description": "2021 Hyundai Tucson SEL AWD: all wheel drive, heated front seats, Apple CarPlay and Android Auto, blind spot monitor, 26 MPG highway. Gray on gray cloth, 6 speed automatic, 2.4 liter four cylinder with 181 hp. A compact SUV built for Chicago winters and family errands, with no dealer fees. Key features: all wheel drive, EPA rated 21 city and 26 highway MPG, heated front seats, power driver seat, Apple CarPlay and Android Auto, Bluetooth, rear view camera, blind spot monitor, lane departure warning, smart key with push button start, satellite radio ready, cruise control, alloy wheels, and power windows, locks and mirrors. Up to 61.9 cubic feet of cargo space with the rear seats folded. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
       "highlights": [
         "SEL trim",
@@ -3048,20 +3050,35 @@
         "https://imagesdl.dealercenter.net/1289/856/202612-c540b0780aeb46288ab59f94c43ed99f.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-29145424960548fe91de99c436a7f3cf.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-47fb4f2e298f45149ae54f233f17c042.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-74a23741e163450485e9fbb4926e9f3a.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-efa93ba13ef34fb18dc0fd77ac7d20e9.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-875edd1df4144fd78511b1d6e1771b3f.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-a69e1550d9ac4785b7046406efab10a7.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-efa93ba13ef34fb18dc0fd77ac7d20e9.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-74a23741e163450485e9fbb4926e9f3a.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-875edd1df4144fd78511b1d6e1771b3f.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-c06535b370c14a2dba5ff8cec21e723d.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-43602aa2b27e45fbb0312d2d0e2f0649.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-df9713cb1dd74a80a2258a0a1cc0cf2f.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-9cf49c94633a43dca28a4a713e694bbe.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-3e6a40ddc1df428ab273e2045d7cda44.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-b66f2f1bc89f4a2e94b03139e5b5ec04.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-cbd3e15e6ed14007a2c26e6cf5e2da31.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-119f3106bc3f4bfeb7ddb356f3e005f6.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-5808ae2a6243447a9ad5112098c6b68d.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-987aaa248d9a43a29b0f737e00eeb5ea.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-b3ec048318bb4f2dbb4f26c9d3eb6959.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-4f3796b3e66e4a508072c17f762aa9dc.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-ffd0cfb1eade4e11bd7680e2650d1d59.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-bd5de259b388460ba633b57b4e8e0cf9.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-8bc1b3ae9ece43c2a107636eaa1764d8.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-7d1e7f5f8da04ed39137a5fd1f80e9dd.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-47ca4d528d3c4df4b2a2e334801484a3.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-cc2feccef8a54c06a6af8461493a3f10.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-2efdea0096d04353908f273b5085033f.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-5671a611f3b64097b52ca59afb4571a7.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-75fb530407cf4da79658ded23f748d96.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-9fbcbeb036884d9ead5e7e2067f75a9a.jpg"
+        "https://imagesdl.dealercenter.net/1289/856/202612-286fc5aeef4a497eb8af6998a68582d7.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-8f7017b7911d417184f60f21911b4507.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-a674855444d24f70bdd98d6136c31861.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-7c4e693265214ba2ab0e4230bba828ae.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-4f3796b3e66e4a508072c17f762aa9dc.jpg"
       ],
       "photos": {
-        "exterior": 20,
+        "exterior": 35,
         "interior": 0,
         "source": "dealercenter"
       },
@@ -3070,8 +3087,8 @@
       "dateAdded": "2026-12-04",
       "featured": true,
       "sortOrder": 0,
-      "dealRating": "",
-      "priceSavings": 0,
+      "dealRating": "GOOD_PRICE",
+      "priceSavings": 1727,
       "description": "2018 Mercedes-Benz GLA 250 4MATIC: panoramic sunroof, all wheel drive, heated front seats, Apple CarPlay, 31 MPG highway. White on black leatherette, 7 speed dual clutch automatic, 2.0 liter turbocharged four cylinder with 208 hp. A compact luxury SUV with sporty handling and winter confidence at a value price, with no dealer fees. Key features: 4MATIC all wheel drive, EPA rated 23 city and 31 highway MPG, panoramic sunroof, heated front seats, power seats with memory, leatherette upholstery, Apple CarPlay, Bluetooth, rear view camera, power liftgate, turbocharged engine with 258 lb ft of torque, alloy wheels with run flat tires, and cruise control. A compact footprint makes it easy to park in the city and sure footed in snow. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
       "highlights": [
         "GLA 250 4MATIC trim",
