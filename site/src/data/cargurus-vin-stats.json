@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-06T23:00:22.500Z",
+  "last_updated": "2026-12-06T23:47:22.592Z",
   "period_start": "2026-11-29",
   "period_end": "2026-12-06",
   "by_vin": {
     "3VVVX7B25RM005747": {
-      "srp_views": 149,
+      "srp_views": 150,
       "vdp_views": 42,
       "leads_email": 1,
       "leads_phone": 0,
@@ -22,7 +22,7 @@
       "map_clicks": 0
     },
     "5N1AZ2MH6FN251280": {
-      "srp_views": 246,
+      "srp_views": 249,
       "vdp_views": 10,
       "leads_email": 0,
       "leads_phone": 1,
@@ -40,7 +40,7 @@
       "map_clicks": 1
     },
     "WDCTG4GB6JJ407110": {
-      "srp_views": 131,
+      "srp_views": 139,
       "vdp_views": 22,
       "leads_email": 0,
       "leads_phone": 0,
@@ -58,7 +58,7 @@
       "map_clicks": 0
     },
     "JM1DE1LY2E0176310": {
-      "srp_views": 117,
+      "srp_views": 124,
       "vdp_views": 10,
       "leads_email": 0,
       "leads_phone": 0,
@@ -76,7 +76,7 @@
       "map_clicks": 0
     },
     "JN8AF5MR5FT510459": {
-      "srp_views": 445,
+      "srp_views": 457,
       "vdp_views": 16,
       "leads_email": 0,
       "leads_phone": 0,
@@ -85,7 +85,7 @@
       "map_clicks": 0
     },
     "WAUGFAFC8GN006353": {
-      "srp_views": 448,
+      "srp_views": 455,
       "vdp_views": 43,
       "leads_email": 2,
       "leads_phone": 0,
@@ -103,8 +103,8 @@
       "map_clicks": 0
     },
     "JTEZT14R470027866": {
-      "srp_views": 1553,
-      "vdp_views": 134,
+      "srp_views": 1574,
+      "vdp_views": 135,
       "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -121,7 +121,7 @@
       "map_clicks": 0
     },
     "5XYZUDLB3FG235494": {
-      "srp_views": 259,
+      "srp_views": 261,
       "vdp_views": 23,
       "leads_email": 1,
       "leads_phone": 0,
@@ -130,7 +130,7 @@
       "map_clicks": 1
     },
     "3VW217AU4GM047262": {
-      "srp_views": 425,
+      "srp_views": 428,
       "vdp_views": 7,
       "leads_email": 0,
       "leads_phone": 0,
@@ -139,7 +139,7 @@
       "map_clicks": 0
     },
     "KM8J3CA48HU259737": {
-      "srp_views": 209,
+      "srp_views": 214,
       "vdp_views": 10,
       "leads_email": 0,
       "leads_phone": 0,
@@ -148,7 +148,7 @@
       "map_clicks": 0
     },
     "KNDMB5C14G6201419": {
-      "srp_views": 347,
+      "srp_views": 351,
       "vdp_views": 31,
       "leads_email": 2,
       "leads_phone": 0,
@@ -157,7 +157,7 @@
       "map_clicks": 0
     },
     "1N4AL3AP5DC227543": {
-      "srp_views": 312,
+      "srp_views": 313,
       "vdp_views": 19,
       "leads_email": 0,
       "leads_phone": 0,
