@@ -60,6 +60,12 @@
       "stockNumber": "J10275",
       "retired_at": "2026-12-04",
       "redirect_to": "/inventory"
+    },
+    "2018-subaru-outback-2-5i-limited-j10271": {
+      "vin": "4S4BSAKCXJ3314086",
+      "stockNumber": "J10271",
+      "retired_at": "2026-12-06",
+      "redirect_to": "/inventory"
     }
   }
 }

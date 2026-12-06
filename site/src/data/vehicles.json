@@ -1,191 +1,5 @@
 [
   {
-    "year": 2014,
-    "make": "Chevrolet",
-    "model": "Cruze",
-    "trim": "1LT",
-    "price": 5995,
-    "mileage": 103597,
-    "exteriorColor": "Blue",
-    "interiorColor": "Black",
-    "engine": "1.4L I4",
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "fuelType": "Gasoline",
-    "bodyStyle": "Sedan",
-    "bodyStyleSlug": "sedans",
-    "makeSlug": "chevrolet",
-    "vin": "1G1PC5SB9E7454238",
-    "condition": "Used",
-    "inspected": true,
-    "inspection": true,
-    "carfax": true,
-    "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
-    "stockNumber": "J10285",
-    "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202611-f2dcfd6cebcb45989e8ed1b395acfd26.jpg",
-    "photoUrls": [
-      "https://imagesdl.dealercenter.net/1289/856/202611-f2dcfd6cebcb45989e8ed1b395acfd26.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-5246fb4616144b3f81755823a399739a.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-a816b22d50624a2f981dc74022dbc92e.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-0b8a7f53036546188632504f7224f4b9.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-8f91a5dc01fa4cbcb4fe94c8011fe997.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-80bcf46ec2aa4176b07e0d0bc4ce9e05.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-f0886a1c39114706a00beea7a07211a5.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-96fd49fced124d16aacc7b3e40fbe8bb.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-aa64f36ca00d4753aedfea0d68f83b63.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-557ac87b7a6b4ae29e4480eb19cb27dd.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-af7049a457274f90850b27f57ae7fbd0.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-f2e82b72d7d5413b83b943f94c1f7e71.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-a3eeba65cf1944ee8bf6b7f85e0ebbe9.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-490cf5cc01344a218dc091854ef88d30.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-47f6d480100f49b0907ee2718bc0e261.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-c7c19d4d32514e2c98e3965e73609bbd.jpg"
-    ],
-    "photos": {
-      "exterior": 16,
-      "interior": 0,
-      "source": "dealercenter"
-    },
-    "status": "available",
-    "slug": "2014-chevrolet-cruze-1lt-j10285",
-    "dateAdded": "2026-11-06",
-    "featured": true,
-    "sortOrder": 0,
-    "dealRating": "GOOD_PRICE",
-    "priceSavings": 319,
-    "description": "2014 Chevrolet Cruze 1LT: 38 highway mpg, turbocharged, remote start, power driver seat, Bluetooth, alloy wheels. Black over black cloth, 6 speed automatic, 1.4L turbocharged four cylinder. The compact sedan for a Skokie commuter who wants a quiet, solid feeling car with a small fuel bill and a small payment, with no dealer fees. Key features: 1.4L ECOTEC turbocharged four cylinder with 138 horsepower and 148 lb ft of torque, 6 speed automatic, 26 city and 38 highway mpg, remote vehicle start for cold mornings, remote keyless entry, power driver seat, Bluetooth hands free phone, cruise control, air conditioning, 16 inch alloy wheels, AM FM CD audio with SiriusXM satellite radio ready and an auxiliary input, cloth seats, power windows, locks and mirrors, rear defroster, ten standard airbags including side and overhead airbags, traction control and ABS. A 15 cubic foot trunk, one of the biggest in the compact class. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
-    "highlights": [
-      "1LT trim",
-      "103,597 miles",
-      "Fully inspected, free CARFAX"
-    ],
-    "features": [
-      "Remote start",
-      "Push button start",
-      "Turbocharged engine",
-      "Bluetooth",
-      "Power driver seat",
-      "Alloy wheels",
-      "Cruise control",
-      "SiriusXM ready"
-    ],
-    "photoPrefix": "2014-chevrolet-cruze-1lt",
-    "photoPath": "",
-    "dealerCenterUrl": "",
-    "featureTiers": {
-      "headline": [
-        {
-          "label": "36 MPG highway",
-          "sub": "26 city, EPA estimate",
-          "icon": "local_gas_station"
-        }
-      ],
-      "love": [
-        {
-          "label": "Remote start",
-          "icon": "key",
-          "group": "Winter ready"
-        },
-        {
-          "label": "Push button start",
-          "icon": "power_settings_new",
-          "group": "Comfort"
-        },
-        {
-          "label": "Turbocharged engine",
-          "icon": "bolt",
-          "group": "Performance"
-        },
-        {
-          "label": "Bluetooth",
-          "icon": "bluetooth",
-          "group": "Tech"
-        },
-        {
-          "label": "Power driver seat",
-          "icon": "chair",
-          "group": "Comfort"
-        },
-        {
-          "label": "Alloy wheels",
-          "icon": "radio_button_unchecked",
-          "group": "Wheels and exterior"
-        }
-      ],
-      "comfort": [
-        "Cruise control",
-        "SiriusXM ready"
-      ],
-      "standard": [
-        "Air conditioning",
-        "Power locks",
-        "Power mirrors",
-        "Power windows",
-        "Rear defroster",
-        "AM/FM stereo",
-        "Aux input",
-        "CD player",
-        "Cloth seats",
-        "ABS brakes",
-        "Automatic transmission",
-        "Overhead airbags",
-        "Side airbags",
-        "Traction control"
-      ],
-      "groups": {
-        "Winter ready": [
-          "Remote start"
-        ],
-        "Tech": [
-          "Bluetooth",
-          "SiriusXM ready"
-        ],
-        "Comfort": [
-          "Push button start",
-          "Power driver seat",
-          "Cruise control"
-        ],
-        "Performance": [
-          "Turbocharged engine"
-        ],
-        "Wheels and exterior": [
-          "Alloy wheels"
-        ],
-        "Standard": [
-          "Air conditioning",
-          "Power locks",
-          "Power mirrors",
-          "Power windows",
-          "Rear defroster",
-          "AM/FM stereo",
-          "Aux input",
-          "CD player",
-          "Cloth seats",
-          "ABS brakes",
-          "Automatic transmission",
-          "Overhead airbags",
-          "Side airbags",
-          "Traction control"
-        ]
-      }
-    },
-    "mpg": "26 city / 36 hwy",
-    "mpgCity": 26,
-    "mpgHwy": 36,
-    "winter": {
-      "have": [
-        {
-          "key": "remote_start",
-          "label": "Remote start",
-          "icon": "key"
-        }
-      ],
-      "count": 1,
-      "total": 6,
-      "extras": []
-    }
-  },
-  {
     "year": 2013,
     "make": "Nissan",
     "model": "Altima",
@@ -728,261 +542,6 @@
       "extras": []
     },
     "photoPrefix": "2016-volkswagen-golf-tsi-se-hatchback",
-    "photoPath": "",
-    "dealerCenterUrl": ""
-  },
-  {
-    "year": 2018,
-    "make": "Subaru",
-    "model": "Outback",
-    "trim": "2.5i Limited",
-    "price": 14450,
-    "mileage": 85459,
-    "exteriorColor": "White",
-    "interiorColor": "Black",
-    "engine": "175 hp 2.5L H4",
-    "transmission": "CVT",
-    "drivetrain": "AWD",
-    "fuelType": "Gasoline",
-    "bodyStyle": "Wagon",
-    "bodyStyleSlug": "wagons",
-    "makeSlug": "subaru",
-    "vin": "4S4BSAKCXJ3314086",
-    "condition": "Used",
-    "inspected": true,
-    "inspection": true,
-    "carfax": true,
-    "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
-    "stockNumber": "J10271",
-    "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202612-ee7b6ae72f1f4371b29e3f24ee1aaa64.jpg",
-    "photoUrls": [
-      "https://imagesdl.dealercenter.net/1289/856/202612-ee7b6ae72f1f4371b29e3f24ee1aaa64.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-b83426bf6c86444d87262daf12d9960d.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-505d5b42e1054c53863af2b9ec2e6f7b.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-e2f578910dd248dcaccb0352fca48ee3.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-2c6add38f95b4c57bae9af9e7c022b5d.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-336f8d0e5ce24ca8bd7cffc32f847eed.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-48a7480a27df4835a1e451c3ee3d714a.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-76e60fa2b2a84dd489ab98fd8e7b4c7f.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-b74ef5c97cc64f35bf59f3e8fdbb67c8.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-8d01aa9069ce474989c38c18f7f975f1.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-1207d45268f94c48878cf51d2592f3c4.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-cc08f8c087f84ab282c3f010bf2c6335.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-986bec34a19d4f039702676376cae64d.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-d27836b5e0b54315bbbe6c1ec1d149dd.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-199c97e399764703bcfd7af77691c24a.jpg"
-    ],
-    "photos": {
-      "exterior": 15,
-      "interior": 0,
-      "source": "dealercenter"
-    },
-    "status": "available",
-    "slug": "2018-subaru-outback-2-5i-limited-j10271",
-    "dateAdded": "2026-12-04",
-    "featured": true,
-    "sortOrder": 0,
-    "dealRating": "GOOD_PRICE",
-    "priceSavings": 1470,
-    "description": "2018 Subaru Outback 2.5i Limited: Symmetrical all wheel drive, 32 mpg highway, 8.7 inches of ground clearance, perforated leather, heated front and rear seats, Harman Kardon audio, power liftgate, moonroof, Apple CarPlay and Android Auto. White on black, Lineartronic CVT, 2.5L boxer four. The all weather wagon Chicago buyers ask for by name, with no dealer fees. Key features: 2.5 liter boxer four with 175 horsepower, Lineartronic CVT, Subaru Symmetrical all wheel drive with X Mode and 8.7 inches of ground clearance, 25 city and 32 highway, perforated leather trimmed seats, heated front and rear seats, power driver seat with memory and power passenger seat, power rear liftgate with memory height, power moonroof, Harman Kardon 12 speaker premium audio, 8 inch Starlink touchscreen with Apple CarPlay and Android Auto, Bluetooth, blind spot detection with rear cross traffic alert, rear view camera, smart key with push button start, roof rails with integrated cross bars, factory tow hitch, rear spoiler, alloy wheels. 35.5 cubic feet of cargo behind the rear seat and 73.3 with the seats folded. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today No dealer fees, transparent all in pricing Financing for all credit levels Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore. Call or text (847) 510-8947 for a same day appointment. Every car inspected. Every price transparent. Every car documented.",
-    "highlights": [
-      "2.5i Limited trim",
-      "85,459 miles",
-      "Fully inspected, free CARFAX"
-    ],
-    "features": [
-      "All wheel drive",
-      "Apple CarPlay and Android Auto",
-      "Heated front and rear seats",
-      "Leather seats",
-      "Blind spot monitor",
-      "Sunroof",
-      "Power liftgate",
-      "Harman Kardon audio",
-      "Push button start",
-      "Tow hitch",
-      "Bluetooth",
-      "Backup camera",
-      "Power driver seat",
-      "Memory seats",
-      "Roof rack",
-      "Alloy wheels",
-      "Cruise control",
-      "Rear spoiler",
-      "SiriusXM ready"
-    ],
-    "featureTiers": {
-      "headline": [
-        {
-          "label": "32 MPG highway",
-          "sub": "25 city, EPA estimate",
-          "icon": "local_gas_station"
-        },
-        {
-          "label": "All wheel drive",
-          "sub": "Chicago winters",
-          "icon": "ac_unit"
-        }
-      ],
-      "love": [
-        {
-          "label": "Apple CarPlay and Android Auto",
-          "icon": "smartphone",
-          "group": "Tech"
-        },
-        {
-          "label": "Heated front and rear seats",
-          "icon": "whatshot",
-          "group": "Winter ready"
-        },
-        {
-          "label": "Leather seats",
-          "icon": "chair",
-          "group": "Comfort"
-        },
-        {
-          "label": "Blind spot monitor",
-          "icon": "visibility",
-          "group": "Safety"
-        },
-        {
-          "label": "Sunroof",
-          "icon": "wb_sunny",
-          "group": "Comfort"
-        },
-        {
-          "label": "Power liftgate",
-          "icon": "luggage",
-          "group": "Family and cargo"
-        },
-        {
-          "label": "Harman Kardon audio",
-          "icon": "speaker",
-          "group": "Tech"
-        },
-        {
-          "label": "Push button start",
-          "icon": "power_settings_new",
-          "group": "Comfort"
-        },
-        {
-          "label": "Tow hitch",
-          "icon": "rv_hookup",
-          "group": "Family and cargo"
-        }
-      ],
-      "comfort": [
-        "Bluetooth",
-        "Backup camera",
-        "Power driver seat",
-        "Memory seats",
-        "Roof rack",
-        "Alloy wheels",
-        "Cruise control",
-        "Rear spoiler",
-        "SiriusXM ready"
-      ],
-      "standard": [
-        "Air conditioning",
-        "Power locks",
-        "Power mirrors",
-        "Power windows",
-        "Rear defroster",
-        "AM/FM stereo",
-        "Aux input",
-        "CD player",
-        "ABS brakes",
-        "Automatic transmission",
-        "Overhead airbags",
-        "Side airbags",
-        "Traction control"
-      ],
-      "groups": {
-        "Winter ready": [
-          "All wheel drive",
-          "Heated front and rear seats"
-        ],
-        "Tech": [
-          "Apple CarPlay and Android Auto",
-          "Harman Kardon audio",
-          "Bluetooth",
-          "SiriusXM ready"
-        ],
-        "Comfort": [
-          "Leather seats",
-          "Sunroof",
-          "Push button start",
-          "Power driver seat",
-          "Memory seats",
-          "Cruise control"
-        ],
-        "Safety": [
-          "Blind spot monitor",
-          "Backup camera"
-        ],
-        "Family and cargo": [
-          "Power liftgate",
-          "Tow hitch",
-          "Roof rack"
-        ],
-        "Wheels and exterior": [
-          "Alloy wheels",
-          "Rear spoiler"
-        ],
-        "Standard": [
-          "Air conditioning",
-          "Power locks",
-          "Power mirrors",
-          "Power windows",
-          "Rear defroster",
-          "AM/FM stereo",
-          "Aux input",
-          "CD player",
-          "ABS brakes",
-          "Automatic transmission",
-          "Overhead airbags",
-          "Side airbags",
-          "Traction control"
-        ]
-      }
-    },
-    "mpg": "25 city / 32 hwy",
-    "mpgCity": 25,
-    "mpgHwy": 32,
-    "winter": {
-      "have": [
-        {
-          "key": "awd",
-          "label": "All wheel drive",
-          "icon": "ac_unit"
-        },
-        {
-          "key": "heated_front",
-          "label": "Heated front seats",
-          "icon": "whatshot"
-        },
-        {
-          "key": "heated_rear",
-          "label": "Heated rear seats",
-          "icon": "whatshot"
-        },
-        {
-          "key": "snow_mode",
-          "label": "Snow or lock mode",
-          "icon": "landscape"
-        }
-      ],
-      "count": 4,
-      "total": 6,
-      "extras": [
-        {
-          "key": "clearance",
-          "label": "8.7 inches of ground clearance",
-          "icon": "height"
-        }
-      ]
-    },
-    "photoPrefix": "2018-subaru-outback-2-5i-limited",
     "photoPath": "",
     "dealerCenterUrl": ""
   },
@@ -3550,6 +3109,194 @@
       "total": 6,
       "extras": []
     }
+  },
+  {
+    "year": 2014,
+    "make": "Chevrolet",
+    "model": "Cruze",
+    "trim": "1LT",
+    "price": 5995,
+    "mileage": 103597,
+    "exteriorColor": "Blue",
+    "interiorColor": "Black",
+    "engine": "1.4L I4",
+    "transmission": "Automatic",
+    "drivetrain": "FWD",
+    "fuelType": "Gasoline",
+    "bodyStyle": "Sedan",
+    "bodyStyleSlug": "sedans",
+    "makeSlug": "chevrolet",
+    "vin": "1G1PC5SB9E7454238",
+    "condition": "Used",
+    "inspected": true,
+    "inspection": true,
+    "carfax": true,
+    "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
+    "stockNumber": "J10285",
+    "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202611-f2dcfd6cebcb45989e8ed1b395acfd26.jpg",
+    "photoUrls": [
+      "https://imagesdl.dealercenter.net/1289/856/202611-f2dcfd6cebcb45989e8ed1b395acfd26.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-5246fb4616144b3f81755823a399739a.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-a816b22d50624a2f981dc74022dbc92e.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-0b8a7f53036546188632504f7224f4b9.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-8f91a5dc01fa4cbcb4fe94c8011fe997.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-80bcf46ec2aa4176b07e0d0bc4ce9e05.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-f0886a1c39114706a00beea7a07211a5.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-96fd49fced124d16aacc7b3e40fbe8bb.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-aa64f36ca00d4753aedfea0d68f83b63.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-557ac87b7a6b4ae29e4480eb19cb27dd.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-af7049a457274f90850b27f57ae7fbd0.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-f2e82b72d7d5413b83b943f94c1f7e71.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-a3eeba65cf1944ee8bf6b7f85e0ebbe9.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-490cf5cc01344a218dc091854ef88d30.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-47f6d480100f49b0907ee2718bc0e261.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-c7c19d4d32514e2c98e3965e73609bbd.jpg"
+    ],
+    "photos": {
+      "exterior": 16,
+      "interior": 0,
+      "source": "dealercenter"
+    },
+    "status": "sold",
+    "slug": "2014-chevrolet-cruze-1lt-j10285",
+    "dateAdded": "2026-11-06",
+    "featured": true,
+    "sortOrder": 0,
+    "dealRating": "GOOD_PRICE",
+    "priceSavings": 319,
+    "description": "2014 Chevrolet Cruze 1LT: 38 highway mpg, turbocharged, remote start, power driver seat, Bluetooth, alloy wheels. Black over black cloth, 6 speed automatic, 1.4L turbocharged four cylinder. The compact sedan for a Skokie commuter who wants a quiet, solid feeling car with a small fuel bill and a small payment, with no dealer fees. Key features: 1.4L ECOTEC turbocharged four cylinder with 138 horsepower and 148 lb ft of torque, 6 speed automatic, 26 city and 38 highway mpg, remote vehicle start for cold mornings, remote keyless entry, power driver seat, Bluetooth hands free phone, cruise control, air conditioning, 16 inch alloy wheels, AM FM CD audio with SiriusXM satellite radio ready and an auxiliary input, cloth seats, power windows, locks and mirrors, rear defroster, ten standard airbags including side and overhead airbags, traction control and ABS. A 15 cubic foot trunk, one of the biggest in the compact class. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
+    "highlights": [
+      "1LT trim",
+      "103,597 miles",
+      "Fully inspected, free CARFAX"
+    ],
+    "features": [
+      "Remote start",
+      "Push button start",
+      "Turbocharged engine",
+      "Bluetooth",
+      "Power driver seat",
+      "Alloy wheels",
+      "Cruise control",
+      "SiriusXM ready"
+    ],
+    "photoPrefix": "2014-chevrolet-cruze-1lt",
+    "photoPath": "",
+    "dealerCenterUrl": "",
+    "featureTiers": {
+      "headline": [
+        {
+          "label": "36 MPG highway",
+          "sub": "26 city, EPA estimate",
+          "icon": "local_gas_station"
+        }
+      ],
+      "love": [
+        {
+          "label": "Remote start",
+          "icon": "key",
+          "group": "Winter ready"
+        },
+        {
+          "label": "Push button start",
+          "icon": "power_settings_new",
+          "group": "Comfort"
+        },
+        {
+          "label": "Turbocharged engine",
+          "icon": "bolt",
+          "group": "Performance"
+        },
+        {
+          "label": "Bluetooth",
+          "icon": "bluetooth",
+          "group": "Tech"
+        },
+        {
+          "label": "Power driver seat",
+          "icon": "chair",
+          "group": "Comfort"
+        },
+        {
+          "label": "Alloy wheels",
+          "icon": "radio_button_unchecked",
+          "group": "Wheels and exterior"
+        }
+      ],
+      "comfort": [
+        "Cruise control",
+        "SiriusXM ready"
+      ],
+      "standard": [
+        "Air conditioning",
+        "Power locks",
+        "Power mirrors",
+        "Power windows",
+        "Rear defroster",
+        "AM/FM stereo",
+        "Aux input",
+        "CD player",
+        "Cloth seats",
+        "ABS brakes",
+        "Automatic transmission",
+        "Overhead airbags",
+        "Side airbags",
+        "Traction control"
+      ],
+      "groups": {
+        "Winter ready": [
+          "Remote start"
+        ],
+        "Tech": [
+          "Bluetooth",
+          "SiriusXM ready"
+        ],
+        "Comfort": [
+          "Push button start",
+          "Power driver seat",
+          "Cruise control"
+        ],
+        "Performance": [
+          "Turbocharged engine"
+        ],
+        "Wheels and exterior": [
+          "Alloy wheels"
+        ],
+        "Standard": [
+          "Air conditioning",
+          "Power locks",
+          "Power mirrors",
+          "Power windows",
+          "Rear defroster",
+          "AM/FM stereo",
+          "Aux input",
+          "CD player",
+          "Cloth seats",
+          "ABS brakes",
+          "Automatic transmission",
+          "Overhead airbags",
+          "Side airbags",
+          "Traction control"
+        ]
+      }
+    },
+    "mpg": "26 city / 36 hwy",
+    "mpgCity": 26,
+    "mpgHwy": 36,
+    "winter": {
+      "have": [
+        {
+          "key": "remote_start",
+          "label": "Remote start",
+          "icon": "key"
+        }
+      ],
+      "count": 1,
+      "total": 6,
+      "extras": []
+    },
+    "sold_date": "2026-12-06",
+    "missing_since": "2026-12-06T06:30:26.004Z"
   },
   {
     "year": 2015,
