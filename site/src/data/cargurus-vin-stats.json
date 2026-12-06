@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-05T23:40:28.352Z",
-  "period_start": "2026-11-28",
-  "period_end": "2026-12-05",
+  "last_updated": "2026-12-06T00:30:13.698Z",
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-06",
   "by_vin": {
     "3VVVX7B25RM005747": {
-      "srp_views": 157,
-      "vdp_views": 46,
-      "leads_email": 0,
+      "srp_views": 136,
+      "vdp_views": 38,
+      "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 2,
@@ -22,8 +22,8 @@
       "map_clicks": 0
     },
     "5N1AZ2MH6FN251280": {
-      "srp_views": 245,
-      "vdp_views": 10,
+      "srp_views": 224,
+      "vdp_views": 9,
       "leads_email": 0,
       "leads_phone": 1,
       "leads_chat": 0,
@@ -31,9 +31,9 @@
       "map_clicks": 0
     },
     "WA1D7AFP0GA094726": {
-      "srp_views": 447,
-      "vdp_views": 31,
-      "leads_email": 0,
+      "srp_views": 409,
+      "vdp_views": 28,
+      "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,
@@ -49,8 +49,8 @@
       "map_clicks": 0
     },
     "1G1PC5SB9E7454238": {
-      "srp_views": 439,
-      "vdp_views": 16,
+      "srp_views": 397,
+      "vdp_views": 15,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -67,8 +67,8 @@
       "map_clicks": 0
     },
     "KNAFU4A25D5728313": {
-      "srp_views": 257,
-      "vdp_views": 5,
+      "srp_views": 224,
+      "vdp_views": 4,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -76,8 +76,8 @@
       "map_clicks": 0
     },
     "JN8AF5MR5FT510459": {
-      "srp_views": 444,
-      "vdp_views": 15,
+      "srp_views": 390,
+      "vdp_views": 14,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -85,8 +85,8 @@
       "map_clicks": 0
     },
     "WAUGFAFC8GN006353": {
-      "srp_views": 456,
-      "vdp_views": 47,
+      "srp_views": 390,
+      "vdp_views": 37,
       "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -94,8 +94,8 @@
       "map_clicks": 0
     },
     "YV4A22PK8G1072955": {
-      "srp_views": 211,
-      "vdp_views": 7,
+      "srp_views": 170,
+      "vdp_views": 4,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -103,17 +103,17 @@
       "map_clicks": 0
     },
     "JTEZT14R470027866": {
-      "srp_views": 1556,
-      "vdp_views": 144,
-      "leads_email": 0,
+      "srp_views": 1368,
+      "vdp_views": 122,
+      "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 3,
       "map_clicks": 0
     },
     "KNALN4D73F5184873": {
-      "srp_views": 69,
-      "vdp_views": 3,
+      "srp_views": 39,
+      "vdp_views": 1,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -121,17 +121,17 @@
       "map_clicks": 0
     },
     "5XYZUDLB3FG235494": {
-      "srp_views": 268,
-      "vdp_views": 24,
+      "srp_views": 234,
+      "vdp_views": 23,
       "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 2,
-      "map_clicks": 0
+      "map_clicks": 1
     },
     "3VW217AU4GM047262": {
-      "srp_views": 427,
-      "vdp_views": 8,
+      "srp_views": 375,
+      "vdp_views": 7,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -139,7 +139,7 @@
       "map_clicks": 0
     },
     "KM8J3CA48HU259737": {
-      "srp_views": 226,
+      "srp_views": 198,
       "vdp_views": 9,
       "leads_email": 0,
       "leads_phone": 0,
@@ -148,17 +148,17 @@
       "map_clicks": 0
     },
     "KNDMB5C14G6201419": {
-      "srp_views": 348,
-      "vdp_views": 33,
-      "leads_email": 0,
+      "srp_views": 304,
+      "vdp_views": 30,
+      "leads_email": 2,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,
       "map_clicks": 0
     },
     "1N4AL3AP5DC227543": {
-      "srp_views": 315,
-      "vdp_views": 22,
+      "srp_views": 276,
+      "vdp_views": 19,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
