@@ -1,6 +1,6 @@
 {
   "source": "pka_hub.db ma_vehicles",
-  "generated_at": "2026-12-07T06:30:05.443Z",
+  "generated_at": "2026-12-07T18:00:05.329Z",
   "by_vin": {
     "JTJBK1BA4E2462410": "AWD",
     "1FMCU0J95HUE21095": "Titanium",
@@ -202,6 +202,7 @@
     "2G58J3TZ0R9101092": "STD Roof Cargo",
     "JM1DE1LY2E0176310": "Touring",
     "KM8J3CAL2MU288555": "SEL",
-    "WDCTG4GB6JJ407110": "GLA 250 4MATIC"
+    "WDCTG4GB6JJ407110": "GLA 250 4MATIC",
+    "5XYKW4A73EG445747": "SX"
   }
 }
