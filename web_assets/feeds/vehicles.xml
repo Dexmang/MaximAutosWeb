@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-06T23:47:23.967Z</lastBuildDate>
+  <lastBuildDate>2026-12-07T00:30:15.250Z</lastBuildDate>
   <item>
     <g:id>1N4AL3AP5DC227543</g:id>
     <g:title>2013 Nissan Altima 2.5 SV</g:title>
@@ -40,7 +40,7 @@
     <g:color>Gray</g:color>
     <g:trim>2.5 SV</g:trim>
     <g:body_style>sedan</g:body_style>
-    <g:custom_label_0>age_0_30</g:custom_label_0>
+    <g:custom_label_0>age_31_60</g:custom_label_0>
     <g:custom_label_1>sedan</g:custom_label_1>
     <g:custom_label_2>price_under_8k</g:custom_label_2>
     <g:custom_label_3>cg_good_deal</g:custom_label_3>
@@ -1010,7 +1010,7 @@
     <g:color>Silver</g:color>
     <g:trim>EX</g:trim>
     <g:body_style>sedan</g:body_style>
-    <g:custom_label_0>age_0_30</g:custom_label_0>
+    <g:custom_label_0>age_31_60</g:custom_label_0>
     <g:custom_label_1>sedan</g:custom_label_1>
     <g:custom_label_2>price_under_8k</g:custom_label_2>
     <g:custom_label_3>cg_fair_deal</g:custom_label_3>
