@@ -1,6 +1,6 @@
 {
   "source": "https://www.cargurus.com/Cars/m-Maxim-Autos-sp457703",
-  "fetchedAt": "2026-12-07T00:30:05Z",
+  "fetchedAt": "2026-12-07T06:00:04Z",
   "note": "CarGurus deal ratings read from the PKA machine (the GitHub runner gets HTTP 406). build-inventory.js uses this when its own fetch fails and only applies a rating whose cgPrice equals the DealerCenter price.",
   "by_vin": {
     "1N4AL3AP5DC227543": {
@@ -17,7 +17,7 @@
       "priceSavings": 0,
       "cgPrice": 14995,
       "imv": null,
-      "daysOnMarket": 15
+      "daysOnMarket": 16
     },
     "3VW217AU4GM047262": {
       "stock": "J10291",
@@ -25,7 +25,7 @@
       "priceSavings": -121,
       "cgPrice": 9945,
       "imv": 9824,
-      "daysOnMarket": 12
+      "daysOnMarket": 13
     },
     "5N1AZ2MH6FN251280": {
       "stock": "J10251",
@@ -33,7 +33,7 @@
       "priceSavings": 1204,
       "cgPrice": 10950,
       "imv": 12154,
-      "daysOnMarket": 82
+      "daysOnMarket": 83
     },
     "5XYZUDLB3FG235494": {
       "stock": "J10289",
@@ -57,7 +57,7 @@
       "priceSavings": -121,
       "cgPrice": 9995,
       "imv": 9874,
-      "daysOnMarket": 18
+      "daysOnMarket": 19
     },
     "JTEZT14R470027866": {
       "stock": "J10287",
@@ -65,7 +65,7 @@
       "priceSavings": -441,
       "cgPrice": 14950,
       "imv": 14509,
-      "daysOnMarket": 18
+      "daysOnMarket": 19
     },
     "KM8J3CA48HU259737": {
       "stock": "J10277",
@@ -73,7 +73,7 @@
       "priceSavings": 1224,
       "cgPrice": 10450,
       "imv": 11674,
-      "daysOnMarket": 40
+      "daysOnMarket": 41
     },
     "KM8J3CAL2MU288555": {
       "stock": "J10297",
@@ -97,7 +97,7 @@
       "priceSavings": 580,
       "cgPrice": 7995,
       "imv": 8575,
-      "daysOnMarket": 40
+      "daysOnMarket": 41
     },
     "WAUGFAFC8GN006353": {
       "stock": "J10282",
@@ -105,7 +105,7 @@
       "priceSavings": 289,
       "cgPrice": 10995,
       "imv": 11284,
-      "daysOnMarket": 29
+      "daysOnMarket": 30
     },
     "WDCTG4GB6JJ407110": {
       "stock": "J10298",
