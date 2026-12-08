@@ -1,6 +1,6 @@
 {
   "source": "https://www.cargurus.com/Cars/m-Maxim-Autos-sp457703",
-  "fetchedAt": "2026-12-07T18:00:05Z",
+  "fetchedAt": "2026-12-08T00:30:04Z",
   "note": "CarGurus deal ratings read from the PKA machine (the GitHub runner gets HTTP 406). build-inventory.js uses this when its own fetch fails and only applies a rating whose cgPrice equals the DealerCenter price.",
   "by_vin": {
     "1N4AL3AP5DC227543": {
@@ -9,7 +9,7 @@
       "priceSavings": 672,
       "cgPrice": 6950,
       "imv": 7622,
-      "daysOnMarket": 31
+      "daysOnMarket": 32
     },
     "3VVVX7B25RM005747": {
       "stock": "J10290",
@@ -17,7 +17,7 @@
       "priceSavings": 0,
       "cgPrice": 14995,
       "imv": null,
-      "daysOnMarket": 16
+      "daysOnMarket": 17
     },
     "3VW217AU4GM047262": {
       "stock": "J10291",
@@ -41,7 +41,7 @@
       "priceSavings": 501,
       "cgPrice": 9995,
       "imv": 10496,
-      "daysOnMarket": 17
+      "daysOnMarket": 18
     },
     "JM1DE1LY2E0176310": {
       "stock": "J10296",
@@ -49,7 +49,7 @@
       "priceSavings": 204,
       "cgPrice": 7495,
       "imv": 7699,
-      "daysOnMarket": 2
+      "daysOnMarket": 3
     },
     "JN8AF5MR5FT510459": {
       "stock": "J10288",
@@ -81,7 +81,7 @@
       "priceSavings": -299,
       "cgPrice": 13450,
       "imv": 13151,
-      "daysOnMarket": 2
+      "daysOnMarket": 3
     },
     "KNAFU4A25D5728313": {
       "stock": "J10283",
@@ -89,7 +89,7 @@
       "priceSavings": 402,
       "cgPrice": 6495,
       "imv": 6897,
-      "daysOnMarket": 31
+      "daysOnMarket": 32
     },
     "KNDMB5C14G6201419": {
       "stock": "J10278",
@@ -105,7 +105,7 @@
       "priceSavings": 289,
       "cgPrice": 10995,
       "imv": 11284,
-      "daysOnMarket": 30
+      "daysOnMarket": 31
     },
     "WDCTG4GB6JJ407110": {
       "stock": "J10298",
@@ -113,7 +113,7 @@
       "priceSavings": 1727,
       "cgPrice": 13995,
       "imv": 15722,
-      "daysOnMarket": 2
+      "daysOnMarket": 3
     },
     "YV4A22PK8G1072955": {
       "stock": "J10268",
