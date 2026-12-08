@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-08T23:00:12.991Z",
+  "last_updated": "2026-12-08T23:30:15.306Z",
   "period": {
     "start": "2026-12-01",
     "end": "2026-12-08"
   },
   "totals": {
     "impressions": 0,
-    "srp_views": 6146,
-    "vdp_views": 407,
+    "srp_views": 6217,
+    "vdp_views": 408,
     "leads_total": 0,
     "leads_email": 11,
     "leads_phone": 1,
@@ -18,7 +18,7 @@
   "daily": [
     {
       "date": "2026-12-08",
-      "impressions": 460,
+      "impressions": 531,
       "srp_views": 0,
       "vdp_views": 0,
       "leads_total": 3,
@@ -116,9 +116,9 @@
   "raw": {
     "daily_stats": [
       {
-        "impressions": 460,
+        "impressions": 531,
         "leads": 3,
-        "clicks": 38,
+        "clicks": 39,
         "date": "2026-12-08"
       },
       {
@@ -165,8 +165,8 @@
       }
     ],
     "leads_email": 11,
-    "srps": 6146,
-    "vdps": 407,
+    "srps": 6217,
+    "vdps": 408,
     "chat_leads": 0,
     "sms_leads": 1,
     "phone_leads": 1,
