@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T06:30:18.431Z",
+  "last_updated": "2026-12-09T07:00:26.722Z",
   "period_start": "2026-12-02",
   "period_end": "2026-12-09",
   "by_vin": {
@@ -111,18 +111,18 @@
       "website_clicks": 2,
       "map_clicks": 0
     },
-    "5XYZUDLB3FG235494": {
-      "srp_views": 280,
-      "vdp_views": 18,
+    "3VW217AU4GM047262": {
+      "srp_views": 396,
+      "vdp_views": 3,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,
       "map_clicks": 0
     },
-    "3VW217AU4GM047262": {
-      "srp_views": 396,
-      "vdp_views": 3,
+    "5XYZUDLB3FG235494": {
+      "srp_views": 280,
+      "vdp_views": 18,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
