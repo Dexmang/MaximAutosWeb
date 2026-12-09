@@ -1,6 +1,7 @@
 from http.server import BaseHTTPRequestHandler
 import hashlib
 import hmac
+import html
 import json
 import os
 import re
@@ -40,11 +41,13 @@ REJECT_MESSAGES = {
         "missing_name": "Please enter your first and last name.",
         "bad_phone": "Please enter a valid 10 digit cell phone number.",
         "bad_email": "Please enter a valid email address.",
+        "no_consent": "Please check the box that authorizes the credit check.",
     },
     "es": {
         "missing_name": "Por favor ingrese su nombre y apellido.",
         "bad_phone": "Por favor ingrese un numero de celular valido de 10 digitos.",
         "bad_email": "Por favor ingrese un correo electronico valido.",
+        "no_consent": "Por favor marca la casilla que autoriza la revision de credito.",
     },
 }
 
@@ -132,6 +135,9 @@ def _screen(data: dict, headers: dict):
         return "reject", ["bad_phone"]
     if not _valid_email(data.get("buyer_email")):
         return "reject", ["bad_email"]
+    # v2 form sends credit_consent; a page loaded before the 2026-12-09 deploy sends only privacy_consent.
+    if str(data.get("credit_consent", "")) != "yes" and str(data.get("privacy_consent", "")) != "yes":
+        return "reject", ["no_consent"]
 
     # Soft signals. Each one matches the Aug/Sep bot; none alone condemns a human.
     score = 0
@@ -198,30 +204,38 @@ def _send_alert(data: dict, blob_url: str, view_url: str) -> None:
     if not api_key:
         return
 
+    e = lambda v: html.escape(str(v if v not in (None, "") else "N/A"))
     name = f"{data.get('buyer_first_name', '')} {data.get('buyer_last_name', '')}".strip()
     phone = data.get("buyer_cell_phone", "N/A")
-    email = data.get("buyer_email", "N/A")
-    employer = data.get("buyer_employer", "N/A")
-    income = data.get("buyer_monthly_income", "N/A")
+    car = " ".join(str(data.get(k) or "") for k in ("vehicle_year", "vehicle_make", "vehicle_model")).strip()
+    co = f"{data.get('cobuyer_first_name', '')} {data.get('cobuyer_last_name', '')}".strip()
+    rows = [
+        ("Name", name),
+        ("Phone", phone),
+        ("Email", data.get("buyer_email")),
+        ("Work", f"{data.get('buyer_employment_status') or ''}, {data.get('buyer_employer') or 'no employer listed'}"),
+        ("Monthly income", f"${data.get('buyer_monthly_income')}" if data.get("buyer_monthly_income") else ""),
+        ("Housing", f"{data.get('buyer_housing_type') or ''} ${data.get('buyer_monthly_housing') or 0}"),
+        ("Car", f"{car} ({data.get('vehicle_stock')})" if data.get("vehicle_stock") else "Not picked"),
+        ("Down payment", f"${data.get('vehicle_down_payment')}" if data.get("vehicle_down_payment") else ""),
+        ("Second applicant", f"{co} ({data.get('cobuyer_relationship') or ''})" if co else "None"),
+        ("Trade", " ".join(str(data.get(k) or "") for k in ("trade_year", "trade_make", "trade_model")).strip() or "None"),
+        ("Language", "Spanish" if data.get("_lang") == "es" else "English"),
+    ]
+    table = "".join(f"<tr><td style='padding:3px 12px 3px 0;color:#555'><b>{e(k)}</b></td><td>{e(v)}</td></tr>" for k, v in rows)
 
-    html = f"""
-    <h2 style="color:#0a2540">New Credit Application — Maxim Autos</h2>
-    <table>
-      <tr><td><b>Name</b></td><td>{name}</td></tr>
-      <tr><td><b>Phone</b></td><td>{phone}</td></tr>
-      <tr><td><b>Email</b></td><td>{email}</td></tr>
-      <tr><td><b>Employer</b></td><td>{employer}</td></tr>
-      <tr><td><b>Monthly Income</b></td><td>${income}</td></tr>
-    </table>
+    html_body = f"""
+    <h2 style="color:#0a2540">New Credit Application, Maxim Autos</h2>
+    <table>{table}</table>
     <br>
     <p>
       <a href="{view_url}" style="display:inline-block;background:#0a2540;color:#fff;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:700;font-size:15px">
         View Full Application
       </a>
     </p>
-    <br>
-    <p><b>To fill DealerCenter automatically, run:</b></p>
-    <pre>python db_tools/dc_credit_fill.py --url "{blob_url}"</pre>
+    <p style="color:#555;font-size:13px">To file it in the hub: open the application, copy the JSON in the page's
+    <code>maxim-app-export</code> block, and run <code>python db_tools/db_credit_apps.py import --json -</code>.
+    SSN and DL numbers stay in the encrypted record only.</p>
     """
 
     payload = json.dumps(
@@ -229,7 +243,7 @@ def _send_alert(data: dict, blob_url: str, view_url: str) -> None:
             "from": "Maxim Autos <onboarding@resend.dev>",
             "to": ["frostjay1@gmail.com"],
             "subject": f"New Credit App — {name} — {phone}",
-            "html": html,
+            "html": html_body,
         }
     ).encode()
 
@@ -279,7 +293,9 @@ class handler(BaseHTTPRequestHandler):
             headers = {k.lower(): v for k, v in self.headers.items()}
             ip = (headers.get("x-forwarded-for", "") or headers.get("x-real-ip", "") or "").split(",")[0].strip()
             ua = (headers.get("user-agent", "") or "")[:200]
-            lang = "es" if "/es/" in (headers.get("referer", "") or "") else "en"
+            lang = str(data.get("_lang", "") or "")
+            if lang not in ("en", "es"):
+                lang = "es" if "/es/" in (headers.get("referer", "") or "") else "en"
 
             verdict, reasons = _screen(data, headers)
 
@@ -304,10 +320,15 @@ class handler(BaseHTTPRequestHandler):
                 return
 
             fill_ms = _fill_ms(data)
-            for key in ("_subject", "_gotcha", "privacy_consent", "_js", "_t"):
+            now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            for key in ("_subject", "_gotcha", "_js", "_t", "_lang"):
                 data.pop(key, None)
+            # Blank optional fields add nothing; keep the record to what the applicant gave.
+            data = {k: v for k, v in data.items() if v not in (None, "")}
+            data["_lang"] = lang
             data["_meta"] = {
-                "submitted_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                "submitted_at": now,
+                "consent_at": now if data.get("credit_consent") == "yes" else "",
                 "ip": ip,
                 "ua": ua,
                 "origin": headers.get("origin", ""),

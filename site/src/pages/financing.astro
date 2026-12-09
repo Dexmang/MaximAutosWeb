@@ -236,7 +236,7 @@ const faqSchema = {
         <p class="text-gray-600 text-lg">No obligation. No impact to your credit score.</p>
       </div>
 
-      <form id="financing-form" action="https://formspree.io/f/xpqkwodb" method="POST" class="space-y-6 bg-surface p-8 rounded-2xl border border-gray-200">
+      <form id="financing-form" data-apply-href={`${base}/apply`} action="https://formspree.io/f/xpqkwodb" method="POST" class="space-y-6 bg-surface p-8 rounded-2xl border border-gray-200">
         <input type="hidden" name="_subject" value="Financing Pre-Qualification, Maxim Autos" />
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
         <div>
@@ -431,7 +431,28 @@ const faqSchema = {
     }).then(function (res) {
       if (res.ok) {
         if (window.maximLead) window.maximLead('financing_form');  /* fires only on a confirmed successful submission */
-        form.innerHTML = '<div class="text-center py-12"><span class="material-symbols-outlined text-5xl text-green-500 mb-4 block" style="font-variation-settings:\'FILL\' 1;">check_circle</span><h3 class="font-headline text-xl font-bold text-navy mb-2">Pre-Qualification Submitted!</h3><p class="text-gray-600 mb-4">Jerry will follow up with financing options. Usually same day.</p><a href="sms:8475108947&body=Hi Jerry, I just submitted a financing pre-qualification on your website." class="inline-flex items-center gap-2 bg-orange text-white px-6 py-3 rounded-xl font-bold hover:bg-orange-dark transition-colors"><span class="material-symbols-outlined" style="font-variation-settings:\'FILL\' 1;">sms</span>Text Jerry to Follow Up</a></div>';
+        /* Hand the prequal to the full application: name, email and phone ride in sessionStorage
+           (never the URL), the stock number of the car they were looking at rides in the link. */
+        var full = (document.getElementById('fin-name').value || '').trim().split(/\s+/);
+        var stockEl = form.elements['car_viewed_stock'];
+        var stock = stockEl ? String(stockEl.value || '').trim() : '';
+        try {
+          sessionStorage.setItem('maxim_prefill', JSON.stringify({
+            first: full[0] || '', last: full.slice(1).join(' '),
+            email: (document.getElementById('fin-email').value || '').trim(),
+            phone: (document.getElementById('fin-phone').value || '').trim()
+          }));
+        } catch (x) {}
+        var applyUrl = (form.getAttribute('data-apply-href') || '/apply') + (stock ? '?stock=' + encodeURIComponent(stock) : '');
+        form.innerHTML = '<div class="text-center py-10"><span class="material-symbols-outlined text-5xl text-green-500 mb-4 block" style="font-variation-settings:\'FILL\' 1;">check_circle</span>' +
+          '<h3 class="font-headline text-xl font-bold text-navy mb-2">Got it, thanks!</h3>' +
+          '<p class="text-gray-600 mb-6">Jerry will follow up with your options, usually the same day.</p>' +
+          '<div class="bg-white border border-gray-200 rounded-xl p-5 text-left max-w-md mx-auto">' +
+          '<p class="font-bold text-navy mb-1">Want real numbers faster?</p>' +
+          '<p class="text-sm text-gray-600 mb-4">Lenders need the full application to give an answer. It takes about 5 minutes, and what you just typed is already filled in.</p>' +
+          '<a href="' + applyUrl + '" data-cta="prequal_done" data-cta-name="apply" class="w-full inline-flex items-center justify-center gap-2 bg-orange text-white px-6 py-3 rounded-xl font-bold hover:bg-orange-dark transition-colors"><span class="material-symbols-outlined" style="font-variation-settings:\'FILL\' 1;">edit_note</span>Finish the full application</a>' +
+          '<a href="sms:8475108947&body=' + encodeURIComponent('Hi Jerry, I just sent a prequalification on your website.') + '" class="block text-center text-sm text-orange-ink font-semibold mt-3 hover:underline">Or text Jerry instead</a>' +
+          '</div></div>';
       } else {
         btn.disabled = false;
         btn.innerHTML = origText;

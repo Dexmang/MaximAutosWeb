@@ -1,0 +1,632 @@
+---
+/*
+ * The full credit application, English and Spanish (lang prop), built 2026-12-09.
+ *
+ * Four steps on every screen size: You, Home, Work and income, Finish. Each step checks
+ * its own fields before Next, so nothing invalid can hide behind a tab (the old Buyer /
+ * Co-Buyer tabs hid required buyer fields, and Submit then did nothing).
+ *
+ * Field names and option values: businesses/maxim-autos/operations/finance/credit-app-fields.md
+ * Option values are DealerCenter labels (Address Type, employmentType, incomeType, reference
+ * relationship), so the app goes into the DC Credit App tab without translation. Westlake
+ * reads that tab; Mariner gets the same data in an email body (db_tools/db_credit_apps.py).
+ *
+ * Browser storage: progress is kept in sessionStorage (maxim_credit_draft) so a phone call
+ * or an app switch does not wipe the form. SSN and DL numbers are never stored there.
+ * The prequal form hands over name, email and phone through sessionStorage (maxim_prefill),
+ * never the URL. Only the stock number rides in the URL (/apply?stock=J10284).
+ */
+import AppField from './AppField.astro';
+import type { FieldDef } from './AppField.astro';
+import vehicles from '../../data/vehicles.json';
+
+interface Props { lang?: 'en' | 'es'; }
+const { lang = 'en' } = Astro.props;
+const es = lang === 'es';
+const L = (en: string, sp: string) => (es ? sp : en);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const privacyHref = `${base}/privacy-policy`;
+
+const optionalText = L('(optional)', '(opcional)');
+const pickText = L('Select', 'Elegir');
+const yearsText = L('Years', 'Años');
+const monthsText = L('Months', 'Meses');
+const fp = { optionalText, pickText, yearsText, monthsText };
+
+/* ---------- option lists (values are DealerCenter labels) ---------- */
+const housingOpts = [
+  { v: 'Rent', t: L('Rent', 'Rento') },
+  { v: 'Mortgage', t: L('Own, paying a mortgage', 'Propia, pagando hipoteca') },
+  { v: 'Own', t: L('Own, paid off', 'Propia, pagada') },
+  { v: 'Family', t: L('Live with family', 'Vivo con familia') },
+  { v: 'Military', t: L('Military housing', 'Vivienda militar') },
+  { v: 'Other', t: L('Other', 'Otro') },
+];
+const statusOpts = [
+  { v: 'Employed - Full Time', t: L('Employed full time', 'Empleado tiempo completo') },
+  { v: 'Employed - Part Time', t: L('Employed part time', 'Empleado medio tiempo') },
+  { v: 'Temporary/Seasonal', t: L('Temporary or seasonal', 'Temporal o de temporada') },
+  { v: 'Self Employed', t: L('Self employed', 'Trabajo por mi cuenta') },
+  { v: 'Active Military', t: L('Active military', 'Militar activo') },
+  { v: 'SSI/Retired', t: L('Retired, SSI or disability', 'Jubilado, SSI o discapacidad') },
+  { v: 'Unemployed', t: L('Not working right now', 'Sin trabajo por ahora') },
+  { v: 'Other', t: L('Other', 'Otro') },
+];
+const incomeOpts = [
+  { v: 'W2', t: L('Paycheck (W2)', 'Cheque de nomina (W2)') },
+  { v: 'Self Employed', t: L('Self employed, 1099 or cash', 'Por mi cuenta, 1099 o efectivo') },
+  { v: 'Fixed Income', t: L('Fixed income: Social Security, SSI, pension', 'Ingreso fijo: Seguro Social, SSI, pension') },
+  { v: 'Military', t: L('Military pay', 'Pago militar') },
+];
+const refRelOpts = [
+  { v: 'Mother', t: L('Mother', 'Madre') },
+  { v: 'Father', t: L('Father', 'Padre') },
+  { v: 'Sister', t: L('Sister', 'Hermana') },
+  { v: 'Brother', t: L('Brother', 'Hermano') },
+  { v: 'Aunt', t: L('Aunt', 'Tia') },
+  { v: 'Cousin', t: L('Cousin', 'Primo o prima') },
+  { v: 'Grand Parent', t: L('Grandparent', 'Abuelo o abuela') },
+  { v: 'Friend', t: L('Friend', 'Amigo o amiga') },
+  { v: 'Neighbor', t: L('Neighbor', 'Vecino') },
+  { v: 'Roomate', t: L('Roommate', 'Companero de cuarto') },
+  { v: 'Other', t: L('Coworker or other', 'Companero de trabajo u otro') },
+];
+const coRelOpts = [
+  { v: 'Spouse', t: L('Spouse', 'Esposo o esposa') },
+  { v: 'Fiance', t: L('Fiance or partner', 'Prometido o pareja') },
+  { v: 'Mother', t: L('Mother', 'Madre') },
+  { v: 'Father', t: L('Father', 'Padre') },
+  { v: 'Sister', t: L('Sister', 'Hermana') },
+  { v: 'Brother', t: L('Brother', 'Hermano') },
+  { v: 'Son', t: L('Son', 'Hijo') },
+  { v: 'Daughter', t: L('Daughter', 'Hija') },
+  { v: 'Other', t: L('Other', 'Otro') },
+];
+const suffixOpts = ['Jr', 'Sr', 'II', 'III', 'IV'].map(s => ({ v: s, t: s }));
+
+/* ---------- field blocks ---------- */
+const F = (d: FieldDef) => d;
+const you: FieldDef[] = [
+  F({ name: 'buyer_first_name', label: L('First name', 'Nombre'), type: 'text', req: true, ac: 'given-name' }),
+  F({ name: 'buyer_last_name', label: L('Last name', 'Apellido'), type: 'text', req: true, ac: 'family-name' }),
+  F({ name: 'buyer_middle_name', label: L('Middle name', 'Segundo nombre'), type: 'text', ac: 'additional-name' }),
+  F({ name: 'buyer_suffix', label: L('Suffix', 'Sufijo'), type: 'select', opts: suffixOpts, ac: 'honorific-suffix' }),
+  F({ name: 'buyer_cell_phone', label: L('Cell phone', 'Celular'), type: 'tel', req: true, ac: 'tel' }),
+  F({ name: 'buyer_email', label: L('Email', 'Correo electronico'), type: 'email', req: true, ac: 'email', ph: L('you@email.com', 'tu@correo.com') }),
+  F({ name: 'buyer_dob', label: L('Date of birth', 'Fecha de nacimiento'), type: 'dob', req: true, ac: 'bday', span: true }),
+  F({ name: 'buyer_dl_state', label: L("Driver's license state", 'Estado de la licencia'), type: 'state' }),
+  F({ name: 'buyer_dl_number', label: L("Driver's license number", 'Numero de licencia'), type: 'text' }),
+];
+const home: FieldDef[] = [
+  F({ name: 'buyer_address', label: L('Street address', 'Direccion'), type: 'text', req: true, ac: 'address-line1', span: true, ph: L('123 Main St', '123 Main St') }),
+  F({ name: 'buyer_unit', label: L('Apt or unit', 'Apto o unidad'), type: 'text', ac: 'address-line2' }),
+  F({ name: 'buyer_city', label: L('City', 'Ciudad'), type: 'text', req: true, ac: 'address-level2' }),
+  F({ name: 'buyer_state', label: L('State', 'Estado'), type: 'state', req: true, ac: 'address-level1', def: 'IL' }),
+  F({ name: 'buyer_zip', label: L('ZIP code', 'Codigo postal'), type: 'zip', req: true, ac: 'postal-code' }),
+  F({ name: 'buyer_housing_type', label: L('Do you rent or own?', 'Rentas o eres dueno?'), type: 'select', req: true, opts: housingOpts }),
+  F({ name: 'buyer_monthly_housing', label: L('Monthly rent or mortgage', 'Renta o hipoteca mensual'), type: 'money', req: true, hint: L('Enter 0 if you pay nothing.', 'Pon 0 si no pagas nada.') }),
+  F({ name: 'buyer_years_address', label: L('Years at this address', 'Años en esta direccion'), type: 'years', req: true }),
+  F({ name: 'buyer_months_address', label: L('Plus months', 'Mas meses'), type: 'months' }),
+];
+const prevHome: FieldDef[] = [
+  F({ name: 'buyer_prev_address', label: L('Previous street address', 'Direccion anterior'), type: 'text', req: 'cond', span: true }),
+  F({ name: 'buyer_prev_unit', label: L('Apt or unit', 'Apto o unidad'), type: 'text' }),
+  F({ name: 'buyer_prev_city', label: L('City', 'Ciudad'), type: 'text', req: 'cond' }),
+  F({ name: 'buyer_prev_state', label: L('State', 'Estado'), type: 'state', req: 'cond', def: 'IL' }),
+  F({ name: 'buyer_prev_zip', label: L('ZIP code', 'Codigo postal'), type: 'zip', req: 'cond' }),
+  F({ name: 'buyer_prev_years_address', label: L('Years there', 'Años ahi'), type: 'years', req: 'cond' }),
+  F({ name: 'buyer_prev_months_address', label: L('Plus months', 'Mas meses'), type: 'months' }),
+];
+const workTop: FieldDef[] = [
+  F({ name: 'buyer_employment_status', label: L('Work status', 'Situacion laboral'), type: 'select', req: true, opts: statusOpts, span: true }),
+];
+const job = (p: 'buyer' | 'cobuyer'): FieldDef[] => [
+  F({ name: `${p}_employer`, label: L('Employer', 'Empleador'), type: 'text', req: 'cond', ac: p === 'buyer' ? 'organization' : 'off', hint: L('If self employed, your business name.', 'Si trabajas por tu cuenta, el nombre de tu negocio.') }),
+  F({ name: `${p}_title`, label: L('Job title', 'Puesto'), type: 'text', ac: p === 'buyer' ? 'organization-title' : 'off' }),
+  F({ name: `${p}_employer_phone`, label: L('Employer phone', 'Telefono del empleador'), type: 'tel' }),
+  ...(p === 'buyer' ? [
+    F({ name: 'buyer_employer_city', label: L('Employer city', 'Ciudad del empleador'), type: 'text' }),
+    F({ name: 'buyer_employer_state', label: L('Employer state', 'Estado del empleador'), type: 'state', def: 'IL' }),
+  ] : []),
+  F({ name: `${p}_years_job`, label: L('Years at this job', 'Años en este trabajo'), type: 'years', req: 'cond', max: 50 }),
+  F({ name: `${p}_months_job`, label: L('Plus months', 'Mas meses'), type: 'months' }),
+];
+const income = (p: 'buyer' | 'cobuyer'): FieldDef[] => [
+  F({ name: `${p}_income_type`, label: L('How are you paid?', 'Como te pagan?'), type: 'select', req: p === 'buyer' ? true : 'cond', opts: incomeOpts }),
+  F({ name: `${p}_monthly_income`, label: L('Monthly income before taxes', 'Ingreso mensual antes de impuestos'), type: 'money', req: p === 'buyer' ? true : 'cond' }),
+];
+const prevJob: FieldDef[] = [
+  F({ name: 'buyer_prev_employer', label: L('Previous employer', 'Empleador anterior'), type: 'text', req: 'cond' }),
+  F({ name: 'buyer_prev_title', label: L('Job title', 'Puesto'), type: 'text' }),
+  F({ name: 'buyer_prev_years_job', label: L('Years there', 'Años ahi'), type: 'years', req: 'cond', max: 50 }),
+  F({ name: 'buyer_prev_months_job', label: L('Plus months', 'Mas meses'), type: 'months' }),
+];
+const otherIncome: FieldDef[] = [
+  F({ name: 'buyer_other_income', label: L('Other monthly income', 'Otro ingreso mensual'), type: 'money' }),
+  F({ name: 'buyer_other_income_source', label: L('Where it comes from', 'De donde viene'), type: 'text', ph: L('Second job, child support, SSI', 'Segundo trabajo, manutencion, SSI') }),
+];
+const ssn: FieldDef[] = [
+  F({ name: 'buyer_ssn', label: L('Social Security number', 'Numero de Seguro Social'), type: 'ssn', req: true, span: true,
+     hint: L('Lenders need it to review your credit. Sent encrypted and stored encrypted, opened only by Jerry, and shared only with the lender you apply with.',
+             'Los prestamistas lo necesitan para revisar tu credito. Se envia y se guarda cifrado, solo Jerry lo abre, y solo se comparte con el prestamista al que aplicas.') }),
+];
+const money: FieldDef[] = [
+  F({ name: 'vehicle_down_payment', label: L('Down payment you plan to make', 'Enganche que planeas dar'), type: 'money' }),
+];
+const trade: FieldDef[] = [
+  F({ name: 'trade_year', label: L('Year', 'Año'), type: 'year4', ph: '2018' }),
+  F({ name: 'trade_make', label: L('Make', 'Marca'), type: 'text', ph: 'Toyota' }),
+  F({ name: 'trade_model', label: L('Model', 'Modelo'), type: 'text', ph: 'Camry' }),
+  F({ name: 'trade_mileage', label: L('Miles', 'Millas'), type: 'miles', ph: '85,000' }),
+  F({ name: 'trade_vin', label: 'VIN', type: 'vin', span: true }),
+  F({ name: 'trade_payoff', label: L('Loan payoff, if any', 'Saldo del prestamo, si hay'), type: 'money' }),
+  F({ name: 'trade_lienholder', label: L('Who holds the loan', 'Quien tiene el prestamo'), type: 'text', ph: L('Bank or finance company', 'Banco o financiera') }),
+];
+const coPersonal: FieldDef[] = [
+  F({ name: 'cobuyer_relationship', label: L('Relationship to you', 'Relacion contigo'), type: 'select', req: 'cond', opts: coRelOpts, span: true }),
+  F({ name: 'cobuyer_first_name', label: L('First name', 'Nombre'), type: 'text', req: 'cond' }),
+  F({ name: 'cobuyer_last_name', label: L('Last name', 'Apellido'), type: 'text', req: 'cond' }),
+  F({ name: 'cobuyer_cell_phone', label: L('Cell phone', 'Celular'), type: 'tel', req: 'cond' }),
+  F({ name: 'cobuyer_email', label: L('Email', 'Correo electronico'), type: 'email' }),
+  F({ name: 'cobuyer_dob', label: L('Date of birth', 'Fecha de nacimiento'), type: 'dob', req: 'cond' }),
+  F({ name: 'cobuyer_ssn', label: L('Social Security number', 'Numero de Seguro Social'), type: 'ssn', req: 'cond' }),
+  F({ name: 'cobuyer_dl_state', label: L("Driver's license state", 'Estado de la licencia'), type: 'state' }),
+  F({ name: 'cobuyer_dl_number', label: L("Driver's license number", 'Numero de licencia'), type: 'text' }),
+];
+const coHome: FieldDef[] = [
+  F({ name: 'cobuyer_address', label: L('Street address', 'Direccion'), type: 'text', req: 'cond', span: true }),
+  F({ name: 'cobuyer_unit', label: L('Apt or unit', 'Apto o unidad'), type: 'text' }),
+  F({ name: 'cobuyer_city', label: L('City', 'Ciudad'), type: 'text', req: 'cond' }),
+  F({ name: 'cobuyer_state', label: L('State', 'Estado'), type: 'state', req: 'cond', def: 'IL' }),
+  F({ name: 'cobuyer_zip', label: L('ZIP code', 'Codigo postal'), type: 'zip', req: 'cond' }),
+  F({ name: 'cobuyer_housing_type', label: L('Rent or own?', 'Renta o propia?'), type: 'select', opts: housingOpts }),
+  F({ name: 'cobuyer_monthly_housing', label: L('Monthly rent or mortgage', 'Renta o hipoteca mensual'), type: 'money' }),
+  F({ name: 'cobuyer_years_address', label: L('Years at this address', 'Años en esta direccion'), type: 'years' }),
+  F({ name: 'cobuyer_months_address', label: L('Plus months', 'Mas meses'), type: 'months' }),
+];
+const coWorkTop: FieldDef[] = [
+  F({ name: 'cobuyer_employment_status', label: L('Work status', 'Situacion laboral'), type: 'select', req: 'cond', opts: statusOpts, span: true }),
+];
+
+/* ---------- cars in stock for the vehicle picker ---------- */
+const cars = (vehicles as any[])
+  .filter(v => v.status === 'available' && v.stockNumber)
+  .sort((a, b) => (a.price ?? 0) - (b.price ?? 0))
+  .map(v => ({
+    stock: String(v.stockNumber),
+    year: String(v.year ?? ''), make: String(v.make ?? ''), model: String(v.model ?? ''),
+    price: v.price ? String(v.price) : '',
+    label: `${v.year} ${v.make} ${v.model}${v.trim ? ' ' + v.trim : ''}${v.price ? ', $' + Number(v.price).toLocaleString('en-US') : ''}`,
+  }));
+
+const steps = [L('You', 'Tu'), L('Home', 'Hogar'), L('Work and income', 'Trabajo e ingreso'), L('Finish', 'Terminar')];
+
+const msgs = {
+  stepOf: L('Step {n} of 4', 'Paso {n} de 4'),
+  sending: L('Sending...', 'Enviando...'),
+  fail: L('Something went wrong. Please text Jerry at (847) 510-8947.', 'Algo salio mal. Por favor envia un texto a Jerry al (847) 510-8947.'),
+  dobBad: L('Enter a real date as MM/DD/YYYY.', 'Escribe una fecha real como MM/DD/AAAA.'),
+  dobAge: L('Applicants must be 18 or older.', 'Debes tener 18 años o mas.'),
+  phoneBad: L('Enter a 10 digit phone number.', 'Escribe un telefono de 10 digitos.'),
+  ssnBad: L('Enter all 9 digits.', 'Escribe los 9 digitos.'),
+  fixStep: L('Please finish the highlighted field on this step.', 'Por favor completa el campo marcado en este paso.'),
+  doneTitle: L('Application sent', 'Solicitud enviada'),
+  doneBody: L('Jerry will review it and follow up the same business day.', 'Jerry la revisara y te dara seguimiento el mismo dia habil.'),
+  doneHelp: L('Questions? Call or text Jerry at (847) 510-8947.', 'Preguntas? Llama o envia un texto a Jerry al (847) 510-8947.'),
+};
+---
+
+<div id="credit-app" data-msgs={JSON.stringify(msgs)} data-lang={lang}>
+  <!-- Progress -->
+  <div class="app-progress" aria-live="polite">
+    <div class="flex items-baseline justify-between mb-2">
+      <p class="text-sm font-bold text-navy" id="ca-step-label">{msgs.stepOf.replace('{n}', '1')}</p>
+      <p class="text-sm text-gray-500" id="ca-step-name">{steps[0]}</p>
+    </div>
+    <div class="app-bar"><div class="app-bar-fill" id="ca-bar" style="width:25%"></div></div>
+    <ol class="app-steps" aria-hidden="true">
+      {steps.map((s, i) => <li data-dot={i}>{s}</li>)}
+    </ol>
+  </div>
+
+  <form id="apply-form" action="/api/credit-app" method="POST" novalidate>
+    <input type="hidden" name="_subject" value={L('Credit Application, Maxim Autos', 'Solicitud de Credito, Maxim Autos')} />
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <input type="hidden" name="vehicle_year" id="ca-vehicle_year" />
+    <input type="hidden" name="vehicle_make" id="ca-vehicle_make" />
+    <input type="hidden" name="vehicle_model" id="ca-vehicle_model" />
+    <input type="hidden" name="vehicle_price" id="ca-vehicle_price" />
+
+    <!-- STEP 1: YOU -->
+    <fieldset class="app-step" data-step="0" data-name={steps[0]}>
+      <legend class="sr-only">{steps[0]}</legend>
+      <div class="app-section">
+        <h2 class="app-section-title">{L('About you', 'Sobre ti')}</h2>
+        <p class="app-lead">{L('Use your legal name, the way it appears on your license.', 'Usa tu nombre legal, como aparece en tu licencia.')}</p>
+        <div class="app-grid">{you.map(f => <AppField f={f} {...fp} />)}</div>
+      </div>
+    </fieldset>
+
+    <!-- STEP 2: HOME -->
+    <fieldset class="app-step hidden" data-step="1" data-name={steps[1]}>
+      <legend class="sr-only">{steps[1]}</legend>
+      <div class="app-section">
+        <h2 class="app-section-title">{L('Where you live', 'Donde vives')}</h2>
+        <div class="app-grid">{home.map(f => <AppField f={f} {...fp} />)}</div>
+        <div class="app-sub hidden" data-block="prev-home">
+          <h3 class="app-sub-title">{L('Previous address', 'Direccion anterior')}</h3>
+          <p class="app-lead">{L('Lenders ask for two years of addresses.', 'Los prestamistas piden dos años de direcciones.')}</p>
+          <div class="app-grid">{prevHome.map(f => <AppField f={f} {...fp} />)}</div>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- STEP 3: WORK AND INCOME -->
+    <fieldset class="app-step hidden" data-step="2" data-name={steps[2]}>
+      <legend class="sr-only">{steps[2]}</legend>
+      <div class="app-section">
+        <h2 class="app-section-title">{L('Work and income', 'Trabajo e ingreso')}</h2>
+        <p class="app-lead">{L('This is what lenders look at most. Gross means before taxes.', 'Esto es lo que mas revisan los prestamistas. Antes de impuestos.')}</p>
+        <div class="app-grid">{workTop.map(f => <AppField f={f} {...fp} />)}</div>
+        <div class="app-grid mt-4 hidden" data-block="buyer-job">{job('buyer').map(f => <AppField f={f} {...fp} />)}</div>
+        <div class="app-grid mt-4">{income('buyer').map(f => <AppField f={f} {...fp} />)}</div>
+        <div class="app-sub hidden" data-block="prev-job">
+          <h3 class="app-sub-title">{L('Previous job', 'Trabajo anterior')}</h3>
+          <p class="app-lead">{L('Under two years at this job? Tell us about the one before.', 'Menos de dos años en este trabajo? Cuentanos del anterior.')}</p>
+          <div class="app-grid">{prevJob.map(f => <AppField f={f} {...fp} />)}</div>
+        </div>
+        <div class="app-sub">
+          <h3 class="app-sub-title">{L('Other income', 'Otro ingreso')} <span class="app-opt">{optionalText}</span></h3>
+          <p class="app-lead">{L('A second job, child support, SSI or a pension can count. You only need to list it if you want it considered.', 'Un segundo trabajo, manutencion, SSI o pension pueden contar. Solo ponlo si quieres que se considere.')}</p>
+          <div class="app-grid">{otherIncome.map(f => <AppField f={f} {...fp} />)}</div>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- STEP 4: FINISH -->
+    <fieldset class="app-step hidden" data-step="3" data-name={steps[3]}>
+      <legend class="sr-only">{steps[3]}</legend>
+      <div class="app-section">
+        <h2 class="app-section-title">{L('Your Social Security number', 'Tu numero de Seguro Social')}</h2>
+        <div class="app-grid">{ssn.map(f => <AppField f={f} {...fp} />)}</div>
+      </div>
+
+      <div class="app-section">
+        <h2 class="app-section-title">{L('The car', 'El auto')}</h2>
+        <div class="app-grid">
+          <div class="app-field col-span-2">
+            <label for="ca-vehicle_stock" class="app-label">{L('Which car are you interested in?', 'Que auto te interesa?')} <span class="app-opt">{optionalText}</span></label>
+            <select id="ca-vehicle_stock" name="vehicle_stock" class="app-input" autocomplete="off">
+              <option value="">{L('Not sure yet', 'Todavia no se')}</option>
+              {cars.map(c => <option value={c.stock} data-year={c.year} data-make={c.make} data-model={c.model} data-price={c.price}>{c.label}</option>)}
+            </select>
+          </div>
+          {money.map(f => <AppField f={f} {...fp} />)}
+        </div>
+        <div class="app-toggle">
+          <p class="app-label">{L('Do you have a car to trade in?', 'Tienes un auto para dar a cambio?')}</p>
+          <div class="app-yn">
+            <label><input type="radio" name="has_trade" value="no" checked /> <span>{L('No', 'No')}</span></label>
+            <label><input type="radio" name="has_trade" value="yes" /> <span>{L('Yes', 'Si')}</span></label>
+          </div>
+        </div>
+        <div class="app-sub hidden" data-block="trade">
+          <div class="app-grid">{trade.map(f => <AppField f={f} {...fp} />)}</div>
+        </div>
+      </div>
+
+      <div class="app-section">
+        <h2 class="app-section-title">{L('Applying with someone?', 'Aplicas con alguien mas?')}</h2>
+        <p class="app-lead">{L('A second applicant, like a spouse or parent, can help with approval. Their information is used only for this application.', 'Un segundo solicitante, como tu pareja o un padre, puede ayudar con la aprobacion. Su informacion solo se usa para esta solicitud.')}</p>
+        <div class="app-yn">
+          <label><input type="radio" name="has_cobuyer" value="no" checked /> <span>{L('Just me', 'Solo yo')}</span></label>
+          <label><input type="radio" name="has_cobuyer" value="yes" /> <span>{L('Add a second applicant', 'Agregar segundo solicitante')}</span></label>
+        </div>
+        <div class="app-sub hidden" data-block="cobuyer">
+          <div class="app-grid">{coPersonal.map(f => <AppField f={f} {...fp} />)}</div>
+          <label class="app-check mt-5">
+            <input type="checkbox" name="cobuyer_same_address" value="yes" checked />
+            <span>{L('Lives at my address', 'Vive en mi direccion')}</span>
+          </label>
+          <div class="app-grid mt-4 hidden" data-block="cobuyer-home">{coHome.map(f => <AppField f={f} {...fp} />)}</div>
+          <h3 class="app-sub-title mt-6">{L('Their work and income', 'Su trabajo e ingreso')}</h3>
+          <div class="app-grid">{coWorkTop.map(f => <AppField f={f} {...fp} />)}</div>
+          <div class="app-grid mt-4 hidden" data-block="cobuyer-job">{job('cobuyer').map(f => <AppField f={f} {...fp} />)}</div>
+          <div class="app-grid mt-4">{income('cobuyer').map(f => <AppField f={f} {...fp} />)}</div>
+        </div>
+      </div>
+
+      <div class="app-section">
+        <h2 class="app-section-title">{L('References', 'Referencias')} <span class="app-opt">{optionalText}</span></h2>
+        <p class="app-lead">{L('Some lenders ask for people who do not live with you. Listing them now can save a call later.', 'Algunos prestamistas piden personas que no vivan contigo. Ponerlas ahora puede ahorrar una llamada despues.')}</p>
+        {[1, 2, 3].map(n => (
+          <div class:list={['app-grid', n < 3 && 'mb-5 pb-5 border-b border-gray-100']}>
+            <AppField f={{ name: `ref${n}_name`, label: L(`Reference ${n} name`, `Nombre de referencia ${n}`), type: 'text' }} {...fp} />
+            <AppField f={{ name: `ref${n}_phone`, label: L('Phone', 'Telefono'), type: 'tel' }} {...fp} />
+            <AppField f={{ name: `ref${n}_relationship`, label: L('Relationship', 'Relacion'), type: 'select', opts: refRelOpts, span: true }} {...fp} />
+          </div>
+        ))}
+      </div>
+
+      <div class="app-section app-consent">
+        <p class="text-xs text-gray-500 leading-relaxed">
+          {L('I, the undersigned, for the purpose of securing credit, certify that the information provided is correct; authorize Maxim Autos and financial institutions to obtain consumer credit reports (as permitted under the Fair Credit Reporting Act) periodically and to gather employment history; authorize verification of all information provided; and understand that this application will be retained whether or not it is approved. I also authorize the verification of my identity against applicable OFAC databases.',
+             'Yo, el abajo firmante, con el proposito de obtener credito, certifico que la informacion proporcionada es correcta; autorizo a Maxim Autos y a las instituciones financieras a obtener informes de credito del consumidor (segun lo permitido por la Ley de Informes de Credito Justos) periodicamente y a verificar el historial de empleo; autorizo la verificacion de toda la informacion proporcionada; y entiendo que esta solicitud sera retenida independientemente de si es aprobada o no. Tambien autorizo la verificacion de mi identidad en las bases de datos OFAC aplicables.')}
+        </p>
+        <label class="app-check">
+          <input type="checkbox" id="ca-credit_consent" name="credit_consent" value="yes" required />
+          <span>{L('I authorize Maxim Autos and the lenders it works with to get my credit report and verify the information in this application.', 'Autorizo a Maxim Autos y a los prestamistas con los que trabaja a obtener mi informe de credito y verificar la informacion de esta solicitud.')} <span class="text-red-500" aria-hidden="true">*</span></span>
+        </label>
+        <label class="app-check">
+          <input type="checkbox" id="ca-privacy_consent" name="privacy_consent" value="yes" required />
+          <span>{L('I accept the', 'Acepto la')} <a href={privacyHref} class="text-orange-ink hover:underline">{L('Privacy Policy', 'Politica de Privacidad')}</a>, {L('and Maxim Autos may contact me by phone, text or email about this application.', 'y Maxim Autos puede contactarme por telefono, texto o correo sobre esta solicitud.')} <span class="text-red-500" aria-hidden="true">*</span></span>
+        </label>
+      </div>
+    </fieldset>
+
+    <p id="ca-error" class="app-error hidden" role="alert"></p>
+
+    <div class="app-nav">
+      <button type="button" id="ca-back" class="app-btn-back hidden">{L('Back', 'Atras')}</button>
+      <button type="button" id="ca-next" class="app-btn-next">{L('Next', 'Siguiente')}</button>
+      <button type="submit" id="apply-submit-btn" class="app-btn-next hidden">{L('Submit application', 'Enviar solicitud')}</button>
+    </div>
+    <p class="text-xs text-gray-400 mt-3 text-center">{L('Your progress is saved on this device until you close the tab. Your Social Security number is never saved.', 'Tu avance se guarda en este dispositivo hasta que cierres la pestaña. Tu numero de Seguro Social nunca se guarda.')}</p>
+  </form>
+</div>
+
+<style is:inline>
+  #credit-app .app-progress { background:#fff; border:1px solid #e5e7eb; border-radius:.75rem; padding:1rem 1.25rem; margin-bottom:1.25rem; }
+  #credit-app .app-bar { height:8px; background:#f3f4f6; border-radius:9999px; overflow:hidden; }
+  #credit-app .app-bar-fill { height:100%; background:#f08010; border-radius:9999px; transition:width .25s; }
+  #credit-app .app-steps { display:flex; justify-content:space-between; margin-top:.5rem; font-size:.75rem; color:#9ca3af; list-style:none; padding:0; }
+  #credit-app .app-steps li.is-done, #credit-app .app-steps li.is-on { color:#0a2540; font-weight:700; }
+  @media (max-width:420px) { #credit-app .app-steps { display:none; } }
+  #credit-app fieldset { border:0; margin:0; padding:0; min-width:0; }
+  #credit-app .app-step > * + * { margin-top:1.25rem; }
+  #credit-app .app-section { background:#fff; border:1px solid #e5e7eb; border-left:4px solid #0a2540; border-radius:.75rem; padding:1.25rem; }
+  #credit-app .app-section-title { font-family:var(--font-headline,'Manrope',sans-serif); font-size:1.0625rem; font-weight:800; color:#0a2540; margin-bottom:.75rem; }
+  #credit-app .app-sub { margin-top:1.25rem; padding-top:1.25rem; border-top:1px solid #f3f4f6; }
+  #credit-app .app-sub-title { font-size:.9375rem; font-weight:700; color:#0a2540; margin-bottom:.25rem; }
+  #credit-app .app-lead { font-size:.875rem; color:#6b7280; margin-bottom:1rem; }
+  #credit-app .app-grid { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+  #credit-app .col-span-2 { grid-column:span 2; }
+  @media (max-width:640px) { #credit-app .app-grid { grid-template-columns:1fr; } #credit-app .col-span-2 { grid-column:span 1; } }
+  #credit-app .app-label { display:block; font-size:.875rem; font-weight:600; color:#374151; margin-bottom:.375rem; }
+  #credit-app .app-opt { font-weight:400; font-size:.75rem; color:#9ca3af; margin-left:.25rem; }
+  #credit-app .app-hint { font-size:.75rem; color:#6b7280; margin-top:.375rem; }
+  #credit-app .app-input { width:100%; min-height:48px; padding:.625rem .875rem; border:1px solid #d1d5db; border-radius:.5rem; font-size:16px; color:#111827; background:#fff; outline:none; appearance:auto; }
+  #credit-app .app-input:focus { border-color:#f08010; box-shadow:0 0 0 3px rgba(240,128,16,.15); }
+  #credit-app .app-input::placeholder { color:#9ca3af; }
+  #credit-app .app-input.is-bad { border-color:#dc2626; box-shadow:0 0 0 3px rgba(220,38,38,.12); }
+  #credit-app .app-yn { display:flex; gap:.75rem; flex-wrap:wrap; }
+  #credit-app .app-yn label { flex:1 1 0; min-width:9rem; display:flex; align-items:center; gap:.5rem; border:1px solid #d1d5db; border-radius:.5rem; padding:.75rem .875rem; cursor:pointer; font-weight:600; color:#0a2540; min-height:48px; }
+  #credit-app .app-yn label:has(input:checked) { border-color:#f08010; background:rgba(240,128,16,.08); }
+  #credit-app .app-yn input { accent-color:#f08010; width:1.125rem; height:1.125rem; }
+  #credit-app .app-toggle { margin-top:1.25rem; }
+  #credit-app .app-check { display:flex; align-items:flex-start; gap:.75rem; cursor:pointer; font-size:.875rem; color:#4b5563; margin-top:.875rem; }
+  #credit-app .app-check input { margin-top:.125rem; width:1.25rem; height:1.25rem; accent-color:#f08010; flex-shrink:0; }
+  #credit-app .app-error { margin-top:1rem; background:#fef2f2; border:1px solid #fecaca; color:#991b1b; border-radius:.5rem; padding:.75rem 1rem; font-size:.875rem; font-weight:600; }
+  #credit-app .app-nav { display:flex; gap:.75rem; margin-top:1.5rem; }
+  #credit-app .app-btn-next { flex:2 1 0; min-height:52px; background:#f08010; color:#fff; font-weight:700; font-size:1.0625rem; border-radius:.75rem; }
+  #credit-app .app-btn-next:hover { background:#d06d0a; }
+  #credit-app .app-btn-next:disabled { opacity:.6; }
+  #credit-app .app-btn-back { flex:1 1 0; min-height:52px; background:#fff; color:#0a2540; border:1px solid #d1d5db; font-weight:700; border-radius:.75rem; }
+  #credit-app .hidden { display:none; }
+</style>
+
+<script is:inline>
+(function () {
+  var root = document.getElementById('credit-app');
+  if (!root) return;
+  var M = JSON.parse(root.getAttribute('data-msgs') || '{}');
+  var form = document.getElementById('apply-form');
+  var steps = Array.prototype.slice.call(form.querySelectorAll('.app-step'));
+  var btnNext = document.getElementById('ca-next');
+  var btnBack = document.getElementById('ca-back');
+  var btnSubmit = document.getElementById('apply-submit-btn');
+  var errBox = document.getElementById('ca-error');
+  var loadedAt = Date.now();
+  var cur = 0;
+  var DRAFT = 'maxim_credit_draft';
+  var NEVER_SAVE = { buyer_ssn: 1, cobuyer_ssn: 1, buyer_dl_number: 1, cobuyer_dl_number: 1, _gotcha: 1, _subject: 1 };
+
+  function $(n) { return form.elements[n]; }
+  function val(n) { var e = $(n); if (!e) return ''; if (e.length && !e.tagName) { for (var i = 0; i < e.length; i++) if (e[i].checked) return e[i].value; return ''; } return e.value; }
+  function block(name) { return form.querySelector('[data-block="' + name + '"]'); }
+  function show(el, on) { if (el) el.classList.toggle('hidden', !on); }
+  function isShown(el) { while (el && el !== form) { if (el.classList && el.classList.contains('hidden') && !el.classList.contains('app-step')) return false; el = el.parentElement; } return true; }
+  function months(y, m) { var a = parseInt(val(y), 10), b = parseInt(val(m), 10) || 0; return isNaN(a) ? null : a * 12 + b; }
+
+  /* ---------- conditional blocks ---------- */
+  var NO_EMPLOYER = { 'SSI/Retired': 1, 'Unemployed': 1, 'Other': 1, '': 1 };
+  var INCOME_FOR = { 'Employed - Full Time': 'W2', 'Employed - Part Time': 'W2', 'Temporary/Seasonal': 'W2', 'Self Employed': 'Self Employed', 'Active Military': 'Military', 'SSI/Retired': 'Fixed Income' };
+  function syncIncome(p) {
+    var t = INCOME_FOR[val(p + '_employment_status')];
+    var e = $(p + '_income_type');
+    if (t && e && !e.dataset.touched) e.value = t;
+  }
+  function sync() {
+    var addr = months('buyer_years_address', 'buyer_months_address');
+    show(block('prev-home'), addr !== null && addr < 24);
+    var hasJob = !NO_EMPLOYER[val('buyer_employment_status')];
+    show(block('buyer-job'), hasJob);
+    var job = months('buyer_years_job', 'buyer_months_job');
+    show(block('prev-job'), hasJob && job !== null && job < 24);
+    show(block('trade'), val('has_trade') === 'yes');
+    var co = val('has_cobuyer') === 'yes';
+    show(block('cobuyer'), co);
+    var same = $('cobuyer_same_address');
+    show(block('cobuyer-home'), co && same && !same.checked);
+    show(block('cobuyer-job'), co && !NO_EMPLOYER[val('cobuyer_employment_status')]);
+    /* a conditional field is required only while it is on screen; a hidden block is disabled so stale values are not sent */
+    form.querySelectorAll('[data-block]').forEach(function (b) {
+      var on = isShown(b);
+      b.querySelectorAll('input,select').forEach(function (e) { e.disabled = !on; });
+    });
+    form.querySelectorAll('[data-req]').forEach(function (e) { e.required = isShown(e); });
+  }
+
+  /* ---------- formatting and checks ---------- */
+  function fmtPhone(v) { var d = v.replace(/\D/g, ''); if (d.length === 11 && d[0] === '1') d = d.slice(1); d = d.slice(0, 10);
+    if (d.length > 6) return '(' + d.slice(0, 3) + ') ' + d.slice(3, 6) + ' ' + d.slice(6); if (d.length > 3) return '(' + d.slice(0, 3) + ') ' + d.slice(3); return d; }
+  function fmtSsn(v) { var d = v.replace(/\D/g, '').slice(0, 9); if (d.length > 5) return d.slice(0, 3) + '-' + d.slice(3, 5) + '-' + d.slice(5); if (d.length > 3) return d.slice(0, 3) + '-' + d.slice(3); return d; }
+  function fmtDob(v) {
+    var iso = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v); if (iso) return iso[2] + '/' + iso[3] + '/' + iso[1];   /* browser autofill can hand over ISO */
+    var d = v.replace(/\D/g, '').slice(0, 8); if (d.length > 4) return d.slice(0, 2) + '/' + d.slice(2, 4) + '/' + d.slice(4); if (d.length > 2) return d.slice(0, 2) + '/' + d.slice(2); return d; }
+  function dobIso(v) { var m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(v || ''); return m ? m[3] + '-' + m[1] + '-' + m[2] : v; }
+  function checkDob(e) {
+    if (!e.value) { e.setCustomValidity(''); return; }
+    var m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(e.value);
+    var d = m && new Date(+m[3], +m[1] - 1, +m[2]);
+    if (!m || !d || d.getMonth() !== +m[1] - 1 || d.getDate() !== +m[2] || +m[3] < 1900) { e.setCustomValidity(M.dobBad); return; }
+    var age = (Date.now() - d.getTime()) / 31557600000;
+    e.setCustomValidity(age < 18 ? M.dobAge : age > 110 ? M.dobBad : '');
+  }
+  function checkPhone(e) { var d = e.value.replace(/\D/g, ''); if (d.length === 11 && d[0] === '1') d = d.slice(1); e.setCustomValidity(e.value && d.length !== 10 ? M.phoneBad : ''); }
+  function checkSsn(e) { e.setCustomValidity(e.value && e.value.replace(/\D/g, '').length !== 9 ? M.ssnBad : ''); }
+
+  form.addEventListener('input', function (ev) {
+    var e = ev.target;
+    if (e.dataset.phone) { e.value = fmtPhone(e.value); checkPhone(e); }
+    if (e.dataset.ssn) { e.value = fmtSsn(e.value); checkSsn(e); }
+    if (e.dataset.dob) { e.value = fmtDob(e.value); checkDob(e); }
+    if (/_income_type$/.test(e.name)) e.dataset.touched = '1';
+    e.classList.remove('is-bad');
+    saveDraft();
+  });
+  form.addEventListener('change', function (ev) {
+    var e = ev.target;
+    if (e.dataset.dob) { e.value = fmtDob(e.value); checkDob(e); }
+    if (/_employment_status$/.test(e.name)) syncIncome(e.name.replace('_employment_status', ''));
+    if (e.name === 'vehicle_stock') setCar();
+    if (/_income_type$/.test(e.name)) e.dataset.touched = '1';
+    sync(); saveDraft();
+  });
+
+  /* ---------- car picker ---------- */
+  function setCar() {
+    var s = $('vehicle_stock'); var o = s && s.options[s.selectedIndex];
+    ['year', 'make', 'model', 'price'].forEach(function (k) { $('vehicle_' + k).value = o && o.value ? (o.dataset[k] || '') : ''; });
+  }
+
+  /* ---------- draft and prefill (sessionStorage only; never SSN or DL number) ---------- */
+  function saveDraft() {
+    try {
+      var o = {};
+      Array.prototype.forEach.call(form.elements, function (e) {
+        if (!e.name || NEVER_SAVE[e.name] || e.type === 'hidden') return;
+        if (e.type === 'radio') { if (e.checked) o[e.name] = e.value; return; }
+        if (e.type === 'checkbox') { o[e.name] = e.checked ? 'yes' : ''; return; }
+        if (e.value) o[e.name] = e.value;
+      });
+      o._step = cur;
+      sessionStorage.setItem(DRAFT, JSON.stringify(o));
+    } catch (x) {}
+  }
+  function fill(o) {
+    Object.keys(o).forEach(function (k) {
+      if (NEVER_SAVE[k] || k.charAt(0) === '_') return;
+      var e = $(k); if (!e) return;
+      if (e.length && !e.tagName) { for (var i = 0; i < e.length; i++) e[i].checked = e[i].value === o[k]; return; }
+      if (e.type === 'checkbox') { e.checked = o[k] === 'yes'; return; }
+      e.value = o[k];
+      if (/_income_type$/.test(k)) e.dataset.touched = '1';
+    });
+  }
+  function restore() {
+    var o = null;
+    try { o = JSON.parse(sessionStorage.getItem(DRAFT) || 'null'); } catch (x) {}
+    if (o) { fill(o); return o._step || 0; }
+    try {
+      var p = JSON.parse(sessionStorage.getItem('maxim_prefill') || 'null');
+      if (p) fill({ buyer_first_name: p.first || '', buyer_last_name: p.last || '', buyer_email: p.email || '', buyer_cell_phone: p.phone ? fmtPhone(p.phone) : '' });
+    } catch (x) {}
+    return 0;
+  }
+
+  /* ---------- steps ---------- */
+  function go(n, focus) {
+    cur = Math.max(0, Math.min(steps.length - 1, n));
+    steps.forEach(function (s, i) { s.classList.toggle('hidden', i !== cur); });
+    document.getElementById('ca-step-label').textContent = M.stepOf.replace('{n}', String(cur + 1));
+    document.getElementById('ca-step-name').textContent = steps[cur].getAttribute('data-name');
+    document.getElementById('ca-bar').style.width = ((cur + 1) / steps.length * 100) + '%';
+    root.querySelectorAll('[data-dot]').forEach(function (d, i) { d.classList.toggle('is-done', i < cur); d.classList.toggle('is-on', i === cur); });
+    show(btnBack, cur > 0);
+    show(btnNext, cur < steps.length - 1);
+    show(btnSubmit, cur === steps.length - 1);
+    errBox.classList.add('hidden');
+    if (focus) root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    saveDraft();
+  }
+  function firstBad(scope) {
+    sync();
+    form.querySelectorAll('[data-dob]').forEach(checkDob);
+    form.querySelectorAll('[data-phone]').forEach(checkPhone);
+    form.querySelectorAll('[data-ssn]').forEach(checkSsn);
+    var els = scope.querySelectorAll('input,select');
+    for (var i = 0; i < els.length; i++) { var e = els[i]; if (!e.disabled && e.willValidate && !e.checkValidity()) return e; }
+    return null;
+  }
+  function flag(e) {
+    e.classList.add('is-bad');
+    errBox.textContent = M.fixStep; errBox.classList.remove('hidden');
+    e.focus({ preventScroll: true });
+    e.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    try { e.reportValidity(); } catch (x) {}
+  }
+  btnNext.addEventListener('click', function () {
+    var bad = firstBad(steps[cur]);
+    if (bad) { flag(bad); return; }
+    if (window.gtag) window.gtag('event', 'credit_app_step', { step: cur + 2 });
+    go(cur + 1, true);
+  });
+  btnBack.addEventListener('click', function () { go(cur - 1, true); });
+
+  /* ---------- submit ---------- */
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    for (var i = 0; i < steps.length; i++) {
+      var bad = firstBad(steps[i]);
+      if (bad) { if (i !== cur) go(i, false); flag(bad); return; }
+    }
+    var label = btnSubmit.textContent;
+    btnSubmit.disabled = true; btnSubmit.textContent = M.sending;
+    var obj = {};
+    new FormData(form).forEach(function (v, k) { obj[k] = typeof v === 'string' ? v.trim() : v; });
+    ['buyer_dob', 'cobuyer_dob'].forEach(function (k) { if (obj[k]) obj[k] = dobIso(obj[k]); });
+    ['buyer_monthly_housing', 'buyer_monthly_income', 'buyer_other_income', 'cobuyer_monthly_housing', 'cobuyer_monthly_income', 'vehicle_down_payment', 'trade_payoff', 'trade_mileage']
+      .forEach(function (k) { if (obj[k]) obj[k] = String(obj[k]).replace(/[^0-9.]/g, ''); });
+    obj._js = '1';
+    obj._t = String(Date.now() - loadedAt);
+    obj._lang = root.getAttribute('data-lang') || 'en';
+    fetch(form.action, { method: 'POST', body: JSON.stringify(obj), headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' } })
+      .then(function (res) {
+        if (res.ok) {
+          if (window.maximLead) window.maximLead('credit_app');  /* fires only on a confirmed successful submission */
+          try { sessionStorage.removeItem(DRAFT); sessionStorage.removeItem('maxim_prefill'); } catch (x) {}
+          root.innerHTML = '<div class="text-center py-16 px-4"><span class="material-symbols-outlined text-6xl text-green-500 mb-6 block" style="font-variation-settings:\'FILL\' 1;">check_circle</span>' +
+            '<h2 class="font-headline text-2xl font-extrabold text-navy mb-3">' + M.doneTitle + '</h2>' +
+            '<p class="text-gray-600 text-lg mb-2">' + M.doneBody + '</p><p class="text-gray-600 mt-4">' + M.doneHelp + '</p></div>';
+          root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          return;
+        }
+        return res.json().catch(function () { return {}; }).then(function (j) {
+          btnSubmit.disabled = false; btnSubmit.textContent = label;
+          errBox.textContent = j.error || M.fail; errBox.classList.remove('hidden');
+        });
+      })
+      .catch(function () { btnSubmit.disabled = false; btnSubmit.textContent = label; errBox.textContent = M.fail; errBox.classList.remove('hidden'); });
+  });
+
+  /* ---------- start ---------- */
+  var startStep = restore();
+  var qs = new URLSearchParams(location.search).get('stock');
+  if (qs) { var s = $('vehicle_stock'); for (var j = 0; j < s.options.length; j++) if (s.options[j].value.toUpperCase() === qs.toUpperCase()) s.value = s.options[j].value; }
+  setCar();
+  form.querySelectorAll('[data-phone]').forEach(function (e) { if (e.value) e.value = fmtPhone(e.value); });
+  sync();
+  go(startStep, false);
+})();
+</script>

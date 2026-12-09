@@ -90,7 +90,7 @@ const labels = isSpanish
       mobileText:        'Escribe',
       mobileCall:        'Llamar',
       mobileDirections:  'Direcciones',
-      mobileFinancing:   'Financiamiento',
+      mobileFinancing:   'Aplicar',
     }
   : {
       tagline:           'Quality used cars in Skokie, IL. Every vehicle inspected, every price transparent, every car documented.',
@@ -126,7 +126,7 @@ const labels = isSpanish
       mobileText:        'Text Jerry',
       mobileCall:        'Call',
       mobileDirections:  'Directions',
-      mobileFinancing:   'Prequalify',
+      mobileFinancing:   'Apply',
     };
 ---
 
@@ -257,8 +257,10 @@ const labels = isSpanish
 
 <!-- Sticky Mobile CTA - 4 cell bar consistent across all pages. Text is the one filled
      cell: it is the channel that works after hours. Navy on orange is 5.77:1 (white was
-     2.69:1). Prequalify goes to the English form anchor; Spanish has no prequalify form, so
-     it keeps Financiamiento to /es/financiamiento. The sms body is encoded (R1-19). -->
+     2.69:1). The fourth cell is Apply, the full credit application in the page's language
+     (Jerry, 2026-12-09: on a phone the full form was reachable only from the menu).
+     Prequalify stays on the Financing page and its success screen hands off to Apply.
+     The sms body is encoded (R1-19). -->
 <div id="footer-sticky-cta" class="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-white border-t border-gray-200 shadow-[0_-4px_12px_rgba(0,0,0,0.08)]">
   <div class="flex">
     <a href={`sms:8475108947&body=${encodeURIComponent(isSpanish ? 'Hola Jerry, me interesa un auto de Maxim Autos.' : "Hi Jerry, I'm interested in a vehicle at Maxim Autos.")}`} data-cta="sticky_global" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 bg-orange text-navy hover:bg-orange-light transition-colors">
@@ -273,8 +275,8 @@ const labels = isSpanish
       <Icon name="location_on" class="text-xl" fill />
       <span class="text-xs font-bold">{labels.mobileDirections}</span>
     </a>
-    <a href={isSpanish ? finHref : `${finHref}#apply`} data-cta="sticky_global" data-cta-name="prequalify" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 text-navy hover:bg-gray-50 transition-colors">
-      <Icon name="payments" class="text-xl" fill />
+    <a href={applyHref} data-cta="sticky_global" data-cta-name="apply" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 text-navy hover:bg-gray-50 transition-colors">
+      <Icon name="edit_note" class="text-xl" fill />
       <span class="text-xs font-bold">{labels.mobileFinancing}</span>
     </a>
   </div>

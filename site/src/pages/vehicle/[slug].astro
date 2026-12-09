@@ -857,8 +857,10 @@ if (v.vin && v.vin !== 'TBD') (vehicleSchema as any).vehicleIdentificationNumber
                   <Icon name="payments" class="text-base" fill />
                   Check my financing options
                 </a>
-                <a href={`${base}/apply`} class="block text-center text-xs text-gray-400 hover:text-orange mt-2 underline">
-                  Ready now? Full application
+                <a href={`${base}/apply${stockNumber ? `?stock=${encodeURIComponent(stockNumber)}` : ''}`} data-cta="vdp_finance" data-cta-name="apply_this_car"
+                   class="w-full flex items-center justify-center gap-2 bg-white text-navy border-2 border-navy py-3 mt-2 rounded-xl font-bold text-sm hover:bg-navy hover:text-white transition-colors">
+                  <Icon name="edit_note" class="text-base" fill />
+                  Apply for this car
                 </a>
               </div>
             </div>
@@ -967,8 +969,10 @@ if (v.vin && v.vin !== 'TBD') (vehicleSchema as any).vehicleIdentificationNumber
                 <Icon name="payments" class="text-lg" fill />
                 Check my financing options
               </a>
-              <a href={`${base}/apply`} class="block text-center text-xs text-gray-400 hover:text-orange mt-2 underline">
-                Ready now? Full application
+              <a href={`${base}/apply${stockNumber ? `?stock=${encodeURIComponent(stockNumber)}` : ''}`} data-cta="vdp_finance" data-cta-name="apply_this_car"
+                 class="w-full flex items-center justify-center gap-2 bg-white text-navy border-2 border-navy py-3 mt-2 rounded-xl font-bold text-base hover:bg-navy hover:text-white transition-colors">
+                <Icon name="edit_note" class="text-lg" fill />
+                Apply for this car
               </a>
             </div>
 
@@ -1063,9 +1067,9 @@ if (v.vin && v.vin !== 'TBD') (vehicleSchema as any).vehicleIdentificationNumber
       <Icon name="call" class="text-xl" fill />
       <span class="text-xs font-bold">Call</span>
     </a>
-    <a href={`${base}/financing?vehicle=${v.slug}#apply`} data-cta="sticky_vdp" data-cta-name="prequalify" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 text-navy hover:bg-gray-50 transition-colors">
-      <Icon name="payments" class="text-xl" fill />
-      <span class="text-xs font-bold">Prequalify</span>
+    <a href={`${base}/apply${stockNumber ? `?stock=${encodeURIComponent(stockNumber)}` : ''}`} data-cta="sticky_vdp" data-cta-name="apply" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 text-navy hover:bg-gray-50 transition-colors">
+      <Icon name="edit_note" class="text-xl" fill />
+      <span class="text-xs font-bold">Apply</span>
     </a>
   </div>
   <div class="h-16 md:hidden"></div>
