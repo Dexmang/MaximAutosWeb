@@ -6,8 +6,8 @@ import reviews from '../data/reviews.json';
 import reviewsMeta from '../data/reviews_meta.json';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const title = `Customer Reviews | Maxim Autos Skokie IL | Rated ${reviewsMeta.rating.toFixed(1)} on Google`;
-const description = `Read reviews for Maxim Autos in Skokie, IL. Rated ${reviewsMeta.rating.toFixed(1)} on Google. No games, no hidden fees. Just honest cars and personal service from Jerry Franco.`;
+const title = `Maxim Autos Reviews | Rated ${reviewsMeta.rating.toFixed(1)} on Google | Skokie, IL`;
+const description = `Read customer reviews of Maxim Autos in Skokie, IL. Rated ${reviewsMeta.rating.toFixed(1)} on Google. No dealer fees, no games. Personal service from Jerry Franco.`;
 
 const ratingSchema = {
   "@context": "https://schema.org",
@@ -76,6 +76,7 @@ const ratingSchema = {
         ))}
       </div>
       <h1 class="font-headline text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight tracking-tight mb-4">
+        <span class="block font-headline text-base md:text-lg font-bold uppercase tracking-widest text-orange mb-3">Maxim Autos customer reviews</span>
         {reviewsMeta.rating.toFixed(1)} Stars
       </h1>
       <p class="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed mb-2">

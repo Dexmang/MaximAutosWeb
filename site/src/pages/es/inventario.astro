@@ -15,7 +15,7 @@ const liveVehicles = vehicles.filter(v => (v as any).status !== 'sold').sort((a,
 const title = facts.inventory.usable && facts.inventory.unitCount >= 2
   ? `${facts.inventory.unitCount} Autos Usados, Sin Cargos de Dealer | Maxim Autos`
   : 'Autos Usados en Skokie, Sin Cargos de Dealer | Maxim Autos';
-const description = `${facts.inventory.stockLineTextEs}, en Skokie, IL. Sin cargos de dealer. ${facts.reviews.ratingTextEs} con ${facts.reviews.count} resenas. CARFAX Gratis.`;
+const description = `${facts.inventory.stockLineTextEs}, en Skokie, IL. Sin cargos de dealer. ${facts.reviews.ratingTextEs} con ${facts.reviews.count} reseñas. CARFAX Gratis.`;
 
 const bodyStyles = [...new Set(liveVehicles.map(v => v.bodyStyle))].sort();
 // Drive filter chips (2026-10-11). AWD and 4WD share one chip: a shopper filtering
@@ -53,23 +53,23 @@ const driveChips = [
 
   <!-- Encabezado de pagina + filtros -->
   <!-- Offsets del encabezado medido: 57 px telefono, 61 px md, 75 px lg (R2-10). -->
-  <section class="sticky top-[57px] md:top-[61px] lg:top-[75px] z-40 bg-white border-b border-gray-200 shadow-sm">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-2 md:py-3">
+  <section class="pinned-under-band sticky top-[57px] md:top-[61px] lg:top-[75px] z-40 bg-white border-b border-gray-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 min-[360px]:px-6 lg:px-8 py-2 md:py-3">
       <!-- Fila de titulo fija: el conteo y los controles de 44 px van con ella (Appendix A10). -->
       <div class="flex flex-wrap items-center justify-between gap-y-1 md:mb-2">
         <div class="w-full md:w-auto">
           <h1 class="font-headline text-lg font-extrabold text-navy leading-tight">Autos Usados en Skokie, IL</h1>
-          <p class="text-xs text-gray-500 hidden sm:block">Cada vehiculo inspeccionado · CARFAX Gratis</p>
+          <p class="text-xs text-gray-500 hidden sm:block">Cada vehículo inspeccionado · CARFAX Gratis</p>
         </div>
         <div class="flex items-center justify-between md:justify-end gap-3 w-full md:w-auto">
           <p class="text-sm text-gray-600 font-medium" id="vehicle-count">
-            <span class="hidden sm:inline">Mostrando </span><span class="text-navy font-bold" id="count-num">{liveVehicles.length}</span> vehiculos
+            <span class="hidden sm:inline">Mostrando </span><span class="text-navy font-bold" id="count-num">{liveVehicles.length}</span> vehículos
           </p>
           <div class="flex items-center gap-2 md:hidden">
-            <select id="filter-sort" aria-label="Ordenar vehiculos" class="h-11 px-3 rounded-lg text-base font-semibold border border-gray-200 bg-white text-gray-700 cursor-pointer">
+            <select id="filter-sort" aria-label="Ordenar vehículos" class="h-11 px-3 rounded-lg text-base font-semibold border border-gray-200 bg-white text-gray-700 cursor-pointer">
               <option value="price-asc">Precio ↑</option>
               <option value="price-desc">Precio ↓</option>
-              <option value="year-desc">Mas recientes</option>
+              <option value="year-desc">Más recientes</option>
               <option value="mileage-asc">Millas ↑</option>
             </select>
             <button id="mobile-filter-toggle" class="h-11 flex items-center gap-1 px-3 rounded-lg border border-gray-200 text-[13px] font-semibold text-gray-700 bg-white whitespace-nowrap">
@@ -106,7 +106,7 @@ const driveChips = [
 
         <!-- Traccion -->
         <div class="flex flex-col gap-1">
-          <label class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Traccion</label>
+          <label class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Tracción</label>
           <div class="flex flex-wrap gap-1.5" id="filter-drive">
             <button data-drive="all" class="filter-btn filter-btn--active px-3 py-1.5 rounded-lg text-xs font-semibold transition-all">Todos</button>
             {driveChips.map(c => (
@@ -121,7 +121,7 @@ const driveChips = [
           <select id="filter-sort-desktop" class="px-3 py-1.5 rounded-lg text-xs font-semibold border border-gray-200 bg-white text-gray-700 focus:ring-2 focus:ring-orange/30 focus:border-orange cursor-pointer">
             <option value="price-asc">Precio: menor a mayor</option>
             <option value="price-desc">Precio: mayor a menor</option>
-            <option value="year-desc">Mas recientes primero</option>
+            <option value="year-desc">Más recientes primero</option>
             <option value="mileage-asc">Millas: menor a mayor</option>
           </select>
         </div>
@@ -138,13 +138,13 @@ const driveChips = [
       <a href={`${base}/es/sin-cargos-de-dealer#estimate`} data-cta="body" data-cta-name="out_the_door"
          class="mb-3 inline-flex items-start gap-2 text-sm font-semibold text-navy hover:text-orange-ink">
         <Icon name="calculate" class="text-xl text-orange shrink-0" fill />
-        <span><span class="font-extrabold underline underline-offset-2">Calcula tu costo total antes de llamar.</span> Cada pagina de auto tiene el estimado para tu codigo postal, justo debajo del precio.</span>
+        <span><span class="font-extrabold underline underline-offset-2">Calcula tu costo total antes de llamar.</span> Cada página de auto tiene el estimado para tu código postal, justo debajo del precio.</span>
       </a>
 
       <!-- Linea de llamar antes (2026-10-24): una sola vez aqui, no en cada tarjeta. -->
       <p class="mb-3 flex items-start gap-2 text-sm text-gray-700 max-w-3xl">
         <Icon name="sms" class="text-xl text-orange shrink-0" fill />
-        <span><span class="font-extrabold text-navy">Nuestros autos se venden rapido</span> y el sitio se actualiza unas veces al dia, asi que un auto puede venderse antes de que baje su pagina. Llama o escribe al <a href="tel:8475108947" data-cta="body" data-cta-name="confirm_availability" class="font-bold text-navy underline underline-offset-2 whitespace-nowrap">(847) 510-8947</a> antes de venir y Jerry confirma que el auto que buscas sigue aqui.</span>
+        <span><span class="font-extrabold text-navy">Nuestros autos se venden rápido</span> y el sitio se actualiza unas veces al día, así que un auto puede venderse antes de que baje su página. Llama o escribe al <a href="tel:8475108947" data-cta="body" data-cta-name="confirm_availability" class="font-bold text-navy underline underline-offset-2 whitespace-nowrap">(847) 510-8947</a> antes de venir y Jerry confirma que el auto que buscas sigue aquí.</span>
       </p>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="vehicle-grid">
         {liveVehicles.map((v, i) => (
@@ -190,15 +190,15 @@ const driveChips = [
       <div class="mt-6 rounded-xl border border-navy/10 bg-navy/5 px-4 py-3 flex items-center gap-3">
         <Icon name="local_shipping" class="text-xl text-navy" fill />
         <p class="text-sm text-gray-700">
-          <span class="font-bold text-navy">No estas en el area?</span> Cualquiera de estos autos puede entregarse en tu puerta, en cualquier parte de EE.UU.
-          <a href={`${base}/es/compra-en-linea`} class="text-orange-ink font-bold hover:underline ml-1">Como funciona →</a>
+          <span class="font-bold text-navy">¿No estás en el área?</span> Cualquiera de estos autos puede entregarse en tu puerta, en cualquier parte de EE.UU.
+          <a href={`${base}/es/compra-en-linea`} class="text-orange-ink font-bold hover:underline ml-1">Cómo funciona →</a>
         </p>
       </div>
 
       <div id="no-results" class="hidden text-center py-20">
         <Icon name="search_off" class="text-6xl text-gray-300 mb-4" />
-        <h3 class="font-headline text-xl font-bold text-gray-700 mb-2">Ningun vehiculo coincide con tus filtros</h3>
-        <p class="text-gray-500 mb-6">Intenta ajustar el rango de precio o el tipo de carroceria.</p>
+        <h3 class="font-headline text-xl font-bold text-gray-700 mb-2">Ningún vehículo coincide con tus filtros</h3>
+        <p class="text-gray-500 mb-6">Intenta ajustar el rango de precio o el tipo de carrocería.</p>
         <button id="reset-from-empty" class="inline-flex items-center gap-2 bg-gray-200 text-gray-700 px-6 py-3 rounded-lg font-bold text-sm hover:bg-gray-300 transition-colors">
           <Icon name="filter_alt_off" class="text-lg" />
           Limpiar Todos los Filtros
@@ -212,8 +212,8 @@ const driveChips = [
     <div class="max-w-4xl mx-auto px-6 lg:px-8">
       <div class="bg-navy rounded-2xl px-8 py-7 flex flex-col md:flex-row items-center justify-between gap-6">
         <div>
-          <h3 class="font-headline text-xl font-extrabold text-white mb-1">Financiamiento para Todos los Niveles de Credito</h3>
-          <p class="text-white/70 text-sm">Buen credito, credito regular, reconstruyendo, o primer auto. Aplica en minutos. Sin compromiso.</p>
+          <h3 class="font-headline text-xl font-extrabold text-white mb-1">Financiamiento para Todos los Niveles de Crédito</h3>
+          <p class="text-white/70 text-sm">Buen crédito, crédito regular, reconstruyendo, o primer auto. Aplica en minutos. Sin compromiso.</p>
         </div>
         <a href={`${base}/es/aplicacion-de-credito`} class="shrink-0 inline-flex items-center justify-center gap-2 bg-orange text-white px-7 py-3.5 rounded-xl font-bold text-base hover:bg-orange-dark transition-colors whitespace-nowrap">
           <Icon name="payments" fill />
@@ -227,9 +227,9 @@ const driveChips = [
   <section class="py-16 bg-navy">
     <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
       <span class="text-orange font-bold uppercase tracking-widest text-sm mb-3 block">Inventario Seleccionado</span>
-      <h2 class="font-headline text-3xl md:text-4xl font-extrabold text-white mb-4">No Encuentras Lo que Buscas?</h2>
+      <h2 class="font-headline text-3xl md:text-4xl font-extrabold text-white mb-4">¿No Encuentras Lo que Buscas?</h2>
       <p class="text-white/70 text-lg mb-3">Jerry selecciona personalmente cada auto en este lote. No vendemos volumen, vendemos calidad.</p>
-      <p class="text-white/60 text-base mb-8">Envianos un mensaje con lo que buscas: marca, modelo, presupuesto y caracteristicas. Jerry consigue autos cada semana y lo encontrara para ti.</p>
+      <p class="text-white/60 text-base mb-8">Envíanos un mensaje con lo que buscas: marca, modelo, presupuesto y características. Jerry consigue autos cada semana y lo encontrará para ti.</p>
       <div class="flex flex-col sm:flex-row justify-center gap-4">
         <div class="hidden sm:inline-flex items-center justify-center gap-3 bg-white/10 border border-white/20 text-white px-8 py-4 rounded-xl font-bold text-lg">
           <Icon name="phone" fill />

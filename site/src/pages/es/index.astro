@@ -25,7 +25,7 @@ const otdFirst = otdLive[0];
 // Titulo de 58 caracteres; descripcion de 151 hoy (D2-03, D2-04). Todos los numeros
 // vienen de facts.json. Tambien corrige el "de de" que la plantilla anterior producia.
 const title = 'Autos Usados en Skokie, Sin Cargos de Dealer | Maxim Autos';
-const description = `${facts.reviews.ratingTextEs} con ${facts.reviews.count} resenas. Sin cargos de dealer. ${facts.inventory.stockLineTextEs}, en Skokie, IL. Placas el mismo dia.`;
+const description = `${facts.reviews.ratingTextEs} con ${facts.reviews.count} reseñas. Sin cargos de dealer. ${facts.inventory.stockLineTextEs}, en Skokie, IL. Placas el mismo día.`;
 const featured = vehicles.filter(v => (v as any).status !== 'sold').slice(0, 6);
 // La foto del hero sigue la temporada: ver index.astro y src/lib/hero-season.ts.
 const hero = heroName();
@@ -89,7 +89,7 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
   <!-- Hero -->
   <section class="bg-navy overflow-hidden md:relative md:min-h-[224px] lg:min-h-[256px] md:flex md:items-center">
     <!-- Foto del hero solo desde md. Ver index.astro (D1-09, D1-10): en telefonos coincide
-         un gif de 1x1 en linea y la foto de 108,944 bytes nunca se descarga. -->
+         un gif de 1x1 en línea y la foto de 108,944 bytes nunca se descarga. -->
     <div class="hidden md:block relative w-full overflow-hidden md:overflow-visible md:absolute md:inset-0 md:z-0">
       <picture>
         <source media="(max-width: 767px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1" height="1" />
@@ -108,39 +108,39 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
       <div class="hidden md:block absolute inset-0 bg-gradient-to-r from-navy/90 via-navy/70 to-navy/20"></div>
 
       <!-- Tarjeta de resena rotativa: abajo a la derecha, solo desde lg (R2-07). En telefonos
-           va una resena de Google fija despues del segundo auto. -->
+           va una reseña de Google fija después del segundo auto. -->
       <ReviewRotator reviews={heroReviews} lang="es" class="hidden lg:block absolute bottom-4 right-6 lg:bottom-5 lg:right-8 w-64 lg:w-72" />
     </div>
 
     <div class="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-8 pt-4 pb-4 md:py-5">
       <div class="max-w-xl md:max-w-2xl">
-        {/* Insignia de calificacion desde md; en telefonos la lleva el chip del encabezado (D1-11). */}
+        {/* Insignia de calificación desde md; en teléfonos la lleva el chip del encabezado (D1-11). */}
         <a href="https://www.google.com/search?q=Maxim+Autos+Skokie+IL+reviews" target="_blank" rel="noopener"
            data-cta="hero" data-cta-name="google_reviews"
            class="hidden md:inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white rounded-full px-3 py-1 mb-2 hover:bg-white/20 transition-colors">
           <Icon name="star" class="text-orange text-sm" fill />
           <span class="font-bold text-sm">{facts.reviews.ratingValue} Estrellas en Google</span>
-          <span class="text-white/60 text-xs">· {facts.reviews.count} Resenas</span>
+          <span class="text-white/60 text-xs">· {facts.reviews.count} Reseñas</span>
         </a>
         <h1 class="font-headline text-2xl md:text-3xl lg:text-4xl font-extrabold text-white leading-tight tracking-tight mb-1">
           Autos Usados en Skokie, IL
         </h1>
-        {/* Jerry, 2026-10-15: la promesa y el enlace de precios en una linea, en todo ancho. */}
+        {/* Jerry, 2026-10-15: la promesa y el enlace de precios en una línea, en todo ancho. */}
         <p class="font-headline text-base md:text-lg lg:text-xl font-bold text-white mb-1 flex flex-wrap items-baseline gap-x-3 gap-y-0.5">
           <span>Cero Cargos de Dealer.</span>
-          <a href={`${base}/es/sin-cargos-de-dealer`} class="text-sm md:text-base font-semibold underline underline-offset-2 decoration-white/50 hover:decoration-white" data-cta="hero" data-cta-name="how_pricing_works">Como funciona nuestro precio</a>
+          <a href={`${base}/es/sin-cargos-de-dealer`} class="text-sm md:text-base font-semibold underline underline-offset-2 decoration-white/50 hover:decoration-white" data-cta="hero" data-cta-name="how_pricing_works">Cómo funciona nuestro precio</a>
         </p>
         <p class="text-sm md:text-base text-white/80 mb-1 leading-snug text-balance">
-          Solo autos seleccionados a mano. Lleva tu auto el mismo dia con placas de metal.
+          Solo autos seleccionados a mano. Lleva tu auto el mismo día con placas de metal.
         </p>
         {/* Paired note, required. See PriceBandNote.astro and the unpaired-segment-band
             rule in scripts/lint-copy.mjs. Guardrail D4: every English disclosure needs its
             Spanish equivalent on the matching /es/ page. */}
         <PriceBandNote lang="es" class="text-white mb-3 max-w-lg md:max-w-2xl" />
         {/* Chips: apuntaban a /es/inventario?price= y ?body=, que robots.txt bloquea con
-            `Disallow: /es/inventario?`. Ahora apuntan a /es/inventario sin parametros
+            `Disallow: /es/inventario?`. Ahora apuntan a /es/inventario sin parámetros
             (September P1-21). Como los tres llevan a la misma URL, se ocultan bajo md y en
-            telefonos queda visible Ver Inventario (decision 5 del SPEC). */}
+            teléfonos queda visible Ver Inventario (decisión 5 del SPEC). */}
         <div class="hidden md:flex flex-wrap gap-2 mb-3">
           {[
             { label: 'Menos de $10K', href: `${base}/es/inventario` },
@@ -153,8 +153,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
             </a>
           ))}
         </div>
-        {/* Ver Inventario sigue visible en telefonos porque los chips estan ocultos bajo md.
-            Financiamiento desde sm; no existe formulario de precalificacion en espanol (R1-23). */}
+        {/* Ver Inventario sigue visible en teléfonos porque los chips están ocultos bajo md.
+            Financiamiento desde sm; no existe formulario de precalificación en español (R1-23). */}
         <div class="flex flex-col sm:flex-row gap-3">
           <a href={`${base}/es/inventario`} data-cta="hero" data-cta-name="browse"
              class="inline-flex items-center justify-center gap-2 bg-orange text-navy px-6 min-h-[48px] rounded-xl font-bold text-base hover:bg-orange-light transition-colors shadow-lg">
@@ -172,8 +172,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
           </a>
         </div>
 
-        {/* La tarjeta movil se movio bajo la parrilla de vehiculos (2026-08-15), y en
-            septiembre 2026 paso a ser una resena de Google fija despues del segundo auto
+        {/* La tarjeta móvil se movió bajo la parrilla de vehículos (2026-08-15), y en
+            septiembre 2026 paso a ser una reseña de Google fija después del segundo auto
             (R2-05). La de escritorio va sobre la foto del hero desde lg. */}
       </div>
     </div>
@@ -193,11 +193,11 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
           Ver Todo <Icon name="arrow_forward" class="text-lg" />
         </a>
       </div>
-      {/* Solo para lectores de pantalla en telefonos, donde la fila del titulo no se muestra. */}
+      {/* Solo para lectores de pantalla en teléfonos, donde la fila del título no se muestra. */}
       <h2 class="sr-only md:hidden">Inventario actual</h2>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {/* Primer auto: carga inmediata y prioridad alta (P1-11). Resena de Google fija
-            despues del segundo auto, solo telefonos, sin rotacion (R2-05). */}
+        {/* Primer auto: carga inmediata y prioridad alta (P1-11). Reseña de Google fija
+            después del segundo auto, solo teléfonos, sin rotación (R2-05). */}
         {featured.map((v, i) => (<>
           <VehicleCard
             lang="es"
@@ -232,8 +232,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
       <div class="mt-8 flex items-center justify-center gap-3 bg-navy/5 border border-navy/10 rounded-xl px-6 py-4">
         <Icon name="local_shipping" class="text-2xl text-navy shrink-0" fill />
         <p class="text-sm text-gray-700">
-          <span class="font-bold text-navy">Prefiero comprar desde casa?</span> Completa toda la compra en linea, local o a nivel nacional. Recoge en Skokie o pide entrega a domicilio.
-          <a href={`${base}/es/compra-en-linea`} class="text-orange-ink font-bold hover:underline ml-1">Como funciona →</a>
+          <span class="font-bold text-navy">Prefiero comprar desde casa?</span> Completa toda la compra en línea, local o a nivel nacional. Recoge en Skokie o pide entrega a domicilio.
+          <a href={`${base}/es/compra-en-linea`} class="text-orange-ink font-bold hover:underline ml-1">Cómo funciona →</a>
         </p>
       </div>
     </div>
@@ -245,13 +245,13 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
       <div class="lg:col-span-3">
         <p class="text-orange-ink font-bold uppercase tracking-widest text-xs mb-2">Costo total</p>
         <h2 class="font-headline text-2xl md:text-3xl lg:text-4xl font-extrabold text-navy leading-tight">Calcula tu costo total antes de llamar.</h2>
-        <p class="hidden lg:block text-gray-600 mt-3 max-w-xl leading-relaxed">Elige un auto y escribe tu codigo postal. Recibes el estimado para tu direccion, todo incluido: el precio mas el impuesto de Illinois, titulo y placas, nada mas.</p>
+        <p class="hidden lg:block text-gray-600 mt-3 max-w-xl leading-relaxed">Elige un auto y escribe tu código postal. Recibes el estimado para tu dirección, todo incluido: el precio más el impuesto de Illinois, título y placas, nada más.</p>
         <ul class="hidden lg:grid mt-4 gap-2 text-sm text-gray-700">
           <li class="flex items-start gap-2"><Icon name="check_circle" class="text-green-700 text-lg shrink-0" fill /><span>{FEE_LIST.es} El precio anunciado es el precio completo del auto.</span></li>
-          <li class="flex items-start gap-2"><Icon name="check_circle" class="text-green-700 text-lg shrink-0" fill /><span>Impuesto de Illinois segun donde vives, no donde compras.</span></li>
-          <li class="flex items-start gap-2"><Icon name="check_circle" class="text-green-700 text-lg shrink-0" fill /><span>Placas de metal el mismo dia, asi que el total es el viaje completo.</span></li>
+          <li class="flex items-start gap-2"><Icon name="check_circle" class="text-green-700 text-lg shrink-0" fill /><span>Impuesto de Illinois según dónde vives, no dónde compras.</span></li>
+          <li class="flex items-start gap-2"><Icon name="check_circle" class="text-green-700 text-lg shrink-0" fill /><span>Placas de metal el mismo día, así que el total es el viaje completo.</span></li>
         </ul>
-        <a href={`${base}/es/sin-cargos-de-dealer`} data-cta="body" data-cta-name="how_pricing_works" class="hidden lg:inline-flex items-center gap-1.5 mt-4 font-bold text-navy underline underline-offset-2">Como funciona nuestro precio <Icon name="arrow_forward" class="text-lg" /></a>
+        <a href={`${base}/es/sin-cargos-de-dealer`} data-cta="body" data-cta-name="how_pricing_works" class="hidden lg:inline-flex items-center gap-1.5 mt-4 font-bold text-navy underline underline-offset-2">Cómo funciona nuestro precio <Icon name="arrow_forward" class="text-lg" /></a>
       </div>
       <div class="lg:col-span-2">
         <button id="otd-home-toggle" type="button" aria-expanded="false" aria-controls="otd-home-panel"
@@ -290,7 +290,7 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
   </section>
 
   <!-- Tres Pilares. La promesa de cero cargos va primero (D1-19); inspeccion y placas
-       con la misma fuerza que las frases de la seccion 5, nunca mas (P1-20, S30). -->
+       con la misma fuerza que las frases de la sección 5, nunca más (P1-20, S30). -->
   <section class="py-10 bg-white">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -300,7 +300,7 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
           </div>
           <div class="min-w-0">
             <h3 class="font-headline text-base font-bold mb-1">Nunca Cobramos Cargos de Dealer</h3>
-            <p class="text-gray-500 text-sm">{SIGN_LINE.es} {notEven('es', facts.fees)} {FEE_LIST.es} El precio que ves es el precio que pagas, mas impuestos, titulo y placas. <a href={`${base}/es/sin-cargos-de-dealer`} class="font-semibold text-navy underline underline-offset-2" data-cta="body" data-cta-name="how_pricing_works">Mira lo que pagas al firmar</a></p>
+            <p class="text-gray-500 text-sm">{SIGN_LINE.es} {notEven('es', facts.fees)} {FEE_LIST.es} El precio que ves es el precio que pagas, más impuestos, título y placas. <a href={`${base}/es/sin-cargos-de-dealer`} class="font-semibold text-navy underline underline-offset-2" data-cta="body" data-cta-name="how_pricing_works">Mira lo que pagas al firmar</a></p>
           </div>
         </div>
         <div class="flex items-start gap-4 p-4 md:p-6 rounded-xl border border-gray-100 hover:border-orange/20 hover:shadow-md transition-all">
@@ -309,7 +309,7 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
           </div>
           <div class="min-w-0">
             <h3 class="font-headline text-base font-bold mb-1">Inspeccionado y Documentado</h3>
-            <p class="text-gray-500 text-sm">Cada auto se inspecciona antes de llegar al lote, y trae un CARFAX gratis. Preguntale a Jerry que se reviso en cualquier auto antes de decidir.</p>
+            <p class="text-gray-500 text-sm">Cada auto se inspecciona antes de llegar al lote, y trae un CARFAX gratis. Pregúntale a Jerry qué se revisó en cualquier auto antes de decidir.</p>
           </div>
         </div>
         <div class="flex items-start gap-4 p-4 md:p-6 rounded-xl border border-gray-100 hover:border-orange/20 hover:shadow-md transition-all">
@@ -317,8 +317,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
             <Icon name="directions_car" class="text-2xl text-navy" fill />
           </div>
           <div class="min-w-0">
-            <h3 class="font-headline text-base font-bold mb-1">Placas el Mismo Dia</h3>
-            <p class="text-gray-500 text-sm">Placas de metal entregadas en la misma visita, para que manejes a casa ese dia.</p>
+            <h3 class="font-headline text-base font-bold mb-1">Placas el Mismo Día</h3>
+            <p class="text-gray-500 text-sm">Placas de metal entregadas en la misma visita, para que manejes a casa ese día.</p>
           </div>
         </div>
       </div>
@@ -333,8 +333,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
           <Icon name="monetization_on" class="text-4xl text-orange" fill />
         </div>
         <div class="flex-1 text-center md:text-left">
-          <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-white mb-2">Vendes Tu Auto? Te Compramos Directamente.</h2>
-          <p class="text-gray-300 text-base">Recibe una oferta rapida y justa. Sin juegos de concesionario, sin ofertas bajas. Manda una foto a Jerry con tu precio.</p>
+          <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-white mb-2">¿Vendes Tu Auto? Te Compramos Directamente.</h2>
+          <p class="text-gray-300 text-base">Recibe una oferta rápida y justa. Sin juegos de concesionario, sin ofertas bajas. Manda una foto a Jerry con tu precio.</p>
         </div>
         <div class="hidden sm:inline-flex shrink-0 items-center gap-2 bg-white/10 border border-white/20 text-white px-8 py-4 rounded-xl font-bold text-lg whitespace-nowrap">
           <Icon name="phone" fill />
@@ -354,9 +354,9 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
           ))}
         </div>
         <h2 class="font-headline text-3xl md:text-5xl font-extrabold mb-3">{reviewsMeta.rating.toFixed(1)} Estrellas en Google</h2>
-        <p class="text-gray-400 text-lg">{reviewsMeta.count}+ resenas de vecinos del North Shore</p>
+        <p class="text-gray-400 text-lg">{reviewsMeta.count}+ reseñas de vecinos del North Shore</p>
         {offGoogleSources.length > 0 && (
-          <p class="text-gray-400 text-sm mt-4">Resenas recientes de {offGoogleSources.join(' y ')}</p>
+          <p class="text-gray-400 text-sm mt-4">Reseñas recientes de {offGoogleSources.join(' y ')}</p>
         )}
       </div>
       {reviews.length > 0 && (
@@ -371,14 +371,14 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
             <p class="text-lg italic mb-6 leading-relaxed text-gray-300">"{review.text}"</p>
             <div class="flex items-center justify-between">
               <span class="font-bold text-orange">{review.name}</span>
-              <span class="text-xs text-gray-500">{review.source}</span>
+              <span class="text-xs text-gray-300">{review.source}</span>
             </div>
           </div>
         ))}
       </div>
       <div class="text-center mt-10">
         <a href={`${base}/testimonials`} class="inline-flex items-center gap-2 text-orange font-bold hover:underline">
-          Leer Todas las Resenas <Icon name="arrow_forward" />
+          Leer Todas las Reseñas <Icon name="arrow_forward" />
         </a>
       </div>
       )}
@@ -391,8 +391,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
       <div class="flex flex-col md:flex-row items-center gap-8">
         <div class="flex-1">
           <h2 class="font-headline text-2xl md:text-3xl font-extrabold mb-3">Servicio en el North Shore de Chicago</h2>
-          <p class="text-gray-600 mb-4">Ubicados en Skokie. Autos usados inspeccionados {facts.inventory.bandTextEs} con financiamiento para todos los niveles de credito.</p>
-          <p class="text-sm text-gray-500 mb-4">Antes de venir, escribe o llama al <a href="tel:8475108947" data-cta="body" data-cta-name="confirm_availability" class="font-bold text-navy whitespace-nowrap">(847) 510-8947</a> para confirmar que el auto que buscas sigue aqui. Nuestros autos se venden rapido.</p>
+          <p class="text-gray-600 mb-4">Ubicados en Skokie. Autos usados inspeccionados {facts.inventory.bandTextEs} con financiamiento para todos los niveles de crédito.</p>
+          <p class="text-sm text-gray-500 mb-4">Antes de venir, escribe o llama al <a href="tel:8475108947" data-cta="body" data-cta-name="confirm_availability" class="font-bold text-navy whitespace-nowrap">(847) 510-8947</a> para confirmar que el auto que buscas sigue aquí. Nuestros autos se venden rápido.</p>
           <div class="flex flex-wrap gap-2 mb-5">
             {['Skokie', 'Evanston', 'Niles', 'Morton Grove', 'Lincolnwood', 'Des Plaines', 'Wilmette', 'Glenview', 'Chicago'].map(city => (
               <span class="px-3 py-1.5 bg-surface rounded-full text-sm font-medium text-gray-700 border border-gray-200">{city}</span>
@@ -407,7 +407,7 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970!2d-87.7546134!3d42.0464352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fcfcb0a430aed%3A0x4d36c77af06ce602!2sMaxim%20Autos!5e0!3m2!1sen!2sus!4v1747612800000!5m2!1sen!2sus"
             width="100%" height="100%" style="border:0;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            title="Ubicacion de Maxim Autos en Skokie IL"
+            title="Ubicación de Maxim Autos en Skokie IL"
           ></iframe>
         </div>
       </div>
@@ -417,8 +417,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
   <!-- CTA Banner -->
   <section class="py-12 bg-navy">
     <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-      <h2 class="font-headline text-3xl md:text-4xl font-extrabold text-white mb-4">Listo para Encontrar Tu Proximo Auto?</h2>
-      <p class="text-white/70 text-lg mb-8">Cada auto seleccionado e inspeccionado personalmente. Se venden rapido, asi que escribe o llama antes de venir y Jerry confirma que el auto que buscas sigue aqui.</p>
+      <h2 class="font-headline text-3xl md:text-4xl font-extrabold text-white mb-4">¿Listo para Encontrar Tu Próximo Auto?</h2>
+      <p class="text-white/70 text-lg mb-8">Cada auto seleccionado e inspeccionado personalmente. Se venden rápido, así que escribe o llama antes de venir y Jerry confirma que el auto que buscas sigue aquí.</p>
       <div class="flex flex-col sm:flex-row justify-center gap-4">
         <div class="hidden sm:inline-flex items-center justify-center gap-2 bg-orange text-white px-8 py-4 rounded-xl font-bold text-lg">
           <Icon name="phone" fill />

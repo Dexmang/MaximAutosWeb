@@ -20,8 +20,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const T = facts.taxes;
 const F = facts.fees;
 
-const title = 'Sin Cargos de Dealer ni Documentacion | Maxim Autos';
-const description = `Sin cargo de documentacion ni cargos de dealer en Maxim Autos, Skokie. Illinois permite hasta ${F.docCapText}; aqui es $0. Tu total estimado al firmar por ZIP.`;
+const title = 'Sin Cargos de Dealer ni Documentación | Maxim Autos';
+const description = `Sin cargo de documentación ni cargos de dealer en Maxim Autos, Skokie. Illinois permite hasta ${F.docCapText}; aquí es $0. Tu total estimado al firmar por ZIP.`;
 
 // El estimado con selector de auto (de vuelta el 2026-10-15, decision de Jerry). El mas barato primero.
 const titleOf = (v: any) => [v.year, v.make, v.model, v.trim].filter(Boolean).join(' ');
@@ -35,41 +35,41 @@ const exTax = (rate: number) => '$' + Math.round(EXAMPLE * rate).toLocaleString(
 
 const faq = [
   {
-    q: 'Maxim Autos cobra cargo de documentacion o cargos de dealer?',
+    q: '¿Maxim Autos cobra cargo de documentación o cargos de dealer?',
     a: `No. ${F.capLineEs} No hay cargo de procesamiento ni extras, en cada venta, de contado o financiada. ${F.addedLineEs}`,
   },
   {
-    q: 'Cual es el tope del cargo de documentacion en Illinois?',
-    a: `Illinois limita el cargo de documentacion que un dealer puede cobrar a ${F.docCapText} en ${F.docCapYear}, y ese cargo paga impuesto, asi que cuesta ${F.docCapTaxedCookText} con la tasa de un suburbio del condado de Cook. Maxim Autos cobra $0.`,
+    q: '¿Cuál es el tope del cargo de documentación en Illinois?',
+    a: `Illinois limita el cargo de documentación que un dealer puede cobrar a ${F.docCapText} en ${F.docCapYear}, y ese cargo paga impuesto, así que cuesta ${F.docCapTaxedCookText} con la tasa de un suburbio del condado de Cook. Maxim Autos cobra $0.`,
   },
   {
-    q: 'Como se calcula el impuesto de venta de Illinois en un auto usado?',
-    a: `Sobre el precio de compra, con la tasa de la direccion donde registras el auto: ${T.cookPct} en un suburbio del condado de Cook como Skokie o Evanston, ${T.chicagoPct} con direccion en Chicago, ${T.collarPct} en DuPage, Kane, Lake, McHenry y Will, y la tasa estatal de ${T.statePct} en el resto de Illinois mas cualquier impuesto vehicular del condado. Un auto a cuenta reduce el monto gravable.`,
+    q: '¿Cómo se calcula el impuesto de venta de Illinois en un auto usado?',
+    a: `Sobre el precio de compra, con la tasa de la dirección donde registras el auto: ${T.cookPct} en un suburbio del condado de Cook como Skokie o Evanston, ${T.chicagoPct} con dirección en Chicago, ${T.collarPct} en DuPage, Kane, Lake, McHenry y Will, y la tasa estatal de ${T.statePct} en el resto de Illinois más cualquier impuesto vehicular del condado. Un auto a cuenta reduce el monto gravable.`,
   },
   {
-    q: 'Cuanto cuestan el titulo y las placas en Illinois?',
-    a: `El titulo de Illinois cuesta ${F.titleText}. Las placas nuevas cuestan ${F.platesText}, o ${F.transferText} para transferir placas que ya tienes.${F.ert > 0 ? ` Los ${F.ertText} del tramite ERT son la transaccion electronica de titulo y registro que nos permite entregarte placas de metal el mismo dia, cobrados al costo.` : ''}`,
+    q: '¿Cuánto cuestan el título y las placas en Illinois?',
+    a: `El título de Illinois cuesta ${F.titleText}. Las placas nuevas cuestan ${F.platesText}, o ${F.transferText} para transferir placas que ya tienes.${F.ert > 0 ? ` Los ${F.ertText} del trámite ERT son la transacción electrónica de título y registro que nos permite entregarte placas de metal el mismo día, cobrados al costo.` : ''}`,
   },
   {
-    q: 'El total estimado de cada pagina de vehiculo es la cifra final?',
-    a: 'Es un estimado para una compra de contado sin auto a cuenta, con la tasa de tu codigo postal. La cifra exacta se calcula con tu direccion de registro al firmar. Lo unico que puede cambiar es la tasa de impuesto; no aparece ningun cargo despues.',
+    q: '¿El total estimado de cada página de vehículo es la cifra final?',
+    a: 'Es un estimado para una compra de contado sin auto a cuenta, con la tasa de tu código postal. La cifra exacta se calcula con tu dirección de registro al firmar. Lo único que puede cambiar es la tasa de impuesto; no aparece ningún cargo después.',
   },
   {
-    q: 'Venden a compradores fuera de Illinois?',
-    a: 'Si. Vendemos y entregamos a otros estados, con envio asegurado puerta a puerta y un video personal del auto antes de que te comprometas. Lo que Illinois cobra a un comprador de otro estado depende de tu estado, asi que escribe al (847) 510-8947 con tu codigo postal para tu total exacto.',
+    q: '¿Venden a compradores fuera de Illinois?',
+    a: 'Sí. Vendemos y entregamos a otros estados, con envío asegurado puerta a puerta y un video personal del auto antes de que te comprometas. Lo que Illinois cobra a un comprador de otro estado depende de tu estado, así que escribe al (847) 510-8947 con tu código postal para tu total exacto.',
   },
   // Educacion sobre cargos (2026-10-15): las tres lineas que los compradores mas encuentran en otro lado.
   {
-    q: 'Que es el cargo de destino, y un auto usado lo tiene?',
+    q: '¿Qué es el cargo de destino, y un auto usado lo tiene?',
     a: 'El cargo de destino es la tarifa del fabricante por enviar un auto nuevo al dealer, impresa en la etiqueta del auto nuevo. Un auto usado no tiene cargo de destino. Si aparece en el contrato de un auto usado, es un cargo del dealer con otro nombre. Maxim Autos no cobra ninguno.',
   },
   {
-    q: 'Que es un cargo de preparacion o reacondicionamiento?',
-    a: 'Un cobro que algunos dealers agregan por limpiar, inspeccionar o reparar el auto antes de la venta. En Illinois ese costo va dentro del precio anunciado. En Maxim Autos cada auto se inspecciona antes de publicarse, y la inspeccion es parte del precio, no una linea en tu contrato.',
+    q: '¿Qué es un cargo de preparación o reacondicionamiento?',
+    a: 'Un cobro que algunos dealers agregan por limpiar, inspeccionar o reparar el auto antes de la venta. En Illinois ese costo va dentro del precio anunciado. En Maxim Autos cada auto se inspecciona antes de publicarse, y la inspección es parte del precio, no una línea en tu contrato.',
   },
   {
-    q: 'El precio en linea es el precio que pago?',
-    a: 'Si. El mismo precio aparece en este sitio, en CarGurus, en Facebook y en el papel que firmas. No cambia si pagas de contado o financias en otro lado. Al firmar solo agregas el impuesto de Illinois, titulo y placas.',
+    q: '¿El precio en línea es el precio que pago?',
+    a: 'Sí. El mismo precio aparece en este sitio, en CarGurus, en Facebook y en el papel que firmas. No cambia si pagas de contado o financias en otro lado. Al firmar solo agregas el impuesto de Illinois, título y placas.',
   },
 ];
 
@@ -114,7 +114,7 @@ const faqSchema = {
         {SIGN_LINE.es} {notEven('es', F)}
       </p>
       <p class="text-base text-gray-300 max-w-2xl leading-relaxed mb-8">
-        {FEE_LIST.es} El precio del auto mas impuestos, titulo y placas de Illinois es el trato completo, todo incluido, y cada pagina de vehiculo muestra tu total estimado al firmar antes de que levantes el telefono.
+        {FEE_LIST.es} El precio del auto más impuestos, título y placas de Illinois es el trato completo, todo incluido, y cada página de vehículo muestra tu total estimado al firmar antes de que levantes el teléfono.
       </p>
       <div class="flex flex-col sm:flex-row gap-3">
         <a href="#estimate" data-cta="hero" data-cta-name="out_the_door"
@@ -134,15 +134,15 @@ const faqSchema = {
     <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
       <div>
         <span class="text-orange-ink font-bold uppercase tracking-widest text-sm mb-2 block">Lo que aparece cuando firmas</span>
-        <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-navy mb-3">Para cuando los papeles estan frente a ti, los extras pueden sumar miles de dolares</h2>
-        <p class="text-gray-700 leading-relaxed mb-3">El precio que te trajo es una linea del contrato. Debajo, un dealer puede agregar un cargo de documentacion, un cargo de preparacion o reacondicionamiento, un cargo de entrega o destino, accesorios instalados antes de la venta, un cargo de tramite electronico, un ajuste de mercado, productos metidos en el pago. Cada uno es letra chica. Juntos son la diferencia entre el precio que viste y el numero que firmas.</p>
+        <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-navy mb-3">Para cuando los papeles están frente a ti, los extras pueden sumar miles de dólares</h2>
+        <p class="text-gray-700 leading-relaxed mb-3">El precio que te trajo es una línea del contrato. Debajo, un dealer puede agregar un cargo de documentación, un cargo de preparación o reacondicionamiento, un cargo de entrega o destino, accesorios instalados antes de la venta, un cargo de trámite electrónico, un ajuste de mercado, productos metidos en el pago. Cada uno es letra chica. Juntos son la diferencia entre el precio que viste y el número que firmas.</p>
         <a href="#fee-glossary" data-cta="body" data-cta-name="fee_glossary" class="inline-flex items-center gap-1.5 font-bold text-navy underline underline-offset-2">Mira lo que significa cada cargo <Icon name="arrow_downward" class="text-lg" /></a>
       </div>
       <div class="bg-navy rounded-2xl p-6 lg:p-8 text-white">
         <span class="text-orange font-bold uppercase tracking-widest text-sm mb-2 block">La diferencia Maxim Autos</span>
         <h2 class="font-headline text-2xl md:text-3xl font-extrabold mb-3">Cero cargos de dealer. Siempre.</h2>
-        <p class="text-white/85 leading-relaxed mb-3">Maxim Autos no cobra ninguno. Ni siquiera el cargo de documentacion que Illinois permite, hasta {F.docCapText} en {F.docCapYear}: aqui es $0, en cada auto, de contado o financiado. {FEE_LIST.es}</p>
-        <p class="text-white/85 leading-relaxed">El precio del auto mas el impuesto de Illinois, titulo y placas es el trato completo. La calculadora de abajo lo muestra para tu codigo postal.</p>
+        <p class="text-white/85 leading-relaxed mb-3">Maxim Autos no cobra ninguno. Ni siquiera el cargo de documentación que Illinois permite, hasta {F.docCapText} en {F.docCapYear}: aquí es $0, en cada auto, de contado o financiado. {FEE_LIST.es}</p>
+        <p class="text-white/85 leading-relaxed">El precio del auto más el impuesto de Illinois, título y placas es el trato completo. La calculadora de abajo lo muestra para tu código postal.</p>
       </div>
     </div>
   </section>
@@ -153,41 +153,41 @@ const faqSchema = {
       <div class="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 items-start">
         <div class="lg:col-span-3">
           <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-navy mb-2">Lo que pagas al firmar</h2>
-          <p class="text-gray-600 mb-6">Cinco lineas. El impuesto, el titulo y las placas van al Estado de Illinois. Ninguna es un cargo de dealer.</p>
+          <p class="text-gray-600 mb-6">Cinco líneas. El impuesto, el título y las placas van al Estado de Illinois. Ninguna es un cargo de dealer.</p>
           <ol class="space-y-4">
             <li class="flex gap-4 bg-white rounded-xl border border-gray-100 p-4">
               <span class="w-9 h-9 rounded-lg bg-navy text-white font-headline font-extrabold flex items-center justify-center shrink-0">1</span>
               <div>
-                <h3 class="font-headline font-bold text-navy">Precio del vehiculo</h3>
-                <p class="text-sm text-gray-600 leading-relaxed">El precio anunciado es el precio completo del auto. Sin cargo de documentacion, sin cargo de procesamiento, sin extras, sin ajuste de mercado. De contado o financiado, en cada venta.</p>
+                <h3 class="font-headline font-bold text-navy">Precio del vehículo</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">El precio anunciado es el precio completo del auto. Sin cargo de documentación, sin cargo de procesamiento, sin extras, sin ajuste de mercado. De contado o financiado, en cada venta.</p>
               </div>
             </li>
             <li class="flex gap-4 bg-white rounded-xl border border-green-100 p-4">
               <span class="w-9 h-9 rounded-lg bg-green-700 text-white font-headline font-extrabold flex items-center justify-center shrink-0">2</span>
               <div>
                 <h3 class="font-headline font-bold text-green-700">Cargos de dealer: $0</h3>
-                <p class="text-sm text-gray-600 leading-relaxed">{FEE_ITEMS.es.join(', ')}: en otro lado esas lineas pueden sumar miles de dolares para cuando firmas. Aqui cada una es $0. Ni siquiera el cargo de documentacion que Illinois permite, hasta {F.docCapText} en {F.docCapYear}. El resto va dentro del precio anunciado por regla de Illinois, nunca encima.</p>
+                <p class="text-sm text-gray-600 leading-relaxed">{FEE_ITEMS.es.join(', ')}: en otro lado esas líneas pueden sumar miles de dólares para cuando firmas. Aquí cada una es $0. Ni siquiera el cargo de documentación que Illinois permite, hasta {F.docCapText} en {F.docCapYear}. El resto va dentro del precio anunciado por regla de Illinois, nunca encima.</p>
               </div>
             </li>
             <li class="flex gap-4 bg-white rounded-xl border border-gray-100 p-4">
               <span class="w-9 h-9 rounded-lg bg-navy text-white font-headline font-extrabold flex items-center justify-center shrink-0">3</span>
               <div>
                 <h3 class="font-headline font-bold text-navy">Impuesto de venta de Illinois</h3>
-                <p class="text-sm text-gray-600 leading-relaxed">Se cobra con la tasa de la direccion donde se registra el auto, no donde se compra. {T.cookPct} en un suburbio del condado de Cook, {T.chicagoPct} en Chicago, {T.collarPct} en los condados vecinos. La tabla de abajo tiene cada tasa.</p>
+                <p class="text-sm text-gray-600 leading-relaxed">Se cobra con la tasa de la dirección donde se registra el auto, no donde se compra. {T.cookPct} en un suburbio del condado de Cook, {T.chicagoPct} en Chicago, {T.collarPct} en los condados vecinos. La tabla de abajo tiene cada tasa.</p>
               </div>
             </li>
             <li class="flex gap-4 bg-white rounded-xl border border-gray-100 p-4">
               <span class="w-9 h-9 rounded-lg bg-navy text-white font-headline font-extrabold flex items-center justify-center shrink-0">4</span>
               <div>
-                <h3 class="font-headline font-bold text-navy">Titulo y placas</h3>
-                <p class="text-sm text-gray-600 leading-relaxed">Titulo de Illinois {F.titleText}. Placas nuevas {F.platesText}, o {F.transferText} para transferir placas que ya tienes.{F.ert > 0 && ` Los ${F.ertText} del tramite electronico de titulo y registro (ERT) son lo que nos permite entregar placas de metal el mismo dia; se cobran al costo.`}</p>
+                <h3 class="font-headline font-bold text-navy">Título y placas</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">Título de Illinois {F.titleText}. Placas nuevas {F.platesText}, o {F.transferText} para transferir placas que ya tienes.{F.ert > 0 && ` Los ${F.ertText} del trámite electrónico de título y registro (ERT) son lo que nos permite entregar placas de metal el mismo día; se cobran al costo.`}</p>
               </div>
             </li>
             <li class="flex gap-4 bg-white rounded-xl border border-gray-100 p-4">
               <span class="w-9 h-9 rounded-lg bg-navy text-white font-headline font-extrabold flex items-center justify-center shrink-0">5</span>
               <div>
-                <h3 class="font-headline font-bold text-navy">Nada mas</h3>
-                <p class="text-sm text-gray-600 leading-relaxed">{F.addedLineEs} El estimado en cada pagina de vehiculo es la lista completa.</p>
+                <h3 class="font-headline font-bold text-navy">Nada más</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">{F.addedLineEs} El estimado en cada página de vehículo es la lista completa.</p>
               </div>
             </li>
           </ol>
@@ -205,7 +205,7 @@ const faqSchema = {
               </label>
             </OtdEstimate>
           ) : (
-            <p class="text-sm text-gray-600">El precio de cada vehiculo aparece en su pagina.</p>
+            <p class="text-sm text-gray-600">El precio de cada vehículo aparece en su página.</p>
           )}
         </div>
       </div>
@@ -215,26 +215,26 @@ const faqSchema = {
   <!-- Tabla de impuestos -->
   <section class="py-12 lg:py-14 bg-white">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-navy mb-2">Impuesto vehicular de Illinois segun donde vives</h2>
-      <p class="text-gray-600 mb-6 max-w-3xl">Illinois grava un auto usado con la tasa vehicular de la direccion de registro del comprador. La direccion del dealer no importa. Tasas verificadas en el buscador de tasas del Departamento de Ingresos de Illinois, vigentes desde {T.validFrom}.</p>
+      <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-navy mb-2">Impuesto vehicular de Illinois según dónde vives</h2>
+      <p class="text-gray-600 mb-6 max-w-3xl">Illinois grava un auto usado con la tasa vehicular de la dirección de registro del comprador. La dirección del dealer no importa. Tasas verificadas en el buscador de tasas del Departamento de Ingresos de Illinois, vigentes desde {T.validFrom}.</p>
       <div class="overflow-x-auto rounded-xl border border-gray-200">
         <table class="w-full text-sm">
           <thead class="bg-navy text-white text-left">
-            <tr><th class="px-4 py-3 font-bold">Donde se registra el auto</th><th class="px-4 py-3 font-bold">Tasa vehicular</th><th class="px-4 py-3 font-bold">Impuesto en un auto de $10,000</th></tr>
+            <tr><th class="px-4 py-3 font-bold">Dónde se registra el auto</th><th class="px-4 py-3 font-bold">Tasa vehicular</th><th class="px-4 py-3 font-bold">Impuesto en un auto de $10,000</th></tr>
           </thead>
           <tbody class="divide-y divide-gray-100 tabular-nums">
             <tr><td class="px-4 py-3">Suburbio del condado de Cook (Skokie, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette, Park Ridge)</td><td class="px-4 py-3 font-semibold text-navy">{T.cookPct}</td><td class="px-4 py-3">{exTax(T.cook)}</td></tr>
-            <tr><td class="px-4 py-3">Direccion en Chicago</td><td class="px-4 py-3 font-semibold text-navy">{T.chicagoPct}</td><td class="px-4 py-3">{exTax(T.chicago)}</td></tr>
+            <tr><td class="px-4 py-3">Dirección en Chicago</td><td class="px-4 py-3 font-semibold text-navy">{T.chicagoPct}</td><td class="px-4 py-3">{exTax(T.chicago)}</td></tr>
             <tr><td class="px-4 py-3">Condado de DuPage, Kane, Lake, McHenry o Will</td><td class="px-4 py-3 font-semibold text-navy">{T.collarPct}</td><td class="px-4 py-3">{exTax(T.collar)}</td></tr>
-            <tr><td class="px-4 py-3">Resto de Illinois</td><td class="px-4 py-3 font-semibold text-navy">{T.statePct} mas cualquier impuesto vehicular del condado</td><td class="px-4 py-3">{exTax(T.state)} mas condado, confirmado al firmar</td></tr>
-            <tr><td class="px-4 py-3">Fuera de Illinois</td><td class="px-4 py-3 font-semibold text-navy">Depende de tu estado</td><td class="px-4 py-3">Escribenos tu codigo postal para la cifra exacta</td></tr>
+            <tr><td class="px-4 py-3">Resto de Illinois</td><td class="px-4 py-3 font-semibold text-navy">{T.statePct} más cualquier impuesto vehicular del condado</td><td class="px-4 py-3">{exTax(T.state)} más condado, confirmado al firmar</td></tr>
+            <tr><td class="px-4 py-3">Fuera de Illinois</td><td class="px-4 py-3 font-semibold text-navy">Depende de tu estado</td><td class="px-4 py-3">Escríbenos tu código postal para la cifra exacta</td></tr>
           </tbody>
         </table>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
-        <div class="bg-surface rounded-xl p-4"><p class="text-xs font-bold uppercase tracking-wider text-gray-500">Titulo de Illinois</p><p class="font-headline text-2xl font-extrabold text-navy">{F.titleText}</p><p class="text-sm text-gray-600">Lo fija la Secretaria de Estado</p></div>
-        <div class="bg-surface rounded-xl p-4"><p class="text-xs font-bold uppercase tracking-wider text-gray-500">Placas</p><p class="font-headline text-2xl font-extrabold text-navy">{F.platesText} <span class="text-base font-bold text-gray-500">nuevas</span> · {F.transferText} <span class="text-base font-bold text-gray-500">transferencia</span></p><p class="text-sm text-gray-600">Placas de metal el mismo dia{F.ert > 0 && `, con los ${F.ertText} del tramite ERT al costo`}</p></div>
-        <div class="bg-green-50 rounded-xl p-4 border border-green-100"><p class="text-xs font-bold uppercase tracking-wider text-green-700">Cargo de documentacion del dealer</p><p class="font-headline text-2xl font-extrabold text-green-700">$0</p><p class="text-sm text-gray-600">Illinois permite hasta {F.docCapText} en {F.docCapYear}</p></div>
+        <div class="bg-surface rounded-xl p-4"><p class="text-xs font-bold uppercase tracking-wider text-gray-500">Título de Illinois</p><p class="font-headline text-2xl font-extrabold text-navy">{F.titleText}</p><p class="text-sm text-gray-600">Lo fija la Secretaría de Estado</p></div>
+        <div class="bg-surface rounded-xl p-4"><p class="text-xs font-bold uppercase tracking-wider text-gray-500">Placas</p><p class="font-headline text-2xl font-extrabold text-navy">{F.platesText} <span class="text-base font-bold text-gray-500">nuevas</span> · {F.transferText} <span class="text-base font-bold text-gray-500">transferencia</span></p><p class="text-sm text-gray-600">Placas de metal el mismo día{F.ert > 0 && `, con los ${F.ertText} del trámite ERT al costo`}</p></div>
+        <div class="bg-green-50 rounded-xl p-4 border border-green-100"><p class="text-xs font-bold uppercase tracking-wider text-green-700">Cargo de documentación del dealer</p><p class="font-headline text-2xl font-extrabold text-green-700">$0</p><p class="text-sm text-gray-600">Illinois permite hasta {F.docCapText} en {F.docCapYear}</p></div>
       </div>
     </div>
   </section>
@@ -243,24 +243,24 @@ const faqSchema = {
   <section class="py-12 lg:py-14 bg-surface">
     <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
       <div>
-        <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-navy mb-3">Por que aqui no hay cargo de documentacion</h2>
-        <p class="text-gray-700 leading-relaxed mb-3">Un cargo de documentacion es un cobro del dealer por el papeleo. Decidimos que el papeleo es parte de vender un auto, no una linea en tu contrato. El precio en el parabrisas es el precio, y el dinero que va a otro lado va al Estado de Illinois por impuestos, titulo y placas.</p>
-        <p class="text-gray-700 leading-relaxed mb-3"><span class="font-bold text-green-700">Nunca cobramos cargos de dealer en Maxim Autos.</span> El precio que ves es el precio que pagas, mas impuestos, titulo y placas.</p>
-        <p class="text-gray-700 leading-relaxed">Financiamiento para todos los niveles de credito, incluidos compradores que estan construyendo o reparando su credito. La aprobacion nunca esta garantizada, y la politica de cargos es la misma en una venta financiada que de contado.</p>
+        <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-navy mb-3">Por qué aquí no hay cargo de documentación</h2>
+        <p class="text-gray-700 leading-relaxed mb-3">Un cargo de documentación es un cobro del dealer por el papeleo. Decidimos que el papeleo es parte de vender un auto, no una línea en tu contrato. El precio en el parabrisas es el precio, y el dinero que va a otro lado va al Estado de Illinois por impuestos, título y placas.</p>
+        <p class="text-gray-700 leading-relaxed mb-3"><span class="font-bold text-green-700">Nunca cobramos cargos de dealer en Maxim Autos.</span> El precio que ves es el precio que pagas, más impuestos, título y placas.</p>
+        <p class="text-gray-700 leading-relaxed">Financiamiento para todos los niveles de crédito, incluidos compradores que están construyendo o reparando su crédito. La aprobación nunca está garantizada, y la política de cargos es la misma en una venta financiada que de contado.</p>
       </div>
       <div>
         <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-navy mb-3">Compra desde fuera de Illinois</h2>
-        <p class="text-gray-700 leading-relaxed mb-3">Vendemos y entregamos a otros estados, con envio asegurado puerta a puerta. Antes de que se mueva un solo dolar recibes un video personal del auto, con cada rayon incluido, luego papeleo digital y el auto en tu puerta.</p>
-        <p class="text-gray-700 leading-relaxed mb-4">Illinois cobra impuesto a un comprador de otro estado segun una tabla que depende de tu estado, asi que tu total no es una busqueda por codigo postal. Escribenos tu codigo postal y respondemos con la cifra exacta.</p>
+        <p class="text-gray-700 leading-relaxed mb-3">Vendemos y entregamos a otros estados, con envío asegurado puerta a puerta. Antes de que se mueva un solo dólar recibes un video personal del auto, con cada rayón incluido, luego papeleo digital y el auto en tu puerta.</p>
+        <p class="text-gray-700 leading-relaxed mb-4">Illinois cobra impuesto a un comprador de otro estado según una tabla que depende de tu estado, así que tu total no es una búsqueda por código postal. Escríbenos tu código postal y respondemos con la cifra exacta.</p>
         <a href={`${base}/es/compra-en-linea`} data-cta="body" data-cta-name="ship_how_it_works" class="inline-flex items-center gap-2 font-bold text-navy underline underline-offset-2">
-          <Icon name="local_shipping" class="text-xl" fill />Como funciona la compra desde otro estado
+          <Icon name="local_shipping" class="text-xl" fill />Cómo funciona la compra desde otro estado
         </a>
       </div>
     </div>
   </section>
 
   <!-- Educacion sobre cargos (2026-10-15): el unico lugar del sitio que describe los cargos de
-       otros dealers, solo por categoria, luego las cinco preguntas y las palabras de los compradores. -->
+       otros dealers, solo por categoría, luego las cinco preguntas y las palabras de los compradores. -->
   <FeeGlossary lang="es" />
   <FiveQuestions lang="es" />
   <PriceVoices lang="es" />
@@ -287,7 +287,7 @@ const faqSchema = {
   <section class="py-12 bg-navy">
     <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
       <h2 class="font-headline text-2xl md:text-3xl font-extrabold text-white mb-2">Mira la cifra en cualquier auto</h2>
-      <p class="text-white/70 text-lg mb-6">Cada pagina de vehiculo tiene el estimado, justo debajo del precio. Llama o escribe a Jerry para lo que no responda.</p>
+      <p class="text-white/70 text-lg mb-6">Cada página de vehículo tiene el estimado, justo debajo del precio. Llama o escribe a Jerry para lo que no responda.</p>
       <div class="flex flex-col sm:flex-row gap-3 justify-center">
         <a href={`${base}/es/inventario`} data-cta="footer_cta" data-cta-name="browse_inventory" class="inline-flex items-center justify-center gap-2 bg-orange text-white px-7 py-3.5 rounded-xl font-bold hover:bg-orange-light transition-colors">Ver Inventario</a>
         <a href="tel:8475108947" data-cta="footer_cta" class="inline-flex items-center justify-center gap-2 bg-white/10 text-white px-7 py-3.5 rounded-xl font-bold hover:bg-white/20 transition-colors border border-white/20"><Icon name="call" class="text-xl" fill />(847) 510-8947</a>

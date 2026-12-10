@@ -13,3 +13,6 @@ web_assets/photos/*/*.jpg
 # as the public ownership proof IndexNow requires).
 .indexnow-key
 .env*.local
+
+# Font files fetched by scripts/build-fonts.mjs on every build (names carry a content hash).
+web_assets/fonts/

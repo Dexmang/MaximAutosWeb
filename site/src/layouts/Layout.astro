@@ -8,6 +8,7 @@ import facts from '../data/facts.json';
 // serves only these when the stylesheet URL carries icon_names: about 1.14 MB down to a
 // few tens of KB (2026-11-26). An empty list falls back to the whole font.
 import iconNames from '../data/icon-names.json';
+import fontsData from '../data/fonts.json';
 import TrustPair from '../components/TrustPair.astro';
 import Icon from '../components/Icon.astro';
 import { heroName } from '../lib/hero-season';
@@ -37,18 +38,18 @@ const {
 
 const isSpanish = lang === 'es';
 const defaultDescription = isSpanish
-  ? `Maxim Autos: autos usados completamente inspeccionados ${facts.inventory.bandTextEs} en Skokie, IL. Placas el mismo dia. Sin tramites del DMV. Financiamiento para todos los niveles de credito. ${facts.reviews.ratingTextEs}.`
+  ? `Maxim Autos: autos usados completamente inspeccionados ${facts.inventory.bandTextEs} en Skokie, IL. Placas el mismo día. Sin trámites del DMV. Financiamiento para todos los niveles de crédito. ${facts.reviews.ratingTextEs}.`
   : 'Quality used cars in Skokie, IL. Every vehicle inspected, every price transparent. Metal plates on the spot. Skip the DMV. Financing for all credit levels. Maxim Autos.';
 const resolvedDescription = description ?? defaultDescription;
 
 const trust = isSpanish
   ? {
-      heading: 'Por que confian en nosotros',
+      heading: 'Por qué confían en nosotros',
       protection: 'Inspeccionado y Documentado',
       protectionDetail: 'CARFAX Gratis',
       protectionHref: `${base}/es/sobre-nosotros`,
-      skipDmv: 'Sin tramites del DMV',
-      skipDmvDetail: 'Placas el mismo dia',
+      skipDmv: 'Sin trámites del DMV',
+      skipDmvDetail: 'Placas el mismo día',
       pricing: 'Cero Cargos de Dealer',
       // Signed 2026-10-13: the exact twin of "No doc fee". "Sin cargos ocultos" claimed no
       // hidden fees, broader than no doc fee, and was rejected (R1-16).
@@ -106,6 +107,14 @@ const iconList: string[] = Array.isArray((iconNames as any)?.names) ? (iconNames
 const iconFontHref = 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1'
   + (iconList.length > 0 ? `&icon_names=${[...iconList].sort().join(',')}` : '')
   + '&display=swap';
+
+// Fonts from this site's own host (scripts/build-fonts.mjs, 2026-12-10): the rules are
+// inlined and the files ride the open connection, instead of two Google style sheets that
+// held the first paint about 0.8 s on a phone. If that script could not fetch the files,
+// fonts.json says ok:false and the Google links below are used exactly as before.
+const selfFonts = (fontsData as any)?.ok === true && typeof (fontsData as any).css === 'string';
+const fontCss = selfFonts ? String((fontsData as any).css).split('__BASE__').join(base) : '';
+const fontPreloads: string[] = selfFonts ? ((fontsData as any).preload || []) : [];
 ---
 
 <!doctype html>
@@ -152,10 +161,19 @@ const iconFontHref = 'https://fonts.googleapis.com/css2?family=Material+Symbols+
     <meta name="twitter:image" content={ogImageAbsolute} />
 
     <!-- Fonts -->
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-    <link href={iconFontHref} rel="stylesheet" />
+    {selfFonts ? (
+      <>
+        {fontPreloads.map(f => <link rel="preload" as="font" type="font/woff2" href={`${base}/${f}`} crossorigin />)}
+        <style is:inline set:html={fontCss}></style>
+      </>
+    ) : (
+      <>
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+        <link href={iconFontHref} rel="stylesheet" />
+      </>
+    )}
 
     <!-- Material Symbols -->
     <style is:inline>
@@ -315,8 +333,9 @@ const iconFontHref = 'https://fonts.googleapis.com/css2?family=Material+Symbols+
     <slot name="header" />
 
     <!-- Differentiator strip, every page. Fee first; the Google rating lives in the pinned
-         header chip. White on orange by Jerry's call 2026-09-24 (2.69:1; the red team's navy was 5.77:1). The lg row keeps the live flex-wrap (R2-02). -->
-    <div class="bg-orange text-white">
+         header chip. Navy on orange, 5.77:1, since 2026-12-10 (Jerry's yes to the audit's contrast row;
+         it was white on orange, 2.69:1, by his call of 2026-09-24). The lg row keeps the live flex-wrap (R2-02). -->
+    <div class="bg-orange text-navy">
       <div class="max-w-7xl mx-auto px-4">
         <TrustPair variant="strip" lang={lang} class="lg:hidden" />
         <div class="hidden lg:flex flex-wrap items-center gap-x-3 gap-y-1 py-2 text-xs">

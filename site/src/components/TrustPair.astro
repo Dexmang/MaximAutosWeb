@@ -32,7 +32,7 @@ const googleReviews = 'https://www.google.com/search?q=Maxim+Autos+Skokie+IL+rev
 const onVdp = Astro.url.pathname.includes('/vehicle/');
 const feeHref = onVdp ? '#estimate' : (es ? `${base}/es/sin-cargos-de-dealer` : `${base}/no-dealer-fees`);
 const t = es
-  ? { fee: 'Cero Cargos de Dealer', feeDetail: 'Tu costo total', feeChip: '$0 cargos de dealer · $0 documentacion', reviews: 'resenas', stars: 'Estrellas en Google', count: 'Resenas' }
+  ? { fee: 'Cero Cargos de Dealer', feeDetail: 'Tu costo total', feeChip: '$0 cargos de dealer · $0 documentación', reviews: 'reseñas', stars: 'Estrellas en Google', count: 'Reseñas' }
   : { fee: 'No Dealer Fees Ever', feeDetail: 'Your out the door cost', feeChip: '$0 dealer fees · $0 doc fee', reviews: 'reviews', stars: 'Stars on Google', count: 'Reviews' };
 // feeChip order flipped 2026-10-20 (Jerry): dealer fees first, doc fee second, which the Spanish
 // chip already did. The vehicle page header carries the same string; change both or neither.
@@ -77,11 +77,11 @@ const feeTail = 'The price you see is the price you pay, plus tax, title, and li
 )}
 {variant === 'strip' && (
   <a href={feeHref} data-cta="strip" data-cta-name="out_the_door"
-     class={`relative before:absolute before:inset-x-0 before:-inset-y-1 before:content-[''] flex items-center gap-1.5 h-9 min-w-0 whitespace-nowrap text-white ${className}`}>
+     class={`relative before:absolute before:inset-x-0 before:-inset-y-1 before:content-[''] flex items-center gap-1.5 h-9 min-w-0 whitespace-nowrap text-navy ${className}`}>
     <Icon name="sell" class="text-base" fill />
     <span class="font-extrabold text-[15px]">{t.fee}</span>
     {t.feeDetail && <span class="opacity-50" aria-hidden="true">·</span>}
-    {t.feeDetail && <span class="font-medium text-[13px] truncate underline underline-offset-2 decoration-white/60">{t.feeDetail}</span>}
+    {t.feeDetail && <span class="font-medium text-[13px] truncate underline underline-offset-2 decoration-navy/50">{t.feeDetail}</span>}
   </a>
 )}
 {variant === 'fee' && (
@@ -113,7 +113,7 @@ const feeTail = 'The price you see is the price you pay, plus tax, title, and li
        the one page the CarGurus click lands on, lost it. 12 px: a disclosure, not decoration. */
     <p class={`text-xs text-gray-500 leading-snug ${className}`}>
       {es ? SIGN_LINE.es : SIGN_LINE.en}{' '}{notEven(es ? 'es' : 'en', facts.fees)}{' '}{es ? FEE_LIST.es : FEE_LIST.en}{' '}
-      <a href={`${base}/${es ? 'es/sin-cargos-de-dealer' : 'no-dealer-fees'}`} data-cta="vdp_body" data-cta-name="how_pricing_works" class="font-semibold text-navy underline underline-offset-2">{es ? 'Como funciona nuestro precio' : 'How our pricing works'}</a>
+      <a href={`${base}/${es ? 'es/sin-cargos-de-dealer' : 'no-dealer-fees'}`} data-cta="vdp_body" data-cta-name="how_pricing_works" class="font-semibold text-navy underline underline-offset-2">{es ? 'Cómo funciona nuestro precio' : 'How our pricing works'}</a>
       {hasSampleOrder && (
         <>
           {' · '}

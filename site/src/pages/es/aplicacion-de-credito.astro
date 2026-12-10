@@ -5,8 +5,8 @@ import CreditAppForm from '../../components/credit-app/CreditAppForm.astro';
 import Footer from '../../components/Footer.astro';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const title = 'Solicitud de Credito para Auto | Maxim Autos Skokie, IL';
-const description = 'Aplica para financiamiento de auto en Maxim Autos en Skokie, IL. Todos los niveles de credito son bienvenidos, incluyendo primeros compradores y quienes reconstruyen su credito. Solicitud rapida y sencilla.';
+const title = 'Solicitud de Crédito para Auto | Maxim Autos Skokie, IL';
+const description = 'Solicita financiamiento de auto en Maxim Autos, Skokie, IL. Todos los niveles de crédito son bienvenidos, incluso primeros compradores. Unos 5 minutos.';
 
 ---
 
@@ -22,12 +22,12 @@ const description = 'Aplica para financiamiento de auto en Maxim Autos en Skokie
   <!-- Hero -->
   <section class="bg-navy py-6 lg:py-14">
     <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-      <span class="text-orange font-bold uppercase tracking-widest text-xs sm:text-sm mb-2 sm:mb-3 block">Solicitud de Credito</span>
+      <span class="text-orange font-bold uppercase tracking-widest text-xs sm:text-sm mb-2 sm:mb-3 block">Solicitud de Crédito</span>
       <h1 class="font-headline text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight tracking-tight mb-4">
         Solicitud de Financiamiento para Auto en Skokie, IL
       </h1>
-      <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto">Cuatro pasos cortos, unos 5 minutos en tu telefono. Todos los niveles de credito son bienvenidos, y Jerry te contacta el mismo dia habil.</p>
-      <p class="text-white/50 text-sm mt-3 max-w-xl mx-auto">No estas listo para la solicitud completa? <a href={`${base}/es/financiamiento`} class="text-orange hover:underline font-semibold">Precalifica primero</a> sin impacto a tu historial crediticio.</p>
+      <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto">Cuatro pasos cortos, unos 5 minutos en tu teléfono. Todos los niveles de crédito son bienvenidos, y Jerry te contacta el mismo día hábil.</p>
+      <p class="text-white/50 text-sm mt-3 max-w-xl mx-auto">¿No estás listo para la solicitud completa? <a href={`${base}/es/financiamiento`} class="text-orange hover:underline font-semibold">Precalifica primero</a> sin impacto a tu historial crediticio.</p>
     </div>
   </section>
 
@@ -43,9 +43,9 @@ const description = 'Aplica para financiamiento de auto en Maxim Autos en Skokie
     <div class="max-w-4xl mx-auto px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
         {[
-          { icon: 'groups', title: 'Todos los Creditos Bienvenidos', text: 'Buen credito, regular, reconstruyendo o primer comprador. Trabajamos con prestamistas para cada situacion.' },
-          { icon: 'lock', title: 'Envio Seguro', text: 'Tu informacion se envia de forma segura y solo se comparte con prestamistas para procesar tu solicitud.' },
-          { icon: 'schedule', title: 'Respuesta el Mismo Dia', text: 'Jerry revisa cada solicitud y te da seguimiento el mismo dia de atencion.' },
+          { icon: 'groups', title: 'Todos los Créditos Bienvenidos', text: 'Buen crédito, regular, reconstruyendo o primer comprador. Trabajamos con prestamistas para cada situación.' },
+          { icon: 'lock', title: 'Envío Seguro', text: 'Tu información se envía de forma segura y solo se comparte con prestamistas para procesar tu solicitud.' },
+          { icon: 'schedule', title: 'Respuesta el Mismo Día', text: 'Jerry revisa cada solicitud y te da seguimiento el mismo día de atención.' },
         ].map(item => (
           <div class="flex flex-col items-center gap-3">
             <span class="material-symbols-outlined text-3xl text-orange" style="font-variation-settings: 'FILL' 1;">{item.icon}</span>

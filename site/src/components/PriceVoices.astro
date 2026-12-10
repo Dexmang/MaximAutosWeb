@@ -37,7 +37,7 @@ const picks = (reviews as any[])
   .map(x => x.r);
 
 const t = es
-  ? { kicker: 'En sus propias palabras', h2: 'Lo que dicen los compradores sobre el precio', review: 'resena en' }
+  ? { kicker: 'En sus propias palabras', h2: 'Lo que dicen los compradores sobre el precio', review: 'reseña en' }
   : { kicker: 'In their own words', h2: 'What buyers say about the price', review: 'review on' };
 const stars = (n: number) => '★'.repeat(Math.max(0, Math.min(5, Math.round(n)))) + '☆'.repeat(5 - Math.max(0, Math.min(5, Math.round(n))));
 ---
