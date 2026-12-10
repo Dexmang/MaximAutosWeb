@@ -15,6 +15,8 @@ const currentPath = Astro.url.pathname;
 // currentPath includes the base prefix in non-Vercel builds, so strip it first
 const isSpanish = lang === 'es';
 const pathWithoutBase = base ? currentPath.replace(base, '') : currentPath;
+// The phone apply band is pointless on the application itself.
+const onApplyPage = /^\/(apply|es\/aplicacion-de-credito)\/?$/.test(pathWithoutBase);
 const langSwitcherHref = isSpanish
   ? (() => {
       // Strip /es/ prefix to get the Spanish slug (e.g. /es/inventario -> inventario)
@@ -90,6 +92,8 @@ const chrome = isSpanish
       textJerry: 'Escribe a Jerry',
       callOrText: 'Llama o Escribe',
       applyFull: 'Solicitud Completa de Credito',
+      applyBand: 'Solicitud completa de credito',
+      applyBandSub: 'unos 5 minutos',
       directionsAria: 'Obtener direcciones a Maxim Autos',
       toggleMenuAria: 'Abrir menu',
       directionsMobile: 'Direcciones, 9101 Terminal Ave, Skokie IL',
@@ -99,6 +103,8 @@ const chrome = isSpanish
       textJerry: 'Text Jerry',
       callOrText: 'Call or Text',
       applyFull: 'Full Credit Application',
+      applyBand: 'Full credit application',
+      applyBandSub: 'about 5 minutes',
       directionsAria: 'Get directions to Maxim Autos',
       toggleMenuAria: 'Toggle menu',
       directionsMobile: 'Directions, 9101 Terminal Ave, Skokie IL',
@@ -213,6 +219,19 @@ const chrome = isSpanish
       </button>
     </div>
   </div>
+
+  <!-- Phone and tablet: the full credit application, always one tap away (Jerry, 2026-12-09:
+       "we need a clear link to full credit application on the phone version"). Inside the
+       sticky nav so it stays on screen while scrolling; desktop has the pill in the utility bar. -->
+  {!onApplyPage && (
+    <a href={applyHref} data-cta="header_band" data-cta-name="apply"
+       class="lg:hidden flex items-center justify-center gap-2 bg-orange text-white text-sm font-bold py-2 px-4 hover:bg-orange-dark transition-colors">
+      <Icon name="edit_note" class="text-base" fill />
+      <span>{chrome.applyBand}</span>
+      <span class="font-normal text-white/85 text-xs">{chrome.applyBandSub}</span>
+      <Icon name="chevron_right" class="text-base" />
+    </a>
+  )}
 
   <!-- Mobile Menu -->
   <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 pb-4">
