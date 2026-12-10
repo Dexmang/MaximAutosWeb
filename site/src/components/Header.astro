@@ -220,17 +220,24 @@ const chrome = isSpanish
     </div>
   </div>
 
-  <!-- Phone and tablet: the full credit application, always one tap away (Jerry, 2026-12-09:
-       "we need a clear link to full credit application on the phone version"). Inside the
-       sticky nav so it stays on screen while scrolling; desktop has the pill in the utility bar. -->
+  <!-- Phone and tablet: the full credit application band (Jerry, 2026-12-09: "we need a clear
+       link to full credit application on the phone version"). It shows on every page load and
+       whenever the shopper scrolls back up. While they scroll DOWN through cars it slides up
+       out of the way (2026-12-10): with the bottom bar it was taking 29% of a phone screen,
+       and the bottom bar's Credit App cell never leaves. The band is laid over the page from
+       the bottom edge of the header row (the spacer after the nav holds its place at the top
+       of the page), so sliding it moves nothing else: no jump on phones without scroll anchoring.
+       -->
   {!onApplyPage && (
-    <a href={applyHref} data-cta="header_band" data-cta-name="apply"
-       class="lg:hidden flex items-center justify-center gap-2 bg-orange text-white text-sm font-bold py-2 px-4 hover:bg-orange-dark transition-colors">
-      <Icon name="edit_note" class="text-base" fill />
-      <span>{chrome.applyBand}</span>
-      <span class="font-normal text-white/85 text-xs">{chrome.applyBandSub}</span>
-      <Icon name="chevron_right" class="text-base" />
-    </a>
+    <div data-apply-band class="lg:hidden absolute inset-x-0 top-[57px] md:top-[61px] h-9 overflow-hidden">
+      <a href={applyHref} data-cta="header_band" data-cta-name="apply"
+         class="h-9 flex items-center justify-center gap-2 bg-orange text-white text-sm font-bold px-4 hover:bg-orange-dark transition-colors">
+        <Icon name="edit_note" class="text-base" fill />
+        <span>{chrome.applyBand}</span>
+        <span class="font-normal text-white/85 text-xs">{chrome.applyBandSub}</span>
+        <Icon name="chevron_right" class="text-base" />
+      </a>
+    </div>
   )}
 
   <!-- Mobile Menu -->
@@ -267,12 +274,53 @@ const chrome = isSpanish
     </div>
   </div>
 </nav>
+<!-- Holds the band's place at the top of the page; the band itself is laid over it. -->
+{!onApplyPage && <div class="lg:hidden h-9 bg-orange" aria-hidden="true"></div>}
+
+<style is:global>
+  [data-apply-band] > a { transition: transform 0.2s ease, background-color 0.15s ease; }
+  html.apply-band-off [data-apply-band] { visibility: hidden; transition: visibility 0s 0.2s; }
+  html.apply-band-off [data-apply-band] > a { transform: translateY(-100%); }
+  /* A bar pinned under the header (the inventory sort and filter row) gives its title line
+     back to the header while the band is away, so the freed space reaches the cars. Phones
+     only: from md up that bar is a single row. */
+  @media (max-width: 767px) {
+    .pinned-under-band { transition: top 0.2s ease; }
+    html.apply-band-off .pinned-under-band { top: 23px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    [data-apply-band] > a, .pinned-under-band { transition: none; }
+  }
+</style>
 
 <script is:inline>
   var mobileMenu = document.getElementById('mobile-menu');
   document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
     mobileMenu?.classList.toggle('hidden');
+    // The band is laid over whatever follows the header row; an open menu takes its place.
+    document.documentElement.classList.toggle('apply-band-off', !mobileMenu?.classList.contains('hidden'));
   });
+  // Apply band: away while scrolling down, back on the way up and near the top of the page.
+  (function () {
+    if (!document.querySelector('[data-apply-band]')) return;
+    var root = document.documentElement, lastY = window.scrollY, run = 0, queued = false;
+    function menuOpen() { return mobileMenu && !mobileMenu.classList.contains('hidden'); }
+    window.addEventListener('scroll', function () {
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(function () {
+        queued = false;
+        var y = window.scrollY, d = y - lastY;
+        lastY = y;
+        if (menuOpen()) return;
+        if ((d > 0) !== (run > 0)) run = 0;
+        run += d;
+        if (y < 120) root.classList.remove('apply-band-off');
+        else if (run > 24) root.classList.add('apply-band-off');
+        else if (run < -60) root.classList.remove('apply-band-off');
+      });
+    }, { passive: true });
+  })();
   mobileMenu?.querySelectorAll('a').forEach(function(link) {
     link.addEventListener('click', function() {
       mobileMenu.classList.add('hidden');
