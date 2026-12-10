@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-10T02:03:16.758Z</lastBuildDate>
+  <lastBuildDate>2026-12-10T06:00:16.688Z</lastBuildDate>
   <item>
     <g:id>1N4AL3AP5DC227543</g:id>
     <g:title>2013 Nissan Altima 2.5 SV</g:title>
@@ -238,7 +238,7 @@
     <g:custom_label_0>age_0_30</g:custom_label_0>
     <g:custom_label_1>hatchback</g:custom_label_1>
     <g:custom_label_2>price_8k_to_12k</g:custom_label_2>
-    <g:custom_label_3>cg_fair_deal</g:custom_label_3>
+    <g:custom_label_3>cg_unrated</g:custom_label_3>
     <g:custom_label_4>two_wheel_drive</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Volkswagen Golf inspected before sale?</g:question>
@@ -913,7 +913,7 @@
     <g:custom_label_0>age_0_30</g:custom_label_0>
     <g:custom_label_1>suv</g:custom_label_1>
     <g:custom_label_2>price_12k_plus</g:custom_label_2>
-    <g:custom_label_3>cg_fair_deal</g:custom_label_3>
+    <g:custom_label_3>cg_unrated</g:custom_label_3>
     <g:custom_label_4>awd_4wd</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Hyundai Tucson inspected before sale?</g:question>
@@ -1193,7 +1193,7 @@
     <g:custom_label_0>age_31_60</g:custom_label_0>
     <g:custom_label_1>sedan</g:custom_label_1>
     <g:custom_label_2>price_8k_to_12k</g:custom_label_2>
-    <g:custom_label_3>cg_good_deal</g:custom_label_3>
+    <g:custom_label_3>cg_unrated</g:custom_label_3>
     <g:custom_label_4>awd_4wd</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Audi A6 inspected before sale?</g:question>
