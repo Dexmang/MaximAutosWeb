@@ -157,7 +157,25 @@ if (!isSold && allPhotos.length > 0 && isDcPhoto(allPhotos[0])) {
   heroWebpSrcset = parts.length > 0 ? parts.join(', ') : undefined;
 }
 
-const otherVehicles = vehicles.filter(o => o.slug !== v.slug && (o as any).status !== 'sold').slice(0, 3);
+// The three cars shown under this one are the three most like it, not the first three in
+// sort order (site audit 2026-12-10). Same body style counts most, then how close the
+// price is (within 30%), then same make, then same drivetrain. Ties keep inventory order.
+// A sold page uses the same pick, so its "similar" block is similar.
+const bodyKey = (x: any) => String(x?.bodyStyle || '').toLowerCase().trim();
+const similarity = (o: any) => {
+  let s = 0;
+  if (bodyKey(o) && bodyKey(o) === bodyKey(v)) s += 3;
+  if (v.price > 0 && o.price > 0) s += Math.max(0, 3 - (Math.abs(o.price - v.price) / v.price) * 10);
+  if (o.make && o.make === v.make) s += 2;
+  if (o.drivetrain && o.drivetrain === (v as any).drivetrain) s += 1;
+  return s;
+};
+const otherVehicles = vehicles
+  .filter(o => o.slug !== v.slug && (o as any).status !== 'sold')
+  .map((o, i) => ({ o, i, s: similarity(o) }))
+  .sort((a, b) => b.s - a.s || a.i - b.i)
+  .slice(0, 3)
+  .map(x => x.o);
 
 // Static payment estimate (10% down, 9.9% APR, 60 mo)
 const downPayment = Math.round(v.price * 0.10);
@@ -289,10 +307,18 @@ const vehicleSchema = {
     "availability": isSold ? "https://schema.org/SoldOut" : "https://schema.org/InStock",
     "seller": { "@type": "AutoDealer", "name": "Maxim Autos", "telephone": "+1-847-510-8947", "address": { "@type": "PostalAddress", "streetAddress": "9101 Terminal Ave", "addressLocality": "Skokie", "addressRegion": "IL", "postalCode": "60077", "addressCountry": "US" } }
   },
-  "image": allPhotos.length > 0 ? allPhotos.slice(0, 5) : undefined,
+  "image": allPhotos.length > 0 ? allPhotos : undefined,
   "url": canonicalVdpUrl
 };
 if (v.vin && v.vin !== 'TBD') (vehicleSchema as any).vehicleIdentificationNumber = v.vin;
+// Fuel economy, when the feed carries real EPA city and highway figures (2026-12-10).
+const mpgCityNum = Number((v as any).mpgCity), mpgHwyNum = Number((v as any).mpgHwy);
+if (mpgCityNum > 0 && mpgHwyNum > 0) {
+  (vehicleSchema as any).fuelEfficiency = [
+    { "@type": "QuantitativeValue", "name": "City", "value": mpgCityNum, "unitText": "MPG" },
+    { "@type": "QuantitativeValue", "name": "Highway", "value": mpgHwyNum, "unitText": "MPG" },
+  ];
+}
 // No FAQPage JSON-LD (D2-15). Google stopped showing the FAQ rich result on 2026-05-07,
 // and the markup had republished two banned inspection claims. The visible FAQ stays.
 ---
