@@ -717,7 +717,7 @@ if (v.vin && v.vin !== 'TBD') (vehicleSchema as any).vehicleIdentificationNumber
                 { label: 'Stock #', value: stockNumber || 'Available on request' },
               ].map((spec, i) => (
                 <div class:list={['flex items-center px-4 py-3 text-sm', i % 2 === 0 ? 'bg-white' : 'bg-surface']}>
-                  <span class="text-gray-400 font-medium w-36 shrink-0">{spec.label}</span>
+                  <span class="text-gray-600 font-medium w-36 shrink-0">{spec.label}</span>
                   <span class="font-semibold text-gray-900">{spec.value}</span>
                 </div>
               ))}

@@ -77,11 +77,11 @@ const feeTail = 'The price you see is the price you pay, plus tax, title, and li
 )}
 {variant === 'strip' && (
   <a href={feeHref} data-cta="strip" data-cta-name="out_the_door"
-     class={`relative before:absolute before:inset-x-0 before:-inset-y-1 before:content-[''] flex items-center gap-1.5 h-9 min-w-0 whitespace-nowrap text-white ${className}`}>
+     class={`relative before:absolute before:inset-x-0 before:-inset-y-1 before:content-[''] flex items-center gap-1.5 h-9 min-w-0 whitespace-nowrap text-navy ${className}`}>
     <Icon name="sell" class="text-base" fill />
     <span class="font-extrabold text-[15px]">{t.fee}</span>
     {t.feeDetail && <span class="opacity-50" aria-hidden="true">·</span>}
-    {t.feeDetail && <span class="font-medium text-[13px] truncate underline underline-offset-2 decoration-white/60">{t.feeDetail}</span>}
+    {t.feeDetail && <span class="font-medium text-[13px] truncate underline underline-offset-2 decoration-navy/50">{t.feeDetail}</span>}
   </a>
 )}
 {variant === 'fee' && (

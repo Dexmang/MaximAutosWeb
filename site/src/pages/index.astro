@@ -428,7 +428,7 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
             <p class="text-lg italic mb-6 leading-relaxed text-gray-300">"{review.text}"</p>
             <div class="flex items-center justify-between">
               <span class="font-bold text-orange">{review.name}</span>
-              <span class="text-xs text-gray-500">{review.source}</span>
+              <span class="text-xs text-gray-300">{review.source}</span>
             </div>
           </div>
         ))}
@@ -486,7 +486,7 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
             class="group flex flex-col items-center justify-center text-center p-4 rounded-xl bg-white border border-gray-200 hover:border-orange/40 hover:shadow-md transition-all"
           >
             <span class="font-headline font-bold text-navy text-sm group-hover:text-orange transition-colors">{s.city}</span>
-            <span class="text-xs text-gray-400 mt-0.5">Used Cars</span>
+            <span class="text-xs text-gray-600 mt-0.5">Used Cars</span>
           </a>
         ))}
       </div>

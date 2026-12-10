@@ -149,7 +149,7 @@ const labels = isSpanish
           <Icon name="mail" class="text-orange text-xl" fill />
           jfranco@maximautos.com
         </a>
-        <p class="text-xs text-gray-500 pt-1 leading-relaxed">Illinois Secretary of State Class D Used Vehicle Dealer · License DL7667</p>
+        <p class="text-xs text-gray-400 pt-1 leading-relaxed">Illinois Secretary of State Class D Used Vehicle Dealer · License DL7667</p>
       </div>
 
       <!-- CARFAX Advantage Dealer badge: Maxim is an enrolled CARFAX Advantage dealer -->
@@ -219,7 +219,7 @@ const labels = isSpanish
     </div>
   </div>
 
-  <div class="px-6 lg:px-8 py-6 border-t border-white/5 max-w-7xl mx-auto text-xs flex flex-col sm:flex-row justify-between items-center gap-2 opacity-60">
+  <div class="px-6 lg:px-8 py-6 border-t border-white/5 max-w-7xl mx-auto text-xs flex flex-col sm:flex-row justify-between items-center gap-2 text-gray-400">
     <span>
       &copy; {currentYear} Maxim Autos. Skokie, IL. {labels.allRightsReserved}
       &nbsp;&middot;&nbsp;
@@ -231,7 +231,7 @@ const labels = isSpanish
     </span>
     <span class="flex items-center gap-x-2 flex-wrap justify-center sm:justify-end">
       {inventoryIso && (
-        <span class="opacity-70" title="Feed status, IUlive: DealerCenter feed current; IUverify: feed stale, check it. Times are the last two successful feed updates.">
+        <span title="Feed status, IUlive: DealerCenter feed current; IUverify: feed stale, check it. Times are the last two successful feed updates.">
           <span id="iu-status" data-ts={inventoryIso}>IU</span> · {inventoryUpdatedStr}
         </span>
       )}

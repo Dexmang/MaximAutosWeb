@@ -227,14 +227,15 @@ const chrome = isSpanish
        and the bottom bar's Credit App cell never leaves. The band is laid over the page from
        the bottom edge of the header row (the spacer after the nav holds its place at the top
        of the page), so sliding it moves nothing else: no jump on phones without scroll anchoring.
+       Navy on orange is 5.77:1; white was 2.69:1 (2026-12-10).
        -->
   {!onApplyPage && (
     <div data-apply-band class="lg:hidden absolute inset-x-0 top-[57px] md:top-[61px] h-9 overflow-hidden">
       <a href={applyHref} data-cta="header_band" data-cta-name="apply"
-         class="h-9 flex items-center justify-center gap-2 bg-orange text-white text-sm font-bold px-4 hover:bg-orange-dark transition-colors">
+         class="h-9 flex items-center justify-center gap-2 bg-orange text-navy text-sm font-bold px-4 hover:bg-orange-light transition-colors">
         <Icon name="edit_note" class="text-base" fill />
         <span>{chrome.applyBand}</span>
-        <span class="font-normal text-white/85 text-xs">{chrome.applyBandSub}</span>
+        <span class="font-medium text-xs">{chrome.applyBandSub}</span>
         <Icon name="chevron_right" class="text-base" />
       </a>
     </div>
