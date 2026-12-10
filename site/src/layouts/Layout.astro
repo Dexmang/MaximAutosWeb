@@ -8,6 +8,7 @@ import facts from '../data/facts.json';
 // serves only these when the stylesheet URL carries icon_names: about 1.14 MB down to a
 // few tens of KB (2026-11-26). An empty list falls back to the whole font.
 import iconNames from '../data/icon-names.json';
+import fontsData from '../data/fonts.json';
 import TrustPair from '../components/TrustPair.astro';
 import Icon from '../components/Icon.astro';
 import { heroName } from '../lib/hero-season';
@@ -106,6 +107,14 @@ const iconList: string[] = Array.isArray((iconNames as any)?.names) ? (iconNames
 const iconFontHref = 'https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1'
   + (iconList.length > 0 ? `&icon_names=${[...iconList].sort().join(',')}` : '')
   + '&display=swap';
+
+// Fonts from this site's own host (scripts/build-fonts.mjs, 2026-12-10): the rules are
+// inlined and the files ride the open connection, instead of two Google style sheets that
+// held the first paint about 0.8 s on a phone. If that script could not fetch the files,
+// fonts.json says ok:false and the Google links below are used exactly as before.
+const selfFonts = (fontsData as any)?.ok === true && typeof (fontsData as any).css === 'string';
+const fontCss = selfFonts ? String((fontsData as any).css).split('__BASE__').join(base) : '';
+const fontPreloads: string[] = selfFonts ? ((fontsData as any).preload || []) : [];
 ---
 
 <!doctype html>
@@ -152,10 +161,19 @@ const iconFontHref = 'https://fonts.googleapis.com/css2?family=Material+Symbols+
     <meta name="twitter:image" content={ogImageAbsolute} />
 
     <!-- Fonts -->
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-    <link href={iconFontHref} rel="stylesheet" />
+    {selfFonts ? (
+      <>
+        {fontPreloads.map(f => <link rel="preload" as="font" type="font/woff2" href={`${base}/${f}`} crossorigin />)}
+        <style is:inline set:html={fontCss}></style>
+      </>
+    ) : (
+      <>
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+        <link href={iconFontHref} rel="stylesheet" />
+      </>
+    )}
 
     <!-- Material Symbols -->
     <style is:inline>
