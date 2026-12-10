@@ -32,7 +32,7 @@ const googleReviews = 'https://www.google.com/search?q=Maxim+Autos+Skokie+IL+rev
 const onVdp = Astro.url.pathname.includes('/vehicle/');
 const feeHref = onVdp ? '#estimate' : (es ? `${base}/es/sin-cargos-de-dealer` : `${base}/no-dealer-fees`);
 const t = es
-  ? { fee: 'Cero Cargos de Dealer', feeDetail: 'Tu costo total', feeChip: '$0 cargos de dealer · $0 documentacion', reviews: 'resenas', stars: 'Estrellas en Google', count: 'Resenas' }
+  ? { fee: 'Cero Cargos de Dealer', feeDetail: 'Tu costo total', feeChip: '$0 cargos de dealer · $0 documentación', reviews: 'reseñas', stars: 'Estrellas en Google', count: 'Reseñas' }
   : { fee: 'No Dealer Fees Ever', feeDetail: 'Your out the door cost', feeChip: '$0 dealer fees · $0 doc fee', reviews: 'reviews', stars: 'Stars on Google', count: 'Reviews' };
 // feeChip order flipped 2026-10-20 (Jerry): dealer fees first, doc fee second, which the Spanish
 // chip already did. The vehicle page header carries the same string; change both or neither.

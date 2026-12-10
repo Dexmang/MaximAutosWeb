@@ -185,7 +185,7 @@ export function deriveFacts({ vehicles = [], reviews = {}, suburbs = [], now = n
         : 'Pricing for each vehicle is listed on its own page',
       stockLineTextEs: usable
         ? `Disponibles hoy: ${unitCount} ${unitCount === 1 ? 'auto' : 'autos'}, de ${usd(priceMin)} a ${usd(priceMax)}`
-        : 'El precio de cada vehiculo aparece en su pagina',
+        : 'El precio de cada vehículo aparece en su página',
 
       // The single safest phrasing: an open ended floor cannot go stale upward the way
       // a ceiling can, so this is the default for prose that does not need the full band.
@@ -194,7 +194,7 @@ export function deriveFacts({ vehicles = [], reviews = {}, suburbs = [], now = n
         : 'Inventory pricing is listed on each vehicle',
       fromTextEs: usable
         ? `Inventario disponible desde ${usd(priceMin)}`
-        : 'El precio de cada vehiculo aparece en su pagina',
+        : 'El precio de cada vehículo aparece en su página',
 
       stockText: `${unitCount} ${carWord} in stock today`,
       stockTextEs: `${unitCount} ${carWordEs} disponibles hoy`,
@@ -221,7 +221,7 @@ export function deriveFacts({ vehicles = [], reviews = {}, suburbs = [], now = n
       // "Rated 5.0 on Google" style. A count is deliberately NOT baked into a phrase:
       // review counts move weekly and a stale count is the drift that started this.
       ratingText: reviews.rating != null ? `Rated ${Number(reviews.rating).toFixed(1)} on Google` : null,
-      ratingTextEs: reviews.rating != null ? `Calificacion de ${Number(reviews.rating).toFixed(1)} en Google` : null,
+      ratingTextEs: reviews.rating != null ? `Calificación de ${Number(reviews.rating).toFixed(1)} en Google` : null,
     },
 
     cities,
@@ -263,8 +263,8 @@ export function deriveFacts({ vehicles = [], reviews = {}, suburbs = [], now = n
         ? `At signing you add only Illinois sales tax, the state title and plate fees, and the ${usd(IL_FEES.ert)} electronic title and registration filing that issues your metal plates the same visit.`
         : 'At signing you add only Illinois sales tax and the state title and plate fees.',
       addedLineEs: IL_FEES.ert > 0
-        ? `Al firmar solo agregas el impuesto de venta de Illinois, las tarifas estatales de titulo y placas, y los ${usd(IL_FEES.ert)} del tramite electronico de titulo y registro que entrega tus placas el mismo dia.`
-        : 'Al firmar solo agregas el impuesto de venta de Illinois y las tarifas estatales de titulo y placas.',
+        ? `Al firmar solo agregas el impuesto de venta de Illinois, las tarifas estatales de título y placas, y los ${usd(IL_FEES.ert)} del trámite electrónico de título y registro que entrega tus placas el mismo día.`
+        : 'Al firmar solo agregas el impuesto de venta de Illinois y las tarifas estatales de título y placas.',
       // The cap is taxable, so this is what the capped fee costs a Cook suburb buyer.
       docCapTaxedCookText: usd2(Math.round(IL_FEES.docCap * (1 + IL_VEHICLE_TAX.cook) * 100) / 100),
 
@@ -273,9 +273,9 @@ export function deriveFacts({ vehicles = [], reviews = {}, suburbs = [], now = n
       // within 200 characters. The cap is never typed into a page, a description, a post
       // or a print: it changes every January and only this ledger follows it.
       capLine: `Illinois lets dealers add up to ${usd2(IL_FEES.docCap)} in doc fees in ${IL_FEES.docCapYear}. At Maxim Autos that line is $0.`,
-      capLineEs: `Illinois permite a los dealers agregar hasta ${usd2(IL_FEES.docCap)} en cargos de documentacion en ${IL_FEES.docCapYear}. En Maxim Autos esa linea es $0.`,
+      capLineEs: `Illinois permite a los dealers agregar hasta ${usd2(IL_FEES.docCap)} en cargos de documentación en ${IL_FEES.docCapYear}. En Maxim Autos esa línea es $0.`,
       capShort: `Illinois allows up to ${usd2(IL_FEES.docCap)} in doc fees. Here it is $0.`,
-      capShortEs: `Illinois permite hasta ${usd2(IL_FEES.docCap)} en cargos de documentacion. Aqui es $0.`,
+      capShortEs: `Illinois permite hasta ${usd2(IL_FEES.docCap)} en cargos de documentación. Aquí es $0.`,
     },
   };
 }

@@ -12,7 +12,7 @@
  */
 export const FEE_LIST = {
   en: 'No doc fee, no prep fee, no delivery or destination fee, no installed add ons, no filing fee.',
-  es: 'Sin cargo de documentacion, sin cargo de preparacion, sin cargo de entrega o destino, sin accesorios instalados, sin cargo de tramite.',
+  es: 'Sin cargo de documentación, sin cargo de preparación, sin cargo de entrega o destino, sin accesorios instalados, sin cargo de trámite.',
 } as const;
 
 /**
@@ -23,24 +23,24 @@ export const FEE_LIST = {
  */
 export const SIGN_LINE = {
   en: 'By the time you sign at a dealer, the extras can run into the thousands.',
-  es: 'Para cuando firmas en un dealer, los extras pueden sumar miles de dolares.',
+  es: 'Para cuando firmas en un dealer, los extras pueden sumar miles de dólares.',
 } as const;
 
 /** "Here they are zero, not even the doc fee Illinois allows." The cap comes from the ledger. */
 export function notEven(lang: 'en' | 'es', fees: { docCapText: string; docCapYear: number | string }): string {
   return lang === 'es'
-    ? `Aqui son cero, ni siquiera el cargo de documentacion que Illinois permite, hasta ${fees.docCapText} en ${fees.docCapYear}.`
+    ? `Aquí son cero, ni siquiera el cargo de documentación que Illinois permite, hasta ${fees.docCapText} en ${fees.docCapYear}.`
     : `Here they are zero, not even the doc fee Illinois allows, up to ${fees.docCapText} in ${fees.docCapYear}.`;
 }
 
 /** The short form for the trust strip, where width is the limit. */
 export const FEE_STRIP = {
   en: 'No doc fee, no prep, no add ons',
-  es: 'Sin documentacion, preparacion ni accesorios',
+  es: 'Sin documentación, preparación ni accesorios',
 } as const;
 
 /** The list as line items, for the fee page's "what you pay" list and the window card. */
 export const FEE_ITEMS = {
   en: ['Doc fee', 'Prep or reconditioning', 'Delivery or destination', 'Installed add ons', 'Electronic filing', 'Market adjustment'],
-  es: ['Cargo de documentacion', 'Preparacion o reacondicionamiento', 'Entrega o destino', 'Accesorios instalados', 'Tramite electronico', 'Ajuste de mercado'],
+  es: ['Cargo de documentación', 'Preparación o reacondicionamiento', 'Entrega o destino', 'Accesorios instalados', 'Trámite electrónico', 'Ajuste de mercado'],
 } as const;

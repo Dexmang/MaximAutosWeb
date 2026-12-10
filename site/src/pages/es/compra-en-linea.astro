@@ -4,8 +4,8 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const title = 'Compra en Linea | Sin Tramites de Concesionario | Maxim Autos';
-const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier lugar. Video personal del vehiculo, tramites digitales, pago seguro. Recoge en Skokie o entrega a domicilio en todo EE.UU.';
+const title = 'Compra en Línea | Sin Trámites de Concesionario | Maxim Autos';
+const description = 'Compra un auto en Maxim Autos 100% en línea desde cualquier lugar. Video personal del vehículo, trámites digitales, pago seguro. Recoge en Skokie o entrega a domicilio en todo EE.UU.';
 ---
 
 <Layout
@@ -20,12 +20,12 @@ const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier
   <!-- Hero -->
   <section class="bg-navy py-16 lg:py-20">
     <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
-      <span class="text-orange font-bold uppercase tracking-widest text-sm mb-3 block">Compra en Linea</span>
+      <span class="text-orange font-bold uppercase tracking-widest text-sm mb-3 block">Compra en Línea</span>
       <h1 class="font-headline text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight tracking-tight mb-6">
-        Compra el Auto.<br class="hidden md:block" /> Sin Tramites de Concesionario.
+        Compra el Auto.<br class="hidden md:block" /> Sin Trámites de Concesionario.
       </h1>
       <p class="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed mb-8">
-        Explora, negocia y cierra el trato completamente en linea desde cualquier lugar. Recoge en Skokie o pidelo entregado en tu puerta, en cualquier parte de EE.UU.
+        Explora, negocia y cierra el trato completamente en línea desde cualquier lugar. Recoge en Skokie o pídelo entregado en tu puerta, en cualquier parte de EE.UU.
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
         <div class="hidden sm:inline-flex items-center justify-center gap-2 bg-orange text-white px-8 py-4 rounded-xl font-bold text-lg">
@@ -49,9 +49,9 @@ const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier
       </div>
       <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
         {[
-          { step: '1', icon: 'search', title: 'Explora en Linea', text: 'Encuentra un vehiculo que te guste. Llama o envia un mensaje a Jerry con cualquier pregunta. Hablas directamente con el dueno, no con un call center.' },
-          { step: '2', icon: 'videocam', title: 'Video Personal', text: 'Jerry graba un video del auto para ti. Cada rayonado, cada detalle de desgaste. CARFAX completo y reporte de condicion escrito incluidos.' },
-          { step: '3', icon: 'payments', title: 'Pago Seguro', text: 'Tramites por via digital. Pago seguro. No entregamos el auto hasta que todo este completo y tu estes listo.' },
+          { step: '1', icon: 'search', title: 'Explora en Línea', text: 'Encuentra un vehículo que te guste. Llama o envía un mensaje a Jerry con cualquier pregunta. Hablas directamente con el dueño, no con un call center.' },
+          { step: '2', icon: 'videocam', title: 'Video Personal', text: 'Jerry graba un video del auto para ti. Cada rayonado, cada detalle de desgaste. CARFAX completo y reporte de condición escrito incluidos.' },
+          { step: '3', icon: 'payments', title: 'Pago Seguro', text: 'Trámites por vía digital. Pago seguro. No entregamos el auto hasta que todo esté completo y tú estés listo.' },
           { step: '4', icon: 'fork_right', title: 'Recoge o Pide Entrega', text: 'Ven a recogerlo a nuestro lote en Skokie, o coordinamos entrega a domicilio en cualquier parte de EE.UU. Transportista certificado, con seguro y seguimiento.' },
         ].map(s => (
           <div class="flex flex-col items-start gap-3 bg-white rounded-2xl p-6 border border-gray-100 shadow-sm">
@@ -71,9 +71,9 @@ const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier
   <section class="py-14 bg-white">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
       <div class="text-center mb-10">
-        <span class="text-orange-ink font-bold uppercase tracking-widest text-sm mb-2 block">Tu Eleccion</span>
+        <span class="text-orange-ink font-bold uppercase tracking-widest text-sm mb-2 block">Tu Elección</span>
         <h2 class="font-headline text-3xl md:text-4xl font-extrabold">Dos Formas de Recibir Tu Auto</h2>
-        <p class="text-gray-500 mt-3 max-w-xl mx-auto">Todo el proceso es en linea de cualquier manera. La entrega queda a tu eleccion.</p>
+        <p class="text-gray-500 mt-3 max-w-xl mx-auto">Todo el proceso es en línea de cualquier manera. La entrega queda a tu elección.</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
         <!-- Recoger -->
@@ -86,7 +86,7 @@ const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier
             Ven por el a 9101 Terminal Ave. Tendremos todo listo: placas, documentos, llaves. En menos de 30 minutos. Sin esperas, sin sorpresas.
           </p>
           <div class="space-y-2">
-            {['Sin costo de entrega', 'Placas listas al recoger', 'El trato ya esta cerrado cuando llegas'].map(item => (
+            {['Sin costo de entrega', 'Placas listas al recoger', 'El trato ya está cerrado cuando llegas'].map(item => (
               <div class="flex items-center gap-2 text-sm text-gray-700">
                 <span class="material-symbols-outlined text-sm text-orange" style="font-variation-settings:'FILL' 1;">check_circle</span>
                 {item}
@@ -108,10 +108,10 @@ const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier
           </div>
           <h3 class="font-headline text-xl font-extrabold mb-3">Entrega a Domicilio</h3>
           <p class="text-gray-300 text-sm leading-relaxed mb-5">
-            Coordinamos un transportista certificado con seguro. Recibes los datos de la empresa de transporte y el certificado de seguro antes de que carguen el auto. Funciona para cualquier direccion en EE.UU.
+            Coordinamos un transportista certificado con seguro. Recibes los datos de la empresa de transporte y el certificado de seguro antes de que carguen el auto. Funciona para cualquier dirección en EE.UU.
           </p>
           <div class="space-y-2 mb-5">
-            {['Solo transportistas certificados FMCSA', 'Certificado de seguro antes de cargar', 'Seguimiento del vehiculo desde la entrega'].map(item => (
+            {['Solo transportistas certificados FMCSA', 'Certificado de seguro antes de cargar', 'Seguimiento del vehículo desde la entrega'].map(item => (
               <div class="flex items-center gap-2 text-sm text-gray-300">
                 <span class="material-symbols-outlined text-sm text-orange" style="font-variation-settings:'FILL' 1;">check_circle</span>
                 {item}
@@ -119,7 +119,7 @@ const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier
             ))}
           </div>
           <div class="bg-white/10 rounded-xl p-4 text-xs text-gray-300 space-y-1.5">
-            <p class="font-bold text-white text-sm mb-2">Envio estimado desde Chicago</p>
+            <p class="font-bold text-white text-sm mb-2">Envío estimado desde Chicago</p>
             {[
               { to: 'Indiana / Wisconsin / Missouri', cost: '$350 a $500' },
               { to: 'New York / Atlanta / Charlotte', cost: '$700 a $900' },
@@ -131,7 +131,7 @@ const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier
                 <span class="font-semibold text-white">{row.cost}</span>
               </div>
             ))}
-            <p class="text-white/50 pt-1">Transporte abierto. Sin margen extra. Jerry da cotizacion exacta antes de finalizar.</p>
+            <p class="text-white/50 pt-1">Transporte abierto. Sin margen extra. Jerry da cotización exacta antes de finalizar.</p>
           </div>
         </div>
       </div>
@@ -144,16 +144,16 @@ const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier
       <div class="text-center mb-10">
         <span class="text-orange-ink font-bold uppercase tracking-widest text-sm mb-2 block">Lo que Recibes</span>
         <h2 class="font-headline text-3xl md:text-4xl font-extrabold">Sabes Exactamente lo que Compras</h2>
-        <p class="text-gray-500 mt-3 max-w-2xl mx-auto">Antes de comprometer nada, tendras un video personal, reporte completo de historial y declaracion escrita de condicion. Preferimos perder una venta que tener un cliente frustrado.</p>
+        <p class="text-gray-500 mt-3 max-w-2xl mx-auto">Antes de comprometer nada, tendrás un video personal, reporte completo de historial y declaración escrita de condición. Preferimos perder una venta que tener un cliente frustrado.</p>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
         {[
-          { icon: 'videocam', title: 'Video Personal del Auto', sub: 'Jerry lo graba para ti. Cada golpe, cada desgaste, nombrado y mostrado en camara.' },
-          { icon: 'description', title: 'Reporte CARFAX Completo', sub: 'Historial de accidentes, estado del titulo, registros de servicio, duenos anteriores.' },
-          { icon: 'fact_check', title: 'Declaracion Escrita de Condicion', sub: 'Cada problema cosmetico y mecanico anotado por escrito antes de la compra.' },
-          { icon: 'draw', title: 'Tramites Digitales', sub: 'DocuSign. Sin ir a un notario, sin necesitar impresora. Firma desde cualquier lugar.' },
+          { icon: 'videocam', title: 'Video Personal del Auto', sub: 'Jerry lo graba para ti. Cada golpe, cada desgaste, nombrado y mostrado en cámara.' },
+          { icon: 'description', title: 'Reporte CARFAX Completo', sub: 'Historial de accidentes, estado del título, registros de servicio, dueños anteriores.' },
+          { icon: 'fact_check', title: 'Declaración Escrita de Condición', sub: 'Cada problema cosmético y mecánico anotado por escrito antes de la compra.' },
+          { icon: 'draw', title: 'Trámites Digitales', sub: 'DocuSign. Sin ir a un notario, sin necesitar impresora. Firma desde cualquier lugar.' },
           { icon: 'gpp_good', title: 'Certificado de Seguro del Transportista', sub: 'Transportista certificado FMCSA. Recibes los documentos de seguro antes de que carguen el auto.' },
-          { icon: 'gavel', title: 'Apoyo para Titulacion Fuera de Illinois', sub: 'Proporcionamos el contrato de compraventa y te orientamos en el proceso de registro de tu estado.' },
+          { icon: 'gavel', title: 'Apoyo para Titulación Fuera de Illinois', sub: 'Proporcionamos el contrato de compraventa y te orientamos en el proceso de registro de tu estado.' },
         ].map(item => (
           <div class="flex items-start gap-4 bg-white rounded-2xl p-6 border border-gray-100">
             <div class="w-10 h-10 bg-navy/5 rounded-xl flex items-center justify-center shrink-0">
@@ -172,8 +172,8 @@ const description = 'Compra un auto en Maxim Autos 100% en linea desde cualquier
   <!-- CTA -->
   <section class="py-12 bg-navy">
     <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
-      <h2 class="font-headline text-3xl md:text-4xl font-extrabold text-white mb-4">Listo para Empezar?</h2>
-      <p class="text-white/70 text-lg mb-8">Envia a Jerry el enlace del vehiculo que te interesa. El te manda un video personal el mismo dia.</p>
+      <h2 class="font-headline text-3xl md:text-4xl font-extrabold text-white mb-4">¿Listo para Empezar?</h2>
+      <p class="text-white/70 text-lg mb-8">Envía a Jerry el enlace del vehículo que te interesa. El te manda un video personal el mismo día.</p>
       <div class="flex flex-col sm:flex-row justify-center gap-4">
         <div class="hidden sm:inline-flex items-center justify-center gap-2 bg-orange text-white px-8 py-4 rounded-xl font-bold text-lg">
           <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">phone</span>

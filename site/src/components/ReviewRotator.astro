@@ -35,7 +35,7 @@ const { reviews, lang = 'en', class: className = '', static: isStatic = false } 
 const first = isStatic ? reviews.find(r => r.source === 'Google') : undefined;
 
 const copy = lang === 'es'
-  ? { googleLabel: 'Resena de Google', otherTpl: 'Resena de {s}', starsLabel: 'estrellas', showTpl: 'Mostrar resena {n}' }
+  ? { googleLabel: 'Reseña de Google', otherTpl: 'Reseña de {s}', starsLabel: 'estrellas', showTpl: 'Mostrar reseña {n}' }
   : { googleLabel: 'Google Review', otherTpl: '{s} Review', starsLabel: 'stars', showTpl: 'Show review {n}' };
 ---
 
