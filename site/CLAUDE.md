@@ -105,7 +105,7 @@ Other data files:
 
 ## Page & Component Structure
 
-`src/layouts/Layout.astro` — the universal shell. Handles `<head>`, GA4 (pageview + `generate_lead` events), and the orange trust strip that appears on every page. Accepts named slots: `header`, `footer`, `structured-data`.
+`src/layouts/Layout.astro` — the universal shell. Handles `<head>`, GA4 (pageview + `generate_lead` events), and the trust strip that appears on every page (white on navy below lg, navy on orange from lg up, since 2026-12-11). Accepts named slots: `header`, `footer`, `structured-data`.
 
 `src/components/Header.astro` — sticky nav with mobile menu. Nav links are defined as arrays (`primaryLinks`, `secondaryLinks`) at the top of the frontmatter.
 
@@ -138,7 +138,7 @@ Defined in `tailwind.config.mjs`:
 
 Icons: Google Material Symbols font (`material-symbols-outlined` class), not SVG. Use `style="font-variation-settings:'FILL' 1;"` for filled variants. The font is subset to the glyphs in use (`icon-names.json`, above); a new icon needs nothing beyond using it in a template or in data.
 
-`orange-ink` (#a85400) is the orange for TEXT on a light background; the brand `orange` is 2.69:1 on white. Text ON the two orange bars (the differentiator strip and the phone credit band) is navy, 5.77:1, since 2026-12-10; the strip was white before that by Jerry's call of 2026-09-24. Brand orange stays for fills, icons, text on navy, the CARFAX "SHOW ME THE" lockup (Jerry, 2026-10-15).
+`orange-ink` (#a85400) is the orange for TEXT on a light background; the brand `orange` is 2.69:1 on white. Text ON an orange bar (the phone credit band, and the differentiator strip from lg up) is navy, 5.77:1, since 2026-12-10; the strip was white before that by Jerry's call of 2026-09-24. **Orange budget (Jerry, 2026-12-11, after the orange audit):** one full width orange bar per screen at most. Below lg that bar is the credit band, so the strip is white on navy there. No section has an orange background: a closing call to action is a navy block with one orange button. Check a new page by eye against that; the audit measured 10 to 18 percent orange at the top of phone pages and 22 to 35 percent in full orange sections before this. Brand orange stays for fills, icons, text on navy, the CARFAX "SHOW ME THE" lockup (Jerry, 2026-10-15).
 
 ## Spanish
 
