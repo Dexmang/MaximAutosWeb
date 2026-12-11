@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-10T21:43:17.285Z",
+  "last_updated": "2026-12-11T00:30:14.215Z",
   "period": {
-    "start": "2026-12-03",
-    "end": "2026-12-10"
+    "start": "2026-12-04",
+    "end": "2026-12-11"
   },
   "totals": {
     "impressions": 0,
-    "srp_views": 6236,
-    "vdp_views": 400,
+    "srp_views": 5522,
+    "vdp_views": 354,
     "leads_total": 0,
-    "leads_email": 12,
+    "leads_email": 11,
     "leads_phone": 0,
     "leads_chat": 0,
     "website_clicks": 7,
@@ -17,8 +17,20 @@
   },
   "daily": [
     {
+      "date": "2026-12-11",
+      "impressions": 0,
+      "srp_views": 0,
+      "vdp_views": 0,
+      "leads_total": 0,
+      "leads_email": 0,
+      "leads_phone": 0,
+      "leads_chat": 0,
+      "website_clicks": 0,
+      "map_clicks": 0
+    },
+    {
       "date": "2026-12-10",
-      "impressions": 571,
+      "impressions": 726,
       "srp_views": 0,
       "vdp_views": 0,
       "leads_total": 2,
@@ -99,26 +111,20 @@
       "leads_chat": 0,
       "website_clicks": 0,
       "map_clicks": 0
-    },
-    {
-      "date": "2026-12-03",
-      "impressions": 869,
-      "srp_views": 0,
-      "vdp_views": 0,
-      "leads_total": 1,
-      "leads_email": 0,
-      "leads_phone": 0,
-      "leads_chat": 0,
-      "website_clicks": 0,
-      "map_clicks": 0
     }
   ],
   "raw": {
     "daily_stats": [
       {
-        "impressions": 571,
+        "impressions": 0,
+        "leads": 0,
+        "clicks": 0,
+        "date": "2026-12-11"
+      },
+      {
+        "impressions": 726,
         "leads": 2,
-        "clicks": 35,
+        "clicks": 43,
         "date": "2026-12-10"
       },
       {
@@ -156,17 +162,11 @@
         "leads": 0,
         "clicks": 51,
         "date": "2026-12-04"
-      },
-      {
-        "impressions": 869,
-        "leads": 1,
-        "clicks": 54,
-        "date": "2026-12-03"
       }
     ],
-    "leads_email": 12,
-    "srps": 6236,
-    "vdps": 400,
+    "leads_email": 11,
+    "srps": 5522,
+    "vdps": 354,
     "chat_leads": 0,
     "sms_leads": 1,
     "phone_leads": 0,
