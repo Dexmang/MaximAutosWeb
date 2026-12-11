@@ -2271,241 +2271,6 @@
   },
   {
     "year": 2016,
-    "make": "Kia",
-    "model": "Sedona",
-    "trim": "LX",
-    "price": 7895,
-    "mileage": 106414,
-    "exteriorColor": "Gray",
-    "interiorColor": "Gray",
-    "engine": "3.3L V6",
-    "transmission": "Automatic",
-    "drivetrain": "FWD",
-    "fuelType": "Gasoline",
-    "bodyStyle": "Van",
-    "bodyStyleSlug": "vans",
-    "makeSlug": "kia",
-    "vin": "KNDMB5C14G6201419",
-    "condition": "Used",
-    "inspected": true,
-    "inspection": true,
-    "carfax": true,
-    "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
-    "stockNumber": "J10278",
-    "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202611-1239b791d4004873906c2f6a38d80a15.jpg",
-    "photoUrls": [
-      "https://imagesdl.dealercenter.net/1289/856/202611-1239b791d4004873906c2f6a38d80a15.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-f62628907e9a44ed91296063d9293f4f.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-8cc72d3f48d94ffaafcb32e5fc9739bb.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-4a7eddea6a7040c48f965cc0e5a040ee.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-dda53efae49d4a879b243e5ed0988f04.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-cc20aa7f72064133bfeda8929d9fd4cc.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-ed6c528915724d8eb0537b1fda1e1c3b.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-f1e1516e44e647a987408c1459c5dbad.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202612-f53fcbdac8ae4acda7c05180791cd8ca.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-528e8094d0a84599abafd892c59b0b60.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-8ee700fe2fce4e2e9d843994355b31a8.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-6390c9f71ca646cb8642e6293ec14f41.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-fdace0191408457d8def59ffb4b344ca.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-363ce009da014de99911019868a0385c.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-a5da15d164984f4d8dbffea1ad724e9f.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202610-4d96061334cb430d84344d7d89a71a12.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-55966dbd87c74e568c64c6c9e89ac0b0.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-cc2022f58c0a4d1ab44511cf4b4094fc.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202610-8523fd398a784a5b9cfa0976772793c9.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-23acaa7e44d14f75a6b23b6f74b8af9d.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-9180b38035ac4dc08b18ceb5091295d1.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202610-5f92ba73fb7742e7aabf35b66ffd40f5.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202610-3155efec022e4dadaef2b21d5c9f012d.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-27fd932e267e4d62a89bc27564af0c7a.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-411092d403794fae872e7a25992dc45f.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-b2ea0d18e60c469e86cfdab91b954025.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-fb94369fac4144ecb2ad1d6ac558d405.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-87b08c37410a497888bfe9e683656f3d.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-c87f42ac18684d1fb3763b483ff3f8c9.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202611-1abab1f5464f456b9b87256d1ba58032.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202610-0ca13496770f4f2e9d956e4f2124cf72.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202610-948c138fcb3d48f6893136c7ad0a194e.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202610-26f3332587db468689a263e2e9f10edc.jpg",
-      "https://imagesdl.dealercenter.net/1289/856/202610-048cca06124a4677a8249f8022db45ca.jpg"
-    ],
-    "photos": {
-      "exterior": 34,
-      "interior": 0,
-      "source": "dealercenter"
-    },
-    "status": "available",
-    "slug": "2016-kia-sedona-lx-j10278",
-    "dateAdded": "2026-10-27",
-    "featured": true,
-    "sortOrder": 0,
-    "dealRating": "GOOD_PRICE",
-    "priceSavings": 1288,
-    "description": "2016 Kia Sedona LX: seven passenger minivan, power sliding doors, rear entertainment system, heated front seats, rear view camera. Gray over gray cloth, 6 speed Sportmatic automatic, 3.3L V6. The family van for a North Shore household that wants room for seven and a screen for the back row at a used car price, with no dealer fees. Key features: 3.3L V6 with 276 horsepower and 248 lb ft of torque, 6 speed automatic, seating for seven with second row quad seats that slide and stow and a fold away third row, power sliding doors on both sides, rear entertainment system, heated front seats, power driver seat, rear air conditioning with rear sunshades, rear view camera with parking sensors, Bluetooth, cruise control, Yes Essentials stain and odor resistant cloth, alloy wheels, side and overhead airbags, traction control and ABS. 18 city, 24 highway mpg. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
-    "highlights": [
-      "LX trim",
-      "106,414 miles",
-      "Fully inspected, free CARFAX"
-    ],
-    "features": [
-      "Third row seating",
-      "Heated front seats",
-      "Backup camera",
-      "Rear seat entertainment",
-      "Power sliding doors",
-      "Second row captain's chairs",
-      "Parking sensors",
-      "Rear climate control",
-      "Bluetooth",
-      "Power driver seat",
-      "Fold flat third row",
-      "Alloy wheels",
-      "Rear sunshades",
-      "Cruise control",
-      "SiriusXM ready"
-    ],
-    "photoPrefix": "2016-kia-sedona-lx",
-    "photoPath": "",
-    "dealerCenterUrl": "",
-    "featureTiers": {
-      "headline": [
-        {
-          "label": "24 MPG highway",
-          "sub": "18 city, EPA estimate",
-          "icon": "local_gas_station"
-        },
-        {
-          "label": "Third row seating",
-          "sub": "seats six or seven",
-          "icon": "groups"
-        }
-      ],
-      "love": [
-        {
-          "label": "Heated front seats",
-          "icon": "whatshot",
-          "group": "Winter ready"
-        },
-        {
-          "label": "Backup camera",
-          "icon": "photo_camera",
-          "group": "Safety"
-        },
-        {
-          "label": "Rear seat entertainment",
-          "icon": "tv",
-          "group": "Family and cargo"
-        },
-        {
-          "label": "Power sliding doors",
-          "icon": "door_sliding",
-          "group": "Family and cargo"
-        },
-        {
-          "label": "Second row captain's chairs",
-          "icon": "event_seat",
-          "group": "Family and cargo"
-        },
-        {
-          "label": "Parking sensors",
-          "icon": "sensors",
-          "group": "Safety"
-        },
-        {
-          "label": "Rear climate control",
-          "icon": "mode_fan",
-          "group": "Family and cargo"
-        }
-      ],
-      "comfort": [
-        "Bluetooth",
-        "Power driver seat",
-        "Fold flat third row",
-        "Alloy wheels",
-        "Rear sunshades",
-        "Cruise control",
-        "SiriusXM ready"
-      ],
-      "standard": [
-        "Air conditioning",
-        "Power locks",
-        "Power mirrors",
-        "Power windows",
-        "Rear defroster",
-        "AM/FM stereo",
-        "Aux input",
-        "CD player",
-        "Cloth seats",
-        "ABS brakes",
-        "Automatic transmission",
-        "Overhead airbags",
-        "Side airbags",
-        "Traction control"
-      ],
-      "groups": {
-        "Winter ready": [
-          "Heated front seats"
-        ],
-        "Tech": [
-          "Bluetooth",
-          "SiriusXM ready"
-        ],
-        "Comfort": [
-          "Power driver seat",
-          "Cruise control"
-        ],
-        "Safety": [
-          "Backup camera",
-          "Parking sensors"
-        ],
-        "Family and cargo": [
-          "Third row seating",
-          "Rear seat entertainment",
-          "Power sliding doors",
-          "Second row captain's chairs",
-          "Rear climate control",
-          "Fold flat third row",
-          "Rear sunshades"
-        ],
-        "Wheels and exterior": [
-          "Alloy wheels"
-        ],
-        "Standard": [
-          "Air conditioning",
-          "Power locks",
-          "Power mirrors",
-          "Power windows",
-          "Rear defroster",
-          "AM/FM stereo",
-          "Aux input",
-          "CD player",
-          "Cloth seats",
-          "ABS brakes",
-          "Automatic transmission",
-          "Overhead airbags",
-          "Side airbags",
-          "Traction control"
-        ]
-      }
-    },
-    "mpg": "18 city / 24 hwy",
-    "mpgCity": 18,
-    "mpgHwy": 24,
-    "winter": {
-      "have": [
-        {
-          "key": "heated_front",
-          "label": "Heated front seats",
-          "icon": "whatshot"
-        }
-      ],
-      "count": 1,
-      "total": 6,
-      "extras": []
-    }
-  },
-  {
-    "year": 2016,
     "make": "Audi",
     "model": "A6",
     "trim": "2.0T Premium Plus",
@@ -3317,6 +3082,243 @@
       "total": 6,
       "extras": []
     }
+  },
+  {
+    "year": 2016,
+    "make": "Kia",
+    "model": "Sedona",
+    "trim": "LX",
+    "price": 7895,
+    "mileage": 106414,
+    "exteriorColor": "Gray",
+    "interiorColor": "Gray",
+    "engine": "3.3L V6",
+    "transmission": "Automatic",
+    "drivetrain": "FWD",
+    "fuelType": "Gasoline",
+    "bodyStyle": "Van",
+    "bodyStyleSlug": "vans",
+    "makeSlug": "kia",
+    "vin": "KNDMB5C14G6201419",
+    "condition": "Used",
+    "inspected": true,
+    "inspection": true,
+    "carfax": true,
+    "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
+    "stockNumber": "J10278",
+    "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202611-1239b791d4004873906c2f6a38d80a15.jpg",
+    "photoUrls": [
+      "https://imagesdl.dealercenter.net/1289/856/202611-1239b791d4004873906c2f6a38d80a15.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-f62628907e9a44ed91296063d9293f4f.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-8cc72d3f48d94ffaafcb32e5fc9739bb.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-4a7eddea6a7040c48f965cc0e5a040ee.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-dda53efae49d4a879b243e5ed0988f04.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-cc20aa7f72064133bfeda8929d9fd4cc.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-ed6c528915724d8eb0537b1fda1e1c3b.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-f1e1516e44e647a987408c1459c5dbad.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-f53fcbdac8ae4acda7c05180791cd8ca.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-528e8094d0a84599abafd892c59b0b60.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-8ee700fe2fce4e2e9d843994355b31a8.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-6390c9f71ca646cb8642e6293ec14f41.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-fdace0191408457d8def59ffb4b344ca.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-363ce009da014de99911019868a0385c.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-a5da15d164984f4d8dbffea1ad724e9f.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-4d96061334cb430d84344d7d89a71a12.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-55966dbd87c74e568c64c6c9e89ac0b0.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-cc2022f58c0a4d1ab44511cf4b4094fc.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-8523fd398a784a5b9cfa0976772793c9.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-23acaa7e44d14f75a6b23b6f74b8af9d.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-9180b38035ac4dc08b18ceb5091295d1.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-5f92ba73fb7742e7aabf35b66ffd40f5.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-3155efec022e4dadaef2b21d5c9f012d.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-27fd932e267e4d62a89bc27564af0c7a.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-411092d403794fae872e7a25992dc45f.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-b2ea0d18e60c469e86cfdab91b954025.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-fb94369fac4144ecb2ad1d6ac558d405.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-87b08c37410a497888bfe9e683656f3d.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-c87f42ac18684d1fb3763b483ff3f8c9.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202611-1abab1f5464f456b9b87256d1ba58032.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-0ca13496770f4f2e9d956e4f2124cf72.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-948c138fcb3d48f6893136c7ad0a194e.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-26f3332587db468689a263e2e9f10edc.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-048cca06124a4677a8249f8022db45ca.jpg"
+    ],
+    "photos": {
+      "exterior": 34,
+      "interior": 0,
+      "source": "dealercenter"
+    },
+    "status": "sold",
+    "slug": "2016-kia-sedona-lx-j10278",
+    "dateAdded": "2026-10-27",
+    "featured": true,
+    "sortOrder": 0,
+    "dealRating": "GOOD_PRICE",
+    "priceSavings": 1288,
+    "description": "2016 Kia Sedona LX: seven passenger minivan, power sliding doors, rear entertainment system, heated front seats, rear view camera. Gray over gray cloth, 6 speed Sportmatic automatic, 3.3L V6. The family van for a North Shore household that wants room for seven and a screen for the back row at a used car price, with no dealer fees. Key features: 3.3L V6 with 276 horsepower and 248 lb ft of torque, 6 speed automatic, seating for seven with second row quad seats that slide and stow and a fold away third row, power sliding doors on both sides, rear entertainment system, heated front seats, power driver seat, rear air conditioning with rear sunshades, rear view camera with parking sensors, Bluetooth, cruise control, Yes Essentials stain and odor resistant cloth, alloy wheels, side and overhead airbags, traction control and ABS. 18 city, 24 highway mpg. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
+    "highlights": [
+      "LX trim",
+      "106,414 miles",
+      "Fully inspected, free CARFAX"
+    ],
+    "features": [
+      "Third row seating",
+      "Heated front seats",
+      "Backup camera",
+      "Rear seat entertainment",
+      "Power sliding doors",
+      "Second row captain's chairs",
+      "Parking sensors",
+      "Rear climate control",
+      "Bluetooth",
+      "Power driver seat",
+      "Fold flat third row",
+      "Alloy wheels",
+      "Rear sunshades",
+      "Cruise control",
+      "SiriusXM ready"
+    ],
+    "photoPrefix": "2016-kia-sedona-lx",
+    "photoPath": "",
+    "dealerCenterUrl": "",
+    "featureTiers": {
+      "headline": [
+        {
+          "label": "24 MPG highway",
+          "sub": "18 city, EPA estimate",
+          "icon": "local_gas_station"
+        },
+        {
+          "label": "Third row seating",
+          "sub": "seats six or seven",
+          "icon": "groups"
+        }
+      ],
+      "love": [
+        {
+          "label": "Heated front seats",
+          "icon": "whatshot",
+          "group": "Winter ready"
+        },
+        {
+          "label": "Backup camera",
+          "icon": "photo_camera",
+          "group": "Safety"
+        },
+        {
+          "label": "Rear seat entertainment",
+          "icon": "tv",
+          "group": "Family and cargo"
+        },
+        {
+          "label": "Power sliding doors",
+          "icon": "door_sliding",
+          "group": "Family and cargo"
+        },
+        {
+          "label": "Second row captain's chairs",
+          "icon": "event_seat",
+          "group": "Family and cargo"
+        },
+        {
+          "label": "Parking sensors",
+          "icon": "sensors",
+          "group": "Safety"
+        },
+        {
+          "label": "Rear climate control",
+          "icon": "mode_fan",
+          "group": "Family and cargo"
+        }
+      ],
+      "comfort": [
+        "Bluetooth",
+        "Power driver seat",
+        "Fold flat third row",
+        "Alloy wheels",
+        "Rear sunshades",
+        "Cruise control",
+        "SiriusXM ready"
+      ],
+      "standard": [
+        "Air conditioning",
+        "Power locks",
+        "Power mirrors",
+        "Power windows",
+        "Rear defroster",
+        "AM/FM stereo",
+        "Aux input",
+        "CD player",
+        "Cloth seats",
+        "ABS brakes",
+        "Automatic transmission",
+        "Overhead airbags",
+        "Side airbags",
+        "Traction control"
+      ],
+      "groups": {
+        "Winter ready": [
+          "Heated front seats"
+        ],
+        "Tech": [
+          "Bluetooth",
+          "SiriusXM ready"
+        ],
+        "Comfort": [
+          "Power driver seat",
+          "Cruise control"
+        ],
+        "Safety": [
+          "Backup camera",
+          "Parking sensors"
+        ],
+        "Family and cargo": [
+          "Third row seating",
+          "Rear seat entertainment",
+          "Power sliding doors",
+          "Second row captain's chairs",
+          "Rear climate control",
+          "Fold flat third row",
+          "Rear sunshades"
+        ],
+        "Wheels and exterior": [
+          "Alloy wheels"
+        ],
+        "Standard": [
+          "Air conditioning",
+          "Power locks",
+          "Power mirrors",
+          "Power windows",
+          "Rear defroster",
+          "AM/FM stereo",
+          "Aux input",
+          "CD player",
+          "Cloth seats",
+          "ABS brakes",
+          "Automatic transmission",
+          "Overhead airbags",
+          "Side airbags",
+          "Traction control"
+        ]
+      }
+    },
+    "mpg": "18 city / 24 hwy",
+    "mpgCity": 18,
+    "mpgHwy": 24,
+    "winter": {
+      "have": [
+        {
+          "key": "heated_front",
+          "label": "Heated front seats",
+          "icon": "whatshot"
+        }
+      ],
+      "count": 1,
+      "total": 6,
+      "extras": []
+    },
+    "sold_date": "2026-12-11",
+    "missing_since": "2026-12-11T06:30:17.666Z"
   },
   {
     "year": 2014,
