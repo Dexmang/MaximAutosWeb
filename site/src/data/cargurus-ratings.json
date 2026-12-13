@@ -1,6 +1,6 @@
 {
   "source": "https://www.cargurus.com/Cars/m-Maxim-Autos-sp457703",
-  "fetchedAt": "2026-12-13T17:30:04Z",
+  "fetchedAt": "2026-12-13T21:30:04Z",
   "note": "CarGurus deal ratings read from the PKA machine (the GitHub runner gets HTTP 406). build-inventory.js uses this when its own fetch fails and only applies a rating whose cgPrice equals the DealerCenter price.",
   "by_vin": {
     "1N4AL3AP5DC227543": {
@@ -49,7 +49,7 @@
       "priceSavings": 147,
       "cgPrice": 7995,
       "imv": 8142,
-      "daysOnMarket": 13
+      "daysOnMarket": 14
     },
     "5XYZUDLB3FG235494": {
       "stock": "J10289",
@@ -65,7 +65,7 @@
       "priceSavings": 556,
       "cgPrice": 7395,
       "imv": 7951,
-      "daysOnMarket": 8
+      "daysOnMarket": 9
     },
     "JN8AF5MR5FT510459": {
       "stock": "J10288",
@@ -97,7 +97,7 @@
       "priceSavings": 329,
       "cgPrice": 12950,
       "imv": 13279,
-      "daysOnMarket": 8
+      "daysOnMarket": 9
     },
     "KNAFU4A25D5728313": {
       "stock": "J10283",
@@ -121,7 +121,7 @@
       "priceSavings": 1779,
       "cgPrice": 13895,
       "imv": 15674,
-      "daysOnMarket": 8
+      "daysOnMarket": 9
     },
     "YV4A22PK8G1072955": {
       "stock": "J10268",
