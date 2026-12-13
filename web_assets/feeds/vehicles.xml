@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-13T03:39:19.657Z</lastBuildDate>
+  <lastBuildDate>2026-12-13T06:30:24.422Z</lastBuildDate>
   <item>
     <g:id>1N4AL3AP5DC227543</g:id>
     <g:title>2013 Nissan Altima 2.5 SV</g:title>
@@ -493,6 +493,106 @@
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
       <g:identifier>JN8AF5MR5FT510459</g:identifier>
+    </g:related_product>
+  </item>
+  <item>
+    <g:id>5XYKW4A73EG445747</g:id>
+    <g:title>2014 Kia Sorento SX</g:title>
+    <g:description>2014 Kia Sorento SX: 290 hp V6, panoramic sunroof, black leather, navigation touchscreen, 25 MPG highway. White on black leather, 6 speed automatic, 3.3 liter V6. A roomy midsize SUV for families who want the loaded trim on a budget, with no dealer fees. Key features: EPA rated 18 city and 25 highway MPG, 3.3 liter direct injection V6 with 290 hp, panoramic sunroof, black leather seats, heated front seats, power driver seat, navigation with the UVO touchscreen, Infinity audio, rear view camera, push button start with smart key, dual zone automatic climate control, Bluetooth, steering wheel audio and cruise controls, alloy wheels, roof rails, and fog lights. Up to 72.5 cubic feet of cargo space with the rear seats folded and up to 3,500 lbs of towing. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
+    <g:link>https://www.maximautos.com/vehicle/2014-kia-sorento-sx-j10299</g:link>
+    <g:link_template>https://www.maximautos.com/vehicle/2014-kia-sorento-sx-j10299?store={store_code}</g:link_template>
+    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202612-842de2b68bc547aeb14fd01e71731efa.jpg</g:image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-bac3ee8dfcf349bb91120d1f03712d59.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-4ab0be9de40e4b088bd5b9f6598d379c.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-0a6c45b143464816921c3e68d4cd23d0.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-8babc2c00b16492a978b8e74ff825c17.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-555e84341a46453eb8bb77549b3588ec.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-8e3cfe9fa93c49668803e8161df32d8c.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-01c7bd8575ba42ac93a1e97a4544ccfa.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-e6694470a7fd401193019993931246b4.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-eba302c9222f4e938ae2e48b2f798b60.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-f94947e86e2746529e21083fba5ec7fd.jpg</g:additional_image_link>
+    <g:condition>used</g:condition>
+    <g:price>7995 USD</g:price>
+    <g:availability>in_stock</g:availability>
+    <g:brand>Kia</g:brand>
+    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
+    <g:excluded_destination>Shopping_ads</g:excluded_destination>
+    <g:excluded_destination>Free_listings</g:excluded_destination>
+    <g:vin>5XYKW4A73EG445747</g:vin>
+    <g:year>2014</g:year>
+    <g:model>Sorento</g:model>
+    <g:mileage>116756 Miles</g:mileage>
+    <g:store_code>08861907241419503398</g:store_code>
+    <g:vehicle_fulfillment>
+      <g:option>in_store</g:option>
+    </g:vehicle_fulfillment>
+    <g:color>White</g:color>
+    <g:trim>SX</g:trim>
+    <g:body_style>suv</g:body_style>
+    <g:custom_label_0>age_0_30</g:custom_label_0>
+    <g:custom_label_1>suv</g:custom_label_1>
+    <g:custom_label_2>price_under_8k</g:custom_label_2>
+    <g:custom_label_3>cg_fair_deal</g:custom_label_3>
+    <g:custom_label_4>two_wheel_drive</g:custom_label_4>
+    <g:question_and_answer>
+      <g:question>Is this used Kia Sorento inspected before sale?</g:question>
+      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Does this Kia Sorento come with a CARFAX report?</g:question>
+      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I get financing on this Kia Sorento?</g:question>
+      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Are there dealer fees or doc fees on this Kia Sorento?</g:question>
+      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I drive this Kia Sorento home the same day?</g:question>
+      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Is this Kia Sorento all wheel drive?</g:question>
+      <g:answer>No. This 2014 Kia Sorento SX is front wheel drive.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What transmission does this Kia Sorento have?</g:question>
+      <g:answer>This 2014 Kia Sorento SX has an automatic transmission.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What is the fuel economy of this Kia Sorento?</g:question>
+      <g:answer>EPA estimated 18 city and 25 highway MPG for this 2014 Kia Sorento SX.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>What engine is in this Kia Sorento?</g:question>
+      <g:answer>This 2014 Kia Sorento SX has a 3.3L V6 engine.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Where can I see this Kia Sorento in person?</g:question>
+      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 3 PM to 7 PM, Saturday 10 AM to 3 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
+    </g:question_and_answer>
+    <g:question_and_answer>
+      <g:question>Can I trade in my current car toward this Kia Sorento?</g:question>
+      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
+    </g:question_and_answer>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>5XYZUDLB3FG235494</g:identifier>
+    </g:related_product>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>JN8AF5MR5FT510459</g:identifier>
+    </g:related_product>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>KM8J3CA48HU259737</g:identifier>
     </g:related_product>
   </item>
   <item>

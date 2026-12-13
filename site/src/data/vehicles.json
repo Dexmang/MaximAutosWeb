@@ -1040,6 +1040,194 @@
     }
   },
   {
+    "year": 2014,
+    "make": "Kia",
+    "model": "Sorento",
+    "trim": "SX",
+    "price": 7995,
+    "mileage": 116756,
+    "exteriorColor": "White",
+    "interiorColor": "Black",
+    "engine": "3.3L V6",
+    "transmission": "Automatic",
+    "drivetrain": "FWD",
+    "fuelType": "Gasoline",
+    "bodyStyle": "SUV",
+    "bodyStyleSlug": "suvs",
+    "makeSlug": "kia",
+    "vin": "5XYKW4A73EG445747",
+    "condition": "Used",
+    "inspected": true,
+    "inspection": true,
+    "carfax": true,
+    "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
+    "stockNumber": "J10299",
+    "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202612-99431a3a8c594b9bb887c364913f9e61.jpg",
+    "photoUrls": [
+      "https://imagesdl.dealercenter.net/1289/856/202612-99431a3a8c594b9bb887c364913f9e61.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-bac3ee8dfcf349bb91120d1f03712d59.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-842de2b68bc547aeb14fd01e71731efa.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-4ab0be9de40e4b088bd5b9f6598d379c.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-0a6c45b143464816921c3e68d4cd23d0.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-8babc2c00b16492a978b8e74ff825c17.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-555e84341a46453eb8bb77549b3588ec.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-8e3cfe9fa93c49668803e8161df32d8c.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-a3191f7a133049d39ccb509978cb627b.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-01c7bd8575ba42ac93a1e97a4544ccfa.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-e6694470a7fd401193019993931246b4.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-eba302c9222f4e938ae2e48b2f798b60.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-f94947e86e2746529e21083fba5ec7fd.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-23cef130c9c54634806aeef68014c5f4.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-1bf9797762f54362a799200a4ecba9c8.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202612-5bfb5f179d144c4dacf9bbdab146c219.jpg"
+    ],
+    "photos": {
+      "exterior": 16,
+      "interior": 0,
+      "source": "dealercenter"
+    },
+    "status": "available",
+    "slug": "2014-kia-sorento-sx-j10299",
+    "dateAdded": "2026-12-13",
+    "featured": true,
+    "sortOrder": 0,
+    "dealRating": "FAIR_PRICE",
+    "priceSavings": 147,
+    "description": "2014 Kia Sorento SX: 290 hp V6, panoramic sunroof, black leather, navigation touchscreen, 25 MPG highway. White on black leather, 6 speed automatic, 3.3 liter V6. A roomy midsize SUV for families who want the loaded trim on a budget, with no dealer fees. Key features: EPA rated 18 city and 25 highway MPG, 3.3 liter direct injection V6 with 290 hp, panoramic sunroof, black leather seats, heated front seats, power driver seat, navigation with the UVO touchscreen, Infinity audio, rear view camera, push button start with smart key, dual zone automatic climate control, Bluetooth, steering wheel audio and cruise controls, alloy wheels, roof rails, and fog lights. Up to 72.5 cubic feet of cargo space with the rear seats folded and up to 3,500 lbs of towing. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
+    "highlights": [
+      "SX trim",
+      "116,756 miles",
+      "Fully inspected, free CARFAX"
+    ],
+    "features": [
+      "Heated front seats",
+      "Leather seats",
+      "Panoramic sunroof",
+      "Backup camera",
+      "Navigation",
+      "Push button start",
+      "Bluetooth",
+      "Power driver seat",
+      "Alloy wheels",
+      "Cruise control"
+    ],
+    "featureTiers": {
+      "headline": [
+        {
+          "label": "25 MPG highway",
+          "sub": "18 city, EPA estimate",
+          "icon": "local_gas_station"
+        }
+      ],
+      "love": [
+        {
+          "label": "Heated front seats",
+          "icon": "whatshot",
+          "group": "Winter ready"
+        },
+        {
+          "label": "Leather seats",
+          "icon": "chair",
+          "group": "Comfort"
+        },
+        {
+          "label": "Panoramic sunroof",
+          "icon": "wb_sunny",
+          "group": "Comfort"
+        },
+        {
+          "label": "Backup camera",
+          "icon": "photo_camera",
+          "group": "Safety"
+        },
+        {
+          "label": "Navigation",
+          "icon": "navigation",
+          "group": "Tech"
+        },
+        {
+          "label": "Push button start",
+          "icon": "power_settings_new",
+          "group": "Comfort"
+        }
+      ],
+      "comfort": [
+        "Bluetooth",
+        "Power driver seat",
+        "Alloy wheels",
+        "Cruise control"
+      ],
+      "standard": [
+        "Air conditioning",
+        "Power locks",
+        "Power mirrors",
+        "Power windows",
+        "ABS brakes",
+        "Automatic transmission",
+        "Overhead airbags",
+        "Side airbags",
+        "Traction control"
+      ],
+      "groups": {
+        "Winter ready": [
+          "Heated front seats"
+        ],
+        "Tech": [
+          "Navigation",
+          "Bluetooth"
+        ],
+        "Comfort": [
+          "Leather seats",
+          "Panoramic sunroof",
+          "Push button start",
+          "Power driver seat",
+          "Cruise control"
+        ],
+        "Safety": [
+          "Backup camera"
+        ],
+        "Wheels and exterior": [
+          "Alloy wheels"
+        ],
+        "Standard": [
+          "Air conditioning",
+          "Power locks",
+          "Power mirrors",
+          "Power windows",
+          "ABS brakes",
+          "Automatic transmission",
+          "Overhead airbags",
+          "Side airbags",
+          "Traction control"
+        ]
+      }
+    },
+    "mpg": "18 city / 25 hwy",
+    "mpgCity": 18,
+    "mpgHwy": 25,
+    "winter": {
+      "have": [
+        {
+          "key": "heated_front",
+          "label": "Heated front seats",
+          "icon": "whatshot"
+        }
+      ],
+      "count": 1,
+      "total": 6,
+      "extras": [
+        {
+          "key": "fog_led",
+          "label": "Fog lamps",
+          "icon": "flare"
+        }
+      ]
+    },
+    "photoPrefix": "2014-kia-sorento-sx",
+    "photoPath": "",
+    "dealerCenterUrl": ""
+  },
+  {
     "year": 2015,
     "make": "Hyundai",
     "model": "Santa Fe Sport",
