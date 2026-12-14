@@ -1,6 +1,6 @@
 {
   "source": "pka_hub.db ma_vehicles",
-  "generated_at": "2026-12-13T17:30:04.924Z",
+  "generated_at": "2026-12-14T00:30:04.730Z",
   "by_vin": {
     "WA1L2AFP8GA046658": {
       "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202605-5a3a7b53ec574aeeb79048aec9ba6173/202604-6e50c97293ab4318bea70628625c02b9.jpg",
@@ -2089,14 +2089,12 @@
         "https://imagesdl.dealercenter.net/1289/856/202612-8e3cfe9fa93c49668803e8161df32d8c.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-a3191f7a133049d39ccb509978cb627b.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-01c7bd8575ba42ac93a1e97a4544ccfa.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-e6694470a7fd401193019993931246b4.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-eba302c9222f4e938ae2e48b2f798b60.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-f94947e86e2746529e21083fba5ec7fd.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-23cef130c9c54634806aeef68014c5f4.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-1bf9797762f54362a799200a4ecba9c8.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-5bfb5f179d144c4dacf9bbdab146c219.jpg"
       ],
-      "count": 16
+      "count": 14
     }
   }
 }

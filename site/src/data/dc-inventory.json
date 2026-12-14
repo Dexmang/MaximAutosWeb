@@ -1,6 +1,6 @@
 {
   "source": "pka_hub.db ma_vehicles + vPIC",
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-14",
   "by_vin": {
     "1N4AL3AP5DC227543": {
       "year": 2013,
@@ -190,7 +190,7 @@
       "make": "Nissan",
       "model": "Sentra",
       "trim": "SR",
-      "price": 7450,
+      "price": 6995,
       "mileage": 102445,
       "exteriorColor": "Blue",
       "interiorColor": "Black",
@@ -398,7 +398,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "trim": "SE 4MOTION",
-      "price": 15950,
+      "price": 14895,
       "mileage": 58406,
       "exteriorColor": "Black",
       "interiorColor": "Gray",
@@ -1077,15 +1077,13 @@
         "https://imagesdl.dealercenter.net/1289/856/202612-8e3cfe9fa93c49668803e8161df32d8c.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-a3191f7a133049d39ccb509978cb627b.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-01c7bd8575ba42ac93a1e97a4544ccfa.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-e6694470a7fd401193019993931246b4.jpg",
-        "https://imagesdl.dealercenter.net/1289/856/202612-eba302c9222f4e938ae2e48b2f798b60.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-f94947e86e2746529e21083fba5ec7fd.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-23cef130c9c54634806aeef68014c5f4.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-1bf9797762f54362a799200a4ecba9c8.jpg",
         "https://imagesdl.dealercenter.net/1289/856/202612-5bfb5f179d144c4dacf9bbdab146c219.jpg"
       ],
       "photos": {
-        "exterior": 16,
+        "exterior": 14,
         "interior": 0,
         "source": "dealercenter"
       },
@@ -1094,8 +1092,8 @@
       "dateAdded": "2026-12-13",
       "featured": true,
       "sortOrder": 0,
-      "dealRating": "",
-      "priceSavings": 0,
+      "dealRating": "FAIR_PRICE",
+      "priceSavings": 147,
       "description": "2014 Kia Sorento SX: 290 hp V6, panoramic sunroof, black leather, navigation touchscreen, 25 MPG highway. White on black leather, 6 speed automatic, 3.3 liter V6. A roomy midsize SUV for families who want the loaded trim on a budget, with no dealer fees. Key features: EPA rated 18 city and 25 highway MPG, 3.3 liter direct injection V6 with 290 hp, panoramic sunroof, black leather seats, heated front seats, power driver seat, navigation with the UVO touchscreen, Infinity audio, rear view camera, push button start with smart key, dual zone automatic climate control, Bluetooth, steering wheel audio and cruise controls, alloy wheels, roof rails, and fog lights. Up to 72.5 cubic feet of cargo space with the rear seats folded and up to 3,500 lbs of towing. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
       "highlights": [
         "SX trim",
