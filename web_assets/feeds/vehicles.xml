@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-14T00:00:17.331Z</lastBuildDate>
+  <lastBuildDate>2026-12-14T00:30:15.869Z</lastBuildDate>
   <item>
     <g:id>1N4AL3AP5DC227543</g:id>
     <g:title>2013 Nissan Altima 2.5 SV</g:title>
@@ -123,7 +123,7 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-7ae388dcb0ac45e8bf50c0c3088b0899.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-11ac50e86f8947588c295189544d4917.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>7450 USD</g:price>
+    <g:price>6995 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Nissan</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -143,7 +143,7 @@
     <g:custom_label_0>age_31_60</g:custom_label_0>
     <g:custom_label_1>sedan</g:custom_label_1>
     <g:custom_label_2>price_under_8k</g:custom_label_2>
-    <g:custom_label_3>cg_unrated</g:custom_label_3>
+    <g:custom_label_3>cg_good_deal</g:custom_label_3>
     <g:custom_label_4>two_wheel_drive</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Nissan Sentra inspected before sale?</g:question>
@@ -223,7 +223,7 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-b503704664f243ecbac0311690d4f5a3.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-4a61e1676ab04874b4c0fbda1290557a.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>15950 USD</g:price>
+    <g:price>14895 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Volkswagen</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -509,9 +509,9 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-555e84341a46453eb8bb77549b3588ec.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-8e3cfe9fa93c49668803e8161df32d8c.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-01c7bd8575ba42ac93a1e97a4544ccfa.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-e6694470a7fd401193019993931246b4.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-eba302c9222f4e938ae2e48b2f798b60.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-f94947e86e2746529e21083fba5ec7fd.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-23cef130c9c54634806aeef68014c5f4.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-1bf9797762f54362a799200a4ecba9c8.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
     <g:price>7995 USD</g:price>
     <g:availability>in_stock</g:availability>
@@ -977,7 +977,7 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KM8J3CAL2MU288555</g:identifier>
+      <g:identifier>3VVVX7B25RM005747</g:identifier>
     </g:related_product>
   </item>
   <item>
