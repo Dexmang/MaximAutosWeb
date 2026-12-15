@@ -1,6 +1,6 @@
 {
   "source": "pka_hub.db ma_vehicles + vPIC",
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "by_vin": {
     "1N4AL3AP5DC227543": {
       "year": 2013,
@@ -462,6 +462,7 @@
       ],
       "features": [
         "All wheel drive",
+        "Remote start",
         "Heated steering wheel",
         "Panoramic sunroof",
         "Blind spot monitor",
@@ -481,6 +482,11 @@
           }
         ],
         "love": [
+          {
+            "label": "Remote start",
+            "icon": "key",
+            "group": "Winter ready"
+          },
           {
             "label": "Heated steering wheel",
             "icon": "thermostat",
@@ -507,6 +513,7 @@
         "groups": {
           "Winter ready": [
             "All wheel drive",
+            "Remote start",
             "Heated steering wheel"
           ],
           "Comfort": [
@@ -529,6 +536,11 @@
             "icon": "ac_unit"
           },
           {
+            "key": "remote_start",
+            "label": "Remote start",
+            "icon": "key"
+          },
+          {
             "key": "heated_wheel",
             "label": "Heated steering wheel",
             "icon": "thermostat"
@@ -539,7 +551,7 @@
             "icon": "landscape"
           }
         ],
-        "count": 3,
+        "count": 4,
         "total": 6,
         "extras": [
           {
