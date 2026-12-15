@@ -289,7 +289,7 @@ function buildQuestionAnswers(v, title) {
   pairs.push(
     {
       q: `Where can I see this ${mm} in person?`,
-      a: `At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 3 PM to 7 PM, Saturday 10 AM to 3 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.`,
+      a: `At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 1 PM to 7 PM, Saturday 10 AM to 5 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.`,
     },
     {
       q: `Can I trade in my current car toward this ${mm}?`,

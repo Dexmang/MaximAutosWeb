@@ -3,12 +3,12 @@
   "timezone": "America/Chicago",
   "week": {
     "sun": { "state": "closed" },
-    "mon": { "state": "open", "opens": "15:00", "closes": "19:00" },
-    "tue": { "state": "open", "opens": "15:00", "closes": "19:00" },
+    "mon": { "state": "open", "opens": "13:00", "closes": "19:00" },
+    "tue": { "state": "open", "opens": "13:00", "closes": "19:00" },
     "wed": { "state": "appointment" },
-    "thu": { "state": "open", "opens": "15:00", "closes": "19:00" },
-    "fri": { "state": "open", "opens": "15:00", "closes": "19:00" },
-    "sat": { "state": "open", "opens": "10:00", "closes": "15:00" }
+    "thu": { "state": "open", "opens": "13:00", "closes": "19:00" },
+    "fri": { "state": "open", "opens": "13:00", "closes": "19:00" },
+    "sat": { "state": "open", "opens": "10:00", "closes": "17:00" }
   },
   "special": {
     "2026-11-26": { "state": "closed", "label": "Thanksgiving" },

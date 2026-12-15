@@ -8,7 +8,7 @@
 
 > Maxim Autos is a used car dealer in Skokie, Illinois. No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. {{reviews.ratingText}} from {{reviews.count}} reviews. {{inventory.stock}}, priced {{price.band}}.
 
-Key facts: Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077. (847) 510-8947, call or text. Illinois Secretary of State Class D Used Vehicle Dealer, license DL7667. Hours: Monday, Tuesday, Thursday, and Friday 3pm to 7pm; Saturday 10am to 3pm; Wednesday by appointment; Sunday closed. Inventory is managed in DealerCenter, the dealership system of record, and this site updates from that live feed several times a day. The site is available in English and in Spanish at https://www.maximautos.com/es.
+Key facts: Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077. (847) 510-8947, call or text. Illinois Secretary of State Class D Used Vehicle Dealer, license DL7667. Hours: Monday, Tuesday, Thursday, and Friday 1pm to 7pm; Saturday 10am to 5pm; Wednesday by appointment; Sunday closed. Inventory is managed in DealerCenter, the dealership system of record, and this site updates from that live feed several times a day. The site is available in English and in Spanish at https://www.maximautos.com/es.
 
 Every car inspected. Every price transparent. Every car documented.
 
