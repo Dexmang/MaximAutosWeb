@@ -1,22 +1,22 @@
 {
   "source": "https://www.cargurus.com/Cars/m-Maxim-Autos-sp457703",
-  "fetchedAt": "2026-12-15T23:00:04Z",
+  "fetchedAt": "2026-12-15T23:30:04Z",
   "note": "CarGurus deal ratings read from the PKA machine (the GitHub runner gets HTTP 406). build-inventory.js uses this when its own fetch fails and only applies a rating whose cgPrice equals the DealerCenter price.",
   "by_vin": {
     "1N4AL3AP5DC227543": {
       "stock": "J10284",
       "dealRating": "GOOD_PRICE",
-      "priceSavings": 761,
+      "priceSavings": 925,
       "cgPrice": 6850,
-      "imv": 7611,
+      "imv": 7775,
       "daysOnMarket": 39
     },
     "3N1AB7APXEY279332": {
       "stock": "J10279",
-      "dealRating": "GOOD_PRICE",
-      "priceSavings": 418,
+      "dealRating": "FAIR_PRICE",
+      "priceSavings": -23,
       "cgPrice": 6995,
-      "imv": 7413,
+      "imv": 6972,
       "daysOnMarket": 49
     },
     "3VVVX7B25RM005747": {
@@ -86,9 +86,9 @@
     "KM8J3CA48HU259737": {
       "stock": "J10277",
       "dealRating": "GOOD_PRICE",
-      "priceSavings": 1114,
+      "priceSavings": 1154,
       "cgPrice": 10350,
-      "imv": 11464,
+      "imv": 11504,
       "daysOnMarket": 49
     },
     "KM8J3CAL2MU288555": {
@@ -102,17 +102,17 @@
     "KNAFU4A25D5728313": {
       "stock": "J10283",
       "dealRating": "GOOD_PRICE",
-      "priceSavings": 491,
+      "priceSavings": 940,
       "cgPrice": 5900,
-      "imv": 6391,
+      "imv": 6840,
       "daysOnMarket": 39
     },
     "WAUGFAFC8GN006353": {
       "stock": "J10282",
       "dealRating": "GOOD_PRICE",
-      "priceSavings": 1194,
+      "priceSavings": 910,
       "cgPrice": 10450,
-      "imv": 11644,
+      "imv": 11360,
       "daysOnMarket": 38
     },
     "WDCTG4GB6JJ407110": {
@@ -125,10 +125,10 @@
     },
     "YV4A22PK8G1072955": {
       "stock": "J10268",
-      "dealRating": "GOOD_PRICE",
-      "priceSavings": 384,
+      "dealRating": "FAIR_PRICE",
+      "priceSavings": 132,
       "cgPrice": 13395,
-      "imv": 13779,
+      "imv": 13527,
       "daysOnMarket": 53
     }
   }
