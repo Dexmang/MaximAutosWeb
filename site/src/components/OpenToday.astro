@@ -4,16 +4,16 @@
  *
  * WHY (Jerry, 2026-11-26)
  * The hours lived in the footer and low in the sidebar. 55 of 71 shoppers in 30 days wrote
- * outside posted hours, and the lot is open 21 hours a week. A buyer deciding whether to
+ * outside posted hours, and the lot was open 21 hours a week then (31 since 2026-12-15). A buyer deciding whether to
  * drive over should not have to hunt for that.
  *
  * WHAT IT SAYS
  *   Open now until 7 PM.                          during open hours
- *   Open today 3 to 7 PM.                         before opening on an open day
- *   Closed for today. Opens tomorrow 3 PM.        after closing
+ *   Open today 1 to 7 PM.                         before opening on an open day
+ *   Closed for today. Opens tomorrow 1 PM.        after closing
  *   By appointment today. Text Jerry to set a time.   Wednesday
- *   Closed today. Opens Mon 3 PM.                 Sunday
- *   Closed today for Thanksgiving. Opens Fri 3 PM.    a dated closure in hours.json
+ *   Closed today. Opens Mon 1 PM.                 Sunday
+ *   Closed today for Thanksgiving. Opens Fri 1 PM.    a dated closure in hours.json
  *   Holiday hours today. Call or text before you come.   a holiday not yet confirmed
  *
  * RULES
@@ -41,13 +41,13 @@ const fmt = (hm: string) => {
   const h12 = ((h + 11) % 12) + 1;
   return `${m ? `${h12}:${String(m).padStart(2, '0')}` : h12} ${h >= 12 ? 'PM' : 'AM'}`;
 };
-// "3 to 7 PM" when both ends share AM or PM, "10 AM to 3 PM" when they do not.
+// "1 to 7 PM" when both ends share AM or PM, "10 AM to 5 PM" when they do not.
 const range = (o: string, c: string) => {
   const a = fmt(o), b = fmt(c);
   return a.slice(-2) === b.slice(-2) ? `${a.slice(0, -3)} to ${b}` : `${a} to ${b}`;
 };
 // Fallback for a visitor without script: the weekly table in one line, days with the same
-// hours grouped. "Mon, Tue, Thu, Fri 3 to 7 PM · Sat 10 AM to 3 PM".
+// hours grouped. "Mon, Tue, Thu, Fri 1 to 7 PM · Sat 10 AM to 5 PM".
 const groups = new Map<string, string[]>();
 for (const d of ORDER) {
   const day = (hours.week as any)[d];
