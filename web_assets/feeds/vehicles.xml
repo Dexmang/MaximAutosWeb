@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-16T00:00:13.417Z</lastBuildDate>
+  <lastBuildDate>2026-12-16T00:04:41.983Z</lastBuildDate>
   <item>
     <g:id>1N4AL3AP5DC227543</g:id>
     <g:title>2013 Nissan Altima 2.5 SV</g:title>
@@ -297,12 +297,12 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WDCTG4GB6JJ407110</g:identifier>
+      <g:identifier>YV4A22PK8G1072955</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>YV4A22PK8G1072955</g:identifier>
+      <g:identifier>KM8J3CAL2MU288555</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -967,17 +967,17 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WDCTG4GB6JJ407110</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
       <g:identifier>YV4A22PK8G1072955</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
       <g:identifier>3VVVX7B25RM005747</g:identifier>
+    </g:related_product>
+    <g:related_product>
+      <g:relationship_type>substitute</g:relationship_type>
+      <g:identifier_type>id</g:identifier_type>
+      <g:identifier>KM8J3CAL2MU288555</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -1172,12 +1172,12 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WDCTG4GB6JJ407110</g:identifier>
+      <g:identifier>JTEZT14R470027866</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>JTEZT14R470027866</g:identifier>
+      <g:identifier>3VVVX7B25RM005747</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -1381,106 +1381,6 @@
     </g:related_product>
   </item>
   <item>
-    <g:id>WDCTG4GB6JJ407110</g:id>
-    <g:title>2018 Mercedes-Benz GLA250 GLA 250 4MATIC</g:title>
-    <g:description>2018 Mercedes-Benz GLA 250 4MATIC: panoramic sunroof, all wheel drive, heated front seats, Apple CarPlay, 31 MPG highway. White on black leatherette, 7 speed dual clutch automatic, 2.0 liter turbocharged four cylinder with 208 hp. A compact luxury SUV with sporty handling and winter confidence at a value price, with no dealer fees. Key features: 4MATIC all wheel drive, EPA rated 23 city and 31 highway MPG, panoramic sunroof, heated front seats, power seats with memory, leatherette upholstery, Apple CarPlay, Bluetooth, rear view camera, power liftgate, turbocharged engine with 258 lb ft of torque, alloy wheels with run flat tires, and cruise control. A compact footprint makes it easy to park in the city and sure footed in snow. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
-    <g:link>https://www.maximautos.com/vehicle/2018-mercedes-benz-gla250-gla-250-4matic-j10298</g:link>
-    <g:link_template>https://www.maximautos.com/vehicle/2018-mercedes-benz-gla250-gla-250-4matic-j10298?store={store_code}</g:link_template>
-    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202612-31d6fb6b682648dfa1a1fca097f8d549.jpg</g:image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-08d46938c1a142fe979563cffbf16bbf.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-8ac32f769cc648f1b8986e2a67912280.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-ac09b954a62a44c58a9b9de29ce04d34.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-d386e66d1b3f42fdac6602bfb6ef28a9.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-c540b0780aeb46288ab59f94c43ed99f.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-29145424960548fe91de99c436a7f3cf.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-a69e1550d9ac4785b7046406efab10a7.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-efa93ba13ef34fb18dc0fd77ac7d20e9.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-74a23741e163450485e9fbb4926e9f3a.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-875edd1df4144fd78511b1d6e1771b3f.jpg</g:additional_image_link>
-    <g:condition>used</g:condition>
-    <g:price>13895 USD</g:price>
-    <g:availability>in_stock</g:availability>
-    <g:brand>Mercedes-Benz</g:brand>
-    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
-    <g:excluded_destination>Shopping_ads</g:excluded_destination>
-    <g:excluded_destination>Free_listings</g:excluded_destination>
-    <g:vin>WDCTG4GB6JJ407110</g:vin>
-    <g:year>2018</g:year>
-    <g:model>GLA250</g:model>
-    <g:mileage>56854 Miles</g:mileage>
-    <g:store_code>08861907241419503398</g:store_code>
-    <g:vehicle_fulfillment>
-      <g:option>in_store</g:option>
-    </g:vehicle_fulfillment>
-    <g:color>White</g:color>
-    <g:trim>GLA 250 4MATIC</g:trim>
-    <g:body_style>suv</g:body_style>
-    <g:custom_label_0>age_0_30</g:custom_label_0>
-    <g:custom_label_1>suv</g:custom_label_1>
-    <g:custom_label_2>price_12k_plus</g:custom_label_2>
-    <g:custom_label_3>cg_great_deal</g:custom_label_3>
-    <g:custom_label_4>awd_4wd</g:custom_label_4>
-    <g:question_and_answer>
-      <g:question>Is this used Mercedes-Benz GLA250 inspected before sale?</g:question>
-      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Does this Mercedes-Benz GLA250 come with a CARFAX report?</g:question>
-      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I get financing on this Mercedes-Benz GLA250?</g:question>
-      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Are there dealer fees or doc fees on this Mercedes-Benz GLA250?</g:question>
-      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I drive this Mercedes-Benz GLA250 home the same day?</g:question>
-      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Is this Mercedes-Benz GLA250 all wheel drive?</g:question>
-      <g:answer>Yes. This 2018 Mercedes-Benz GLA250 GLA 250 4MATIC is all wheel drive (AWD).</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What transmission does this Mercedes-Benz GLA250 have?</g:question>
-      <g:answer>This 2018 Mercedes-Benz GLA250 GLA 250 4MATIC has an automatic transmission.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What is the fuel economy of this Mercedes-Benz GLA250?</g:question>
-      <g:answer>EPA estimated 23 city and 31 highway MPG for this 2018 Mercedes-Benz GLA250 GLA 250 4MATIC.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What engine is in this Mercedes-Benz GLA250?</g:question>
-      <g:answer>This 2018 Mercedes-Benz GLA250 GLA 250 4MATIC has a 208 hp 2.0L I4 engine.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Where can I see this Mercedes-Benz GLA250 in person?</g:question>
-      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 1 PM to 7 PM, Saturday 10 AM to 5 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I trade in my current car toward this Mercedes-Benz GLA250?</g:question>
-      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
-    </g:question_and_answer>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>JTEZT14R470027866</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>YV4A22PK8G1072955</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KM8J3CAL2MU288555</g:identifier>
-    </g:related_product>
-  </item>
-  <item>
     <g:id>YV4A22PK8G1072955</g:id>
     <g:title>2016 Volvo XC90 T6 Momentum</g:title>
     <g:description>2016 Volvo XC90 T6 Momentum AWD: 316 horsepower supercharged and turbocharged 2.0 liter, all wheel drive, seven seats, leather, panoramic sunroof, heated steering wheel, navigation, adaptive cruise control. Gray on black, 8 speed Geartronic automatic, 2.0L T6. The three row Volvo with Scandinavian design and the safety technology families want, with no dealer fees. Key features: 2.0 liter T6 with a supercharger and a turbocharger making 316 horsepower and 295 lb-ft of torque, 8 speed Geartronic automatic, all wheel drive, leather seating for seven with a fold away third row, panoramic sunroof, heated front seats, heated steering wheel, memory driver seat, head up display, 9 inch vertical touchscreen with navigation, Bluetooth and satellite radio ready, blind spot monitor, lane departure warning, adaptive cruise control, front and rear parking sensors, rear view camera, power liftgate, rear air conditioning, Thor&apos;s hammer LED running lights, smart key with push button start, alloy wheels. 20 city and 25 highway from a four cylinder in a full size three row SUV. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today No dealer fees, transparent all in pricing Financing for all credit levels Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore. Call or text (847) 510-8947 for a same day appointment. Every car inspected. Every price transparent. Every car documented.</g:description>
@@ -1572,12 +1472,12 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WDCTG4GB6JJ407110</g:identifier>
+      <g:identifier>JTEZT14R470027866</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>JTEZT14R470027866</g:identifier>
+      <g:identifier>3VVVX7B25RM005747</g:identifier>
     </g:related_product>
   </item>
 </channel>
