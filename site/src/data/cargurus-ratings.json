@@ -1,6 +1,6 @@
 {
   "source": "https://www.cargurus.com/Cars/m-Maxim-Autos-sp457703",
-  "fetchedAt": "2026-12-18T00:00:04Z",
+  "fetchedAt": "2026-12-18T00:30:03Z",
   "note": "CarGurus deal ratings read from the PKA machine (the GitHub runner gets HTTP 406). build-inventory.js uses this when its own fetch fails and only applies a rating whose cgPrice equals the DealerCenter price.",
   "by_vin": {
     "1N4AL3AP5DC227543": {
@@ -9,7 +9,7 @@
       "priceSavings": 925,
       "cgPrice": 6850,
       "imv": 7775,
-      "daysOnMarket": 41
+      "daysOnMarket": 42
     },
     "3N1AB7APXEY279332": {
       "stock": "J10279",
@@ -29,7 +29,7 @@
     },
     "3VW217AU4GM047262": {
       "stock": "J10291",
-      "dealRating": "FAIR_PRICE",
+      "dealRating": "GOOD_PRICE",
       "priceSavings": 725,
       "cgPrice": 8950,
       "imv": 9675,
@@ -57,11 +57,11 @@
       "priceSavings": 700,
       "cgPrice": 9895,
       "imv": 10595,
-      "daysOnMarket": 27
+      "daysOnMarket": 28
     },
     "JM1DE1LY2E0176310": {
       "stock": "J10296",
-      "dealRating": "FAIR_PRICE",
+      "dealRating": "GOOD_PRICE",
       "priceSavings": 1171,
       "cgPrice": 6950,
       "imv": 8121,
@@ -105,7 +105,7 @@
       "priceSavings": 940,
       "cgPrice": 5900,
       "imv": 6840,
-      "daysOnMarket": 41
+      "daysOnMarket": 42
     },
     "WAUGFAFC8GN006353": {
       "stock": "J10282",
