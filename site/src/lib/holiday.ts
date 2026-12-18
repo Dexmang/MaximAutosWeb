@@ -8,7 +8,7 @@
 // To see another build date locally: HOLIDAY_DATE=2026-12-24 npm run build
 import cfg from '../data/holiday.json';
 
-export interface HolidayPeriod { from: string; to: string; santa: boolean; en: string; es: string }
+export interface HolidayPeriod { from: string; to: string; santa: boolean; en: string; es: string; en_note: string; es_note: string }
 
 export const holidayPeriods = cfg.periods as HolidayPeriod[];
 
@@ -18,7 +18,8 @@ function chicagoToday(): string {
   return `${pick('year')}-${pick('month')}-${pick('day')}`;
 }
 
-const today = process.env.HOLIDAY_DATE || chicagoToday();
+/** Build date in Chicago, YYYY-MM-DD. */
+export const today = process.env.HOLIDAY_DATE || chicagoToday();
 
 /** False once the last period is over: the pages then carry none of this. */
 export const holidayOn = holidayPeriods.some(p => today <= p.to);

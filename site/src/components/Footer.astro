@@ -1,5 +1,6 @@
 ---
 import suburbs from '../data/suburbs.json';
+import { holidayRows } from '../lib/holiday-hours';
 import inventoryMeta from '../data/inventory-meta.json';
 import Icon from './Icon.astro';
 
@@ -183,6 +184,12 @@ const labels = isSpanish
           <span>{labels.days4}</span>
           <span class="text-white font-medium">{labels.closed}</span>
         </div>
+        {holidayRows(lang === 'es' ? 'es' : 'en').map(r => (
+          <div class="flex justify-between gap-3 border-b border-white/5 pb-2">
+            <span class="text-white">{r.day}</span>
+            <span class="text-white font-medium whitespace-nowrap">{r.time}</span>
+          </div>
+        ))}
         <p class="mt-6 text-white/60 font-semibold italic text-sm">{labels.afterHours}</p>
       </div>
     </div>

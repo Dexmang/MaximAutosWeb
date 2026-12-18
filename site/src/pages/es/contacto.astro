@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { holidayRows } from '../../lib/holiday-hours';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import reviewsMeta from '../../data/reviews_meta.json';
@@ -95,6 +96,12 @@ const hours = [
                     <td class:list={['px-5 py-3 text-right', row.time === 'Cerrado' ? 'text-gray-400 font-medium' : 'text-gray-700']}>
                       {row.time}
                     </td>
+                  </tr>
+                ))}
+                {holidayRows('es').map(r => (
+                  <tr class="border-b border-gray-100 last:border-0 bg-orange/5">
+                    <td class="px-5 py-3 font-semibold text-navy">{r.day}</td>
+                    <td class="px-5 py-3 text-right font-semibold text-navy">{r.time}</td>
                   </tr>
                 ))}
               </tbody>
