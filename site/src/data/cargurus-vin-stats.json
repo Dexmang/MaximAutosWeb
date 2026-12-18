@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T00:00:17.233Z",
+  "last_updated": "2026-12-18T00:30:25.097Z",
   "period_start": "2026-12-11",
   "period_end": "2026-12-18",
   "by_vin": {
@@ -15,7 +15,7 @@
     "5N1AZ2MH6FN251280": {
       "srp_views": 265,
       "vdp_views": 15,
-      "leads_email": 1,
+      "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 1,
@@ -64,7 +64,7 @@
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,
-      "map_clicks": 1
+      "map_clicks": 0
     },
     "WAUGFAFC8GN006353": {
       "srp_views": 828,
@@ -87,10 +87,10 @@
     "JTEZT14R470027866": {
       "srp_views": 2141,
       "vdp_views": 215,
-      "leads_email": 3,
+      "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
-      "website_clicks": 2,
+      "website_clicks": 0,
       "map_clicks": 0
     },
     "5XYKW4A73EG445747": {
