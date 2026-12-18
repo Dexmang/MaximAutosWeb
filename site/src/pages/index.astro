@@ -11,6 +11,7 @@ import reviews from '../data/reviews.json';
 import { heroName } from '../lib/hero-season';
 import Holiday from '../components/Holiday.astro';
 import { santaToday } from '../lib/holiday';
+import { holidaySchema } from '../lib/holiday-hours';
 import { FEE_LIST, SIGN_LINE, notEven } from '../lib/fee-copy';
 import OtdEstimate from '../components/OtdEstimate.astro';
 import reviewsMeta from '../data/reviews_meta.json';
@@ -93,7 +94,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
       },
       "openingHoursSpecification": [
         { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Thursday","Friday"], "opens": "13:00", "closes": "19:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "17:00" }
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "17:00" },
+        ...holidaySchema
       ],
       "priceRange": facts.inventory.priceRange,
       "aggregateRating": {

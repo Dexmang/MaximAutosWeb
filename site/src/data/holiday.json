@@ -1,8 +1,9 @@
 {
-  "_how": "Holiday look of the two home pages (/ and /es), by date, Chicago time, both dates included. Read by src/lib/holiday.ts and components/Holiday.astro. The visitor's browser picks the period, so a greeting changes and the whole look ends at midnight without a build; the first build after the last date drops the code from the pages. To end it early, set the last 'to' to yesterday, or empty the periods list. Full years on purpose: nothing comes back next December unless new dates are written here. To tell shoppers about a closure, add it to the greeting in both languages and set the same days in hours.json.",
+  "_how": "Holiday look of the two home pages (/ and /es), by date, Chicago time, both dates included. Read by src/lib/holiday.ts and components/Holiday.astro. The visitor's browser picks the period, so a greeting changes and the whole look ends at midnight without a build; the first build after the last date drops the code from the pages. To end it early, set the last 'to' to yesterday, or empty the periods list. Full years on purpose: nothing comes back next December unless new dates are written here. Closures go in en_note and es_note, which print in plain type after the greeting; set the same days in hours.json.",
   "periods": [
-    { "from": "2026-12-18", "to": "2026-12-23", "santa": false, "en": "Happy holidays from Maxim Autos.", "es": "Felices fiestas de parte de Maxim Autos." },
-    { "from": "2026-12-24", "to": "2026-12-25", "santa": true, "en": "Merry Christmas from Maxim Autos.", "es": "Feliz Navidad de parte de Maxim Autos." },
-    { "from": "2026-12-26", "to": "2027-01-03", "santa": false, "en": "Happy New Year from Maxim Autos.", "es": "Feliz Año Nuevo de parte de Maxim Autos." }
+    { "from": "2026-12-18", "to": "2026-12-23", "santa": false, "en": "Happy holidays from Maxim Autos.", "en_note": "Closed Dec 25 and Jan 1.", "es": "Felices fiestas de parte de Maxim Autos.", "es_note": "Cerramos el 25 dic. y el 1 ene." },
+    { "from": "2026-12-24", "to": "2026-12-25", "santa": true, "en": "Merry Christmas from Maxim Autos.", "en_note": "Open Dec 24, 1 to 7 PM. Closed Dec 25.", "es": "Feliz Navidad de parte de Maxim Autos.", "es_note": "El 24 abrimos de 1 a 7 PM. El 25 cerramos." },
+    { "from": "2026-12-26", "to": "2027-01-01", "santa": false, "en": "Happy New Year from Maxim Autos.", "en_note": "Closed Jan 1.", "es": "Feliz Año Nuevo de parte de Maxim Autos.", "es_note": "Cerramos el 1 de enero." },
+    { "from": "2027-01-02", "to": "2027-01-03", "santa": false, "en": "Happy New Year from Maxim Autos.", "en_note": "", "es": "Feliz Año Nuevo de parte de Maxim Autos.", "es_note": "" }
   ]
 }
