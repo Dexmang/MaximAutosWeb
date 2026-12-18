@@ -1,0 +1,8 @@
+{
+  "_how": "Holiday look of the two home pages (/ and /es), by date, Chicago time, both dates included. Read by src/lib/holiday.ts and components/Holiday.astro. The visitor's browser picks the period, so a greeting changes and the whole look ends at midnight without a build; the first build after the last date drops the code from the pages. To end it early, set the last 'to' to yesterday, or empty the periods list. Full years on purpose: nothing comes back next December unless new dates are written here. To tell shoppers about a closure, add it to the greeting in both languages and set the same days in hours.json.",
+  "periods": [
+    { "from": "2026-12-18", "to": "2026-12-23", "santa": false, "en": "Happy holidays from Maxim Autos.", "es": "Felices fiestas de parte de Maxim Autos." },
+    { "from": "2026-12-24", "to": "2026-12-25", "santa": true, "en": "Merry Christmas from Maxim Autos.", "es": "Feliz Navidad de parte de Maxim Autos." },
+    { "from": "2026-12-26", "to": "2027-01-03", "santa": false, "en": "Happy New Year from Maxim Autos.", "es": "Feliz Año Nuevo de parte de Maxim Autos." }
+  ]
+}
