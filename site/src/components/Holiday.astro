@@ -1,11 +1,14 @@
 ---
 /**
- * Holiday: the temporary holiday look of the home page hero (Jerry, 2026-12-18).
- * String lights, a snow line and a greeting; on December 24 and 25 a Santa as well.
+ * Holiday: the temporary holiday look of the whole site (Jerry, 2026-12-18).
+ * The home page hero has string lights, a snow line and a greeting; on December 24 and 25 a
+ * Santa as well.
  *
- * Home pages only, on purpose: on a vehicle page the lights covered the car photo.
+ * Every other page has a slim band instead (part "band", placed by Layout.astro under the trust
+ * strip): lights, the greeting and, on his two days, a small Santa. It has its own height,
+ * because lights hung over a vehicle page covered the car photo. It brings its own styles.
  *
- * Four parts, because the pieces sit in different places of the hero:
+ * On the home pages, four parts, because the pieces sit in different places of the hero:
  *   scene     first child of the hero section: styles, the date script, lights, snow line
  *   sky       in the photo box, before the review card: snow flakes and the large Santa (lg up)
  *   santa     first in the text column: the small Santa (below lg)
@@ -25,7 +28,7 @@ import flakes from '../assets/holiday/flakes.svg?raw';
 import drift from '../assets/holiday/drift.svg?raw';
 
 interface Props {
-  part: 'scene' | 'sky' | 'santa' | 'greeting';
+  part: 'scene' | 'sky' | 'santa' | 'greeting' | 'band';
   lang?: 'en' | 'es';
 }
 const { part, lang = 'en' } = Astro.props;
@@ -34,9 +37,23 @@ const uri = (svg: string) => `url("data:image/svg+xml,${encodeURIComponent(svg.t
 const on = 'html[data-holiday]';
 const santa = 'html[data-holiday-santa]';
 
-const css = `
+const shared = `
 [data-hol]{display:none;pointer-events:none}
 ${holidayPeriods.map((_, i) => `html[data-holiday="${i}"] [data-hol="msg-${i}"]`).join(',')}{display:block}
+`;
+const bandCss = `${shared}
+${on} [data-hol="band"]{display:flex;align-items:flex-end;justify-content:center;gap:8px;padding:31px 12px 8px;text-align:center;background:#0a2540 ${uri(lights)} repeat-x center top}
+[data-hol="band"] p{font-size:13.5px;line-height:18px;color:#fff;font-weight:700}
+[data-hol="band"] p span{display:block;font-weight:400}
+${santa} [data-hol="santa-band"]{display:block;flex:none;width:74px;aspect-ratio:330/249;margin:-30px 0 -8px;background:url("${base}/brand/holiday/santa-phone.webp") center/100% 100% no-repeat}
+@media(min-width:768px){
+[data-hol="band"] p{font-size:15px;line-height:20px}
+[data-hol="band"] p span{display:inline}
+${santa} [data-hol="santa-band"]{width:78px;margin-left:6px}
+}
+`.replace(/\n/g, '');
+
+const css = `${shared}
 ${on} [data-hol-line]{display:none}
 ${on} [data-hol-hero]{position:relative}
 ${on} [data-hol="lights"]{display:block;position:absolute;top:0;left:0;right:0;height:34px;z-index:5;background:${uri(lights)} repeat-x center top}
@@ -71,9 +88,9 @@ ${santa} [data-hol="santa-desk"]{display:block;position:absolute;right:18px;bott
 
 const dates = holidayPeriods.map(p => [p.from, p.to, p.santa ? 1 : 0]);
 ---
-{holidayOn && part === 'scene' && (
+{holidayOn && (part === 'scene' || part === 'band') && (
   <>
-    <style is:inline set:html={css}></style>
+    <style is:inline set:html={part === 'band' ? bandCss : css}></style>
     <script is:inline define:vars={{ dates }}>
       try {
         var t = {};
@@ -87,9 +104,23 @@ const dates = holidayPeriods.map(p => [p.from, p.to, p.santa ? 1 : 0]);
         });
       } catch (e) { /* an old browser keeps the normal page */ }
     </script>
+  </>
+)}
+{holidayOn && part === 'scene' && (
+  <>
     <div data-hol="lights" aria-hidden="true"></div>
     <div data-hol="drift" aria-hidden="true"></div>
   </>
+)}
+{holidayOn && part === 'band' && (
+  <div data-hol="band" data-nosnippet>
+    <div>
+      {holidayPeriods.map((p, i) => (
+        <p data-hol={`msg-${i}`}>{p[lang]}{p[`${lang}_note`] && <span>{' ' + p[`${lang}_note`]}</span>}</p>
+      ))}
+    </div>
+    <div data-hol="santa-band" aria-hidden="true"></div>
+  </div>
 )}
 {holidayOn && part === 'sky' && (
   <>

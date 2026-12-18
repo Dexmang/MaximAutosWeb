@@ -46,6 +46,7 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
   lang="es"
   hreflangEn="https://www.maximautos.com/"
   hreflangEs="https://www.maximautos.com/es"
+  holidayBand={false}
 >
   <Fragment slot="structured-data">
     <script type="application/ld+json" set:html={JSON.stringify({
@@ -92,7 +93,7 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
 
   <!-- Hero -->
   <section data-hol-hero class="bg-navy overflow-hidden md:relative md:min-h-[224px] lg:min-h-[256px] md:flex md:items-center">
-    <!-- Holiday look, by date, home pages only: src/data/holiday.json -->
+    <!-- Holiday look, by date: src/data/holiday.json -->
     <Holiday part="scene" />
     <!-- Foto del hero solo desde md. Ver index.astro (D1-09, D1-10): en telefonos coincide
          un gif de 1x1 en línea y la foto de 108,944 bytes nunca se descarga. -->
