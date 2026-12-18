@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-18T18:00:36.895Z",
+  "last_updated": "2026-12-18T21:28:53.173Z",
   "period_start": "2026-12-11",
   "period_end": "2026-12-18",
   "by_vin": {
     "3VVVX7B25RM005747": {
-      "srp_views": 144,
-      "vdp_views": 36,
+      "srp_views": 148,
+      "vdp_views": 37,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -13,7 +13,7 @@
       "map_clicks": 0
     },
     "5N1AZ2MH6FN251280": {
-      "srp_views": 295,
+      "srp_views": 297,
       "vdp_views": 16,
       "leads_email": 0,
       "leads_phone": 0,
@@ -40,7 +40,7 @@
       "map_clicks": 0
     },
     "JM1DE1LY2E0176310": {
-      "srp_views": 1016,
+      "srp_views": 1035,
       "vdp_views": 59,
       "leads_email": 0,
       "leads_phone": 0,
@@ -49,7 +49,7 @@
       "map_clicks": 0
     },
     "KM8J3CAL2MU288555": {
-      "srp_views": 172,
+      "srp_views": 173,
       "vdp_views": 8,
       "leads_email": 0,
       "leads_phone": 0,
@@ -58,7 +58,7 @@
       "map_clicks": 0
     },
     "KNAFU4A25D5728313": {
-      "srp_views": 387,
+      "srp_views": 399,
       "vdp_views": 15,
       "leads_email": 0,
       "leads_phone": 0,
@@ -67,7 +67,7 @@
       "map_clicks": 0
     },
     "JN8AF5MR5FT510459": {
-      "srp_views": 420,
+      "srp_views": 438,
       "vdp_views": 38,
       "leads_email": 2,
       "leads_phone": 0,
@@ -76,7 +76,7 @@
       "map_clicks": 0
     },
     "WAUGFAFC8GN006353": {
-      "srp_views": 921,
+      "srp_views": 944,
       "vdp_views": 53,
       "leads_email": 2,
       "leads_phone": 0,
@@ -85,7 +85,7 @@
       "map_clicks": 1
     },
     "YV4A22PK8G1072955": {
-      "srp_views": 260,
+      "srp_views": 265,
       "vdp_views": 18,
       "leads_email": 2,
       "leads_phone": 0,
@@ -94,8 +94,8 @@
       "map_clicks": 0
     },
     "JTEZT14R470027866": {
-      "srp_views": 2314,
-      "vdp_views": 225,
+      "srp_views": 2398,
+      "vdp_views": 230,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -103,8 +103,8 @@
       "map_clicks": 0
     },
     "5XYKW4A73EG445747": {
-      "srp_views": 105,
-      "vdp_views": 7,
+      "srp_views": 109,
+      "vdp_views": 9,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -112,7 +112,7 @@
       "map_clicks": 0
     },
     "5XYZUDLB3FG235494": {
-      "srp_views": 392,
+      "srp_views": 407,
       "vdp_views": 31,
       "leads_email": 1,
       "leads_phone": 0,
@@ -121,8 +121,8 @@
       "map_clicks": 0
     },
     "3VW217AU4GM047262": {
-      "srp_views": 461,
-      "vdp_views": 13,
+      "srp_views": 487,
+      "vdp_views": 14,
       "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
@@ -130,7 +130,7 @@
       "map_clicks": 0
     },
     "KM8J3CA48HU259737": {
-      "srp_views": 239,
+      "srp_views": 251,
       "vdp_views": 11,
       "leads_email": 0,
       "leads_phone": 0,
@@ -139,7 +139,7 @@
       "map_clicks": 0
     },
     "3N1AB7APXEY279332": {
-      "srp_views": 171,
+      "srp_views": 172,
       "vdp_views": 9,
       "leads_email": 0,
       "leads_phone": 0,
@@ -148,8 +148,8 @@
       "map_clicks": 0
     },
     "1N4AL3AP5DC227543": {
-      "srp_views": 459,
-      "vdp_views": 27,
+      "srp_views": 480,
+      "vdp_views": 29,
       "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
