@@ -1,0 +1,103 @@
+---
+/**
+ * Holiday: the temporary holiday look of the home page hero (Jerry, 2026-12-18).
+ * String lights, a snow line and a greeting; on December 24 and 25 a Santa as well.
+ *
+ * Home pages only, on purpose: on a vehicle page the lights covered the car photo.
+ *
+ * Four parts, because the pieces sit in different places of the hero:
+ *   scene     first child of the hero section: styles, the date script, lights, snow line
+ *   sky       in the photo box, before the review card: snow flakes and the large Santa (lg up)
+ *   santa     first in the text column: the small Santa (below lg)
+ *   greeting  beside the line it replaces, which carries data-hol-line
+ *
+ * Everything is hidden until the script sets data-holiday on <html>, which happens before the
+ * hero paints, so nothing jumps. Without script the page is the normal one. Pictures are CSS
+ * backgrounds of hidden boxes, so a browser downloads Santa only on his two days, and only the
+ * size it shows. Nothing moves, so there is no reduced motion case.
+ *
+ * The flakes stay off the headline side: one beside a price read like a footnote mark.
+ * The greeting carries data-nosnippet, so Google does not quote it in January.
+ */
+import { holidayOn, holidayPeriods } from '../lib/holiday';
+import lights from '../assets/holiday/lights.svg?raw';
+import flakes from '../assets/holiday/flakes.svg?raw';
+import drift from '../assets/holiday/drift.svg?raw';
+
+interface Props {
+  part: 'scene' | 'sky' | 'santa' | 'greeting';
+  lang?: 'en' | 'es';
+}
+const { part, lang = 'en' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const uri = (svg: string) => `url("data:image/svg+xml,${encodeURIComponent(svg.trim())}")`;
+const on = 'html[data-holiday]';
+const santa = 'html[data-holiday-santa]';
+
+const css = `
+[data-hol]{display:none;pointer-events:none}
+${holidayPeriods.map((_, i) => `html[data-holiday="${i}"] [data-hol="msg-${i}"]`).join(',')}{display:block}
+${on} [data-hol-line]{display:none}
+${on} [data-hol-hero]{position:relative}
+${on} [data-hol="lights"]{display:block;position:absolute;top:0;left:0;right:0;height:34px;z-index:5;background:${uri(lights)} repeat-x center top}
+${on} [data-hol="drift"]{display:block;position:absolute;left:0;right:0;bottom:-1px;height:16px;z-index:11;background:${uri(drift)} center bottom/100% 100% no-repeat}
+${on} [data-hol-copy]{padding-top:30px;padding-bottom:22px}
+@media(min-width:768px){
+${on} [data-hol="drift"]{height:28px}
+${on} [data-hol-copy]{padding-top:36px;padding-bottom:40px}
+${on} [data-hol-hero] [data-review-rotator]{bottom:36px}
+${on} [data-hol="flakes"]{display:block;position:absolute;inset:0;background:${uri(flakes)};-webkit-mask:linear-gradient(90deg,transparent 46%,#000 60%);mask:linear-gradient(90deg,transparent 46%,#000 60%)}
+${santa} [data-hol-photo]{display:none}
+${santa} [data-hol-hero]{background:radial-gradient(90% 150% at 68% 60%,#1d4a78 0,#0a2540 62%)}
+}
+@media(max-width:1023px){
+${santa} [data-hol="santa-phone"]{display:block;float:right;width:104px;aspect-ratio:330/249;margin:-4px -10px 0 6px;background:url("${base}/brand/holiday/santa-phone.webp") center/100% 100% no-repeat;-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent)}
+${santa} [data-hol-hero] h1{font-size:21.5px}
+}
+@media(max-width:767px){${santa} [data-hol-copy]{padding-top:26px;padding-bottom:18px}}
+@media(max-width:379px){${santa} [data-hol="santa-phone"]{width:90px}${santa} [data-hol-hero] h1{font-size:20px}}
+@media(min-width:768px) and (max-width:1023px){
+${santa} [data-hol="santa-phone"]{width:150px}
+${santa} [data-hol-hero] h1{font-size:30px}
+${santa} [data-hol-copy]>div{max-width:none}
+}
+@media(min-width:1024px){
+${santa} [data-hol="santa-desk"]{display:block;position:absolute;right:18px;bottom:0;width:312px;aspect-ratio:640/643;background:url("${base}/brand/holiday/santa-desktop.webp") center/100% 100% no-repeat}
+}
+@media(min-width:1024px) and (max-width:1279px){${santa} [data-hol-hero] [data-review-rotator]{display:none}}
+@media(min-width:1280px){${santa} [data-hol="santa-desk"]{right:326px;width:262px}}
+@media(min-width:1340px){${santa} [data-hol="santa-desk"]{right:328px;width:302px}}
+`.replace(/\n/g, '');
+
+const dates = holidayPeriods.map(p => [p.from, p.to, p.santa ? 1 : 0]);
+---
+{holidayOn && part === 'scene' && (
+  <>
+    <style is:inline set:html={css}></style>
+    <script is:inline define:vars={{ dates }}>
+      try {
+        var t = {};
+        new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' })
+          .formatToParts(new Date()).forEach(function (p) { t[p.type] = p.value; });
+        var day = t.year + '-' + t.month + '-' + t.day;
+        dates.forEach(function (d, i) {
+          if (day < d[0] || day > d[1]) return;
+          document.documentElement.setAttribute('data-holiday', i);
+          if (d[2]) document.documentElement.setAttribute('data-holiday-santa', '');
+        });
+      } catch (e) { /* an old browser keeps the normal page */ }
+    </script>
+    <div data-hol="lights" aria-hidden="true"></div>
+    <div data-hol="drift" aria-hidden="true"></div>
+  </>
+)}
+{holidayOn && part === 'sky' && (
+  <>
+    <div data-hol="flakes" aria-hidden="true"></div>
+    <div data-hol="santa-desk" aria-hidden="true"></div>
+  </>
+)}
+{holidayOn && part === 'santa' && <div data-hol="santa-phone" aria-hidden="true"></div>}
+{holidayOn && part === 'greeting' && holidayPeriods.map((p, i) => (
+  <p data-hol={`msg-${i}`} data-nosnippet class="text-[15px] md:text-base font-bold text-white mb-1 leading-snug">{p[lang]}</p>
+))}
