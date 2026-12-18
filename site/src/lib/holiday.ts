@@ -1,4 +1,4 @@
-// The temporary holiday look of the home pages (Jerry, 2026-12-18). Dates and greetings live
+// The temporary holiday look of the whole site (Jerry, 2026-12-18). Dates and greetings live
 // in src/data/holiday.json; the markup and styles are in components/Holiday.astro.
 //
 // Two gates. Here, at build time: after the last date nothing is rendered at all. In the

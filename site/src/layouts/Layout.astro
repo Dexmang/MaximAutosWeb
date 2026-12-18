@@ -11,6 +11,7 @@ import iconNames from '../data/icon-names.json';
 import fontsData from '../data/fonts.json';
 import TrustPair from '../components/TrustPair.astro';
 import Icon from '../components/Icon.astro';
+import Holiday from '../components/Holiday.astro';
 import { heroName } from '../lib/hero-season';
 
 interface Props {
@@ -22,6 +23,8 @@ interface Props {
   lang?: string;
   hreflangEn?: string;
   hreflangEs?: string;
+  /** The home pages turn this off: their hero carries the full holiday look. */
+  holidayBand?: boolean;
 }
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -34,6 +37,7 @@ const {
   lang = 'en',
   hreflangEn,
   hreflangEs,
+  holidayBand = true,
 } = Astro.props;
 
 const isSpanish = lang === 'es';
@@ -365,6 +369,9 @@ const fontPreloads: string[] = selfFonts ? ((fontsData as any).preload || []) : 
         </div>
       </div>
     </div>
+
+    <!-- Holiday band, by date: src/data/holiday.json -->
+    {holidayBand && <Holiday part="band" lang={isSpanish ? 'es' : 'en'} />}
 
     <main>
       <slot />
