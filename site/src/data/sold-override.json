@@ -7,6 +7,13 @@
       "declared_by": "Jerry",
       "since": "2026-12-19T10:55:11-06:00",
       "note": "Sold per Jerry 2026-12-19 (session), DealerCenter deal 401, hub sale 152. Bridge until DealerCenter is updated and the VIN drops from the OAP feed; prunes itself then."
+    },
+    "JM1DE1LY2E0176310": {
+      "stock": "J10296",
+      "label": "2014 Mazda Mazda2 Touring Hatchback 4D",
+      "declared_by": "Jerry",
+      "since": "2026-12-19T16:27:26-06:00",
+      "note": "Marked sold at the Maxim desk, sold per Jerry 2026-12-19 (session), hub sale not logged yet. Bridge until DealerCenter is updated and the VIN drops from the OAP feed; prunes itself then."
     }
   }
 }
