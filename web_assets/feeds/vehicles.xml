@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-19T20:46:02.883Z</lastBuildDate>
+  <lastBuildDate>2026-12-19T22:27:42.059Z</lastBuildDate>
   <item>
     <g:id>1N4AL3AP5DC227543</g:id>
     <g:title>2013 Nissan Altima 2.5 SV</g:title>
@@ -389,11 +389,6 @@
       <g:question>Can I trade in my current car toward this Volkswagen Golf?</g:question>
       <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
     </g:question_and_answer>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>JM1DE1LY2E0176310</g:identifier>
-    </g:related_product>
   </item>
   <item>
     <g:id>5XYKW4A73EG445747</g:id>
@@ -593,91 +588,6 @@
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
       <g:identifier>5XYKW4A73EG445747</g:identifier>
-    </g:related_product>
-  </item>
-  <item>
-    <g:id>JM1DE1LY2E0176310</g:id>
-    <g:title>2014 Mazda Mazda2 Touring</g:title>
-    <g:description>2014 Mazda Mazda2 Touring: 33 MPG highway, Apple CarPlay touchscreen, alloy wheels, rear spoiler. Silver on black cloth, automatic transmission, 1.5 liter four cylinder. A nimble, easy to park hatchback for city commuting and first time buyers, with no dealer fees. Key features: EPA rated 28 city and 33 highway MPG, Apple CarPlay on an added dash touchscreen, steering wheel audio and cruise controls, power windows, locks and mirrors, air conditioning, rear defroster, ABS, traction control, and side and curtain airbags. The hatchback and fold down rear seat take groceries, luggage and sports gear in a car that fits any city parking spot. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
-    <g:link>https://www.maximautos.com/vehicle/2014-mazda-mazda2-touring-j10296</g:link>
-    <g:link_template>https://www.maximautos.com/vehicle/2014-mazda-mazda2-touring-j10296?store={store_code}</g:link_template>
-    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202612-3dfcec44b8524525b4f9707ca16efb23.jpg</g:image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-a5c40fc2c24942a89b21760114501f88.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-e688fc1fb15c4a3bb5a5e22328fef6f5.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-1999a0ec282c4bb6af676196a29d88d2.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-a5b4347539824bcb98ac46ffeb4e6c9f.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-4f5b775cdcb349bf9e2020dbbbdb3706.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-612ac2d39483412b8d0c3473f5f49c11.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-97361d0a70664250935225b5d75e234a.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-032904b6038e40efa7b11f2b6d65505e.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-c08c2b3aea4340ddab1f9ace7c1c2c08.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-7e3f444626c0447a987b1ab9ec196e69.jpg</g:additional_image_link>
-    <g:condition>used</g:condition>
-    <g:price>6955 USD</g:price>
-    <g:availability>in_stock</g:availability>
-    <g:brand>Mazda</g:brand>
-    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
-    <g:excluded_destination>Shopping_ads</g:excluded_destination>
-    <g:excluded_destination>Free_listings</g:excluded_destination>
-    <g:vin>JM1DE1LY2E0176310</g:vin>
-    <g:year>2014</g:year>
-    <g:model>Mazda2</g:model>
-    <g:mileage>89775 Miles</g:mileage>
-    <g:store_code>08861907241419503398</g:store_code>
-    <g:vehicle_fulfillment>
-      <g:option>in_store</g:option>
-    </g:vehicle_fulfillment>
-    <g:color>Silver</g:color>
-    <g:trim>Touring</g:trim>
-    <g:body_style>hatchback</g:body_style>
-    <g:custom_label_0>age_0_30</g:custom_label_0>
-    <g:custom_label_1>hatchback</g:custom_label_1>
-    <g:custom_label_2>price_under_8k</g:custom_label_2>
-    <g:custom_label_3>cg_good_deal</g:custom_label_3>
-    <g:question_and_answer>
-      <g:question>Is this used Mazda Mazda2 inspected before sale?</g:question>
-      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Does this Mazda Mazda2 come with a CARFAX report?</g:question>
-      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I get financing on this Mazda Mazda2?</g:question>
-      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Are there dealer fees or doc fees on this Mazda Mazda2?</g:question>
-      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I drive this Mazda Mazda2 home the same day?</g:question>
-      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What transmission does this Mazda Mazda2 have?</g:question>
-      <g:answer>This 2014 Mazda Mazda2 Touring has an automatic transmission.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What is the fuel economy of this Mazda Mazda2?</g:question>
-      <g:answer>EPA estimated 28 city and 33 highway MPG for this 2014 Mazda Mazda2 Touring.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What engine is in this Mazda Mazda2?</g:question>
-      <g:answer>This 2014 Mazda Mazda2 Touring has a 1.5L engine.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Where can I see this Mazda Mazda2 in person?</g:question>
-      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 1 PM to 7 PM, Saturday 10 AM to 5 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I trade in my current car toward this Mazda Mazda2?</g:question>
-      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
-    </g:question_and_answer>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>3VW217AU4GM047262</g:identifier>
     </g:related_product>
   </item>
   <item>
