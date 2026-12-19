@@ -1813,6 +1813,7 @@
       "Fully inspected, free CARFAX"
     ],
     "features": [
+      "Remote start",
       "Tow hitch",
       "Power driver seat",
       "Roof rack",
@@ -1829,6 +1830,11 @@
         }
       ],
       "love": [
+        {
+          "label": "Remote start",
+          "icon": "key",
+          "group": "Winter ready"
+        },
         {
           "label": "Tow hitch",
           "icon": "rv_hookup",
@@ -1853,14 +1859,11 @@
           "label": "Alloy wheels",
           "icon": "radio_button_unchecked",
           "group": "Wheels and exterior"
-        },
-        {
-          "label": "Cruise control",
-          "icon": "speed",
-          "group": "Comfort"
         }
       ],
-      "comfort": [],
+      "comfort": [
+        "Cruise control"
+      ],
       "standard": [
         "Air conditioning",
         "Power locks",
@@ -1876,6 +1879,9 @@
         "Traction control"
       ],
       "groups": {
+        "Winter ready": [
+          "Remote start"
+        ],
         "Comfort": [
           "Power driver seat",
           "Cruise control"
@@ -1908,8 +1914,14 @@
     "mpgCity": 15,
     "mpgHwy": 19,
     "winter": {
-      "have": [],
-      "count": 0,
+      "have": [
+        {
+          "key": "remote_start",
+          "label": "Remote start",
+          "icon": "key"
+        }
+      ],
+      "count": 1,
       "total": 6,
       "extras": []
     },
