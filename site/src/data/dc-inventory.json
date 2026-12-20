@@ -1,6 +1,6 @@
 {
   "source": "pka_hub.db ma_vehicles + vPIC",
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "by_vin": {
     "1N4AL3AP5DC227543": {
       "year": 2013,
@@ -575,7 +575,7 @@
       "make": "Volkswagen",
       "model": "Golf",
       "trim": "TSI SE Hatchback",
-      "price": 8950,
+      "price": 8450,
       "mileage": 117527,
       "exteriorColor": "Red",
       "interiorColor": "Black",
@@ -959,7 +959,7 @@
       "make": "Hyundai",
       "model": "Santa Fe Sport",
       "trim": "2.4L",
-      "price": 9895,
+      "price": 9450,
       "mileage": 87135,
       "exteriorColor": "White",
       "interiorColor": "Gray",
@@ -1177,7 +1177,7 @@
       "make": "Nissan",
       "model": "Juke",
       "trim": "SV",
-      "price": 9895,
+      "price": 9655,
       "mileage": 65531,
       "exteriorColor": "Red",
       "interiorColor": "Black",
@@ -1745,7 +1745,7 @@
       "featured": true,
       "sortOrder": 0,
       "dealRating": "GOOD_PRICE",
-      "priceSavings": 334,
+      "priceSavings": 829,
       "description": "2021 Hyundai Tucson SEL AWD: all wheel drive, heated front seats, Apple CarPlay and Android Auto, blind spot monitor, 26 MPG highway. Gray on gray cloth, 6 speed automatic, 2.4 liter four cylinder with 181 hp. A compact SUV built for Chicago winters and family errands, with no dealer fees. Key features: all wheel drive, EPA rated 21 city and 26 highway MPG, heated front seats, power driver seat, Apple CarPlay and Android Auto, Bluetooth, rear view camera, blind spot monitor, lane departure warning, smart key with push button start, satellite radio ready, cruise control, alloy wheels, and power windows, locks and mirrors. Up to 61.9 cubic feet of cargo space with the rear seats folded. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Serving Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
       "highlights": [
         "SEL trim",
