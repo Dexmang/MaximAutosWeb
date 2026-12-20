@@ -187,7 +187,7 @@
     "make": "Nissan",
     "model": "Sentra",
     "trim": "SR",
-    "price": 6995,
+    "price": 6450,
     "mileage": 102445,
     "exteriorColor": "Blue",
     "interiorColor": "Black",
@@ -247,8 +247,8 @@
     "dateAdded": "2026-10-27",
     "featured": true,
     "sortOrder": 0,
-    "dealRating": "",
-    "priceSavings": 0,
+    "dealRating": "GOOD_PRICE",
+    "priceSavings": 522,
     "description": "2014 Nissan Sentra SR: Premium Package, sunroof, navigation, Bose audio, rear view camera, smart key. Blue over black cloth, Xtronic CVT automatic, 1.8L four cylinder. The sporty looking compact sedan for a first car or a commuter who wants 39 highway mpg and a small payment, with no dealer fees. Key features: 1.8L four cylinder with the Xtronic CVT, 30 city and 39 highway mpg, SR Premium Package with power sunroof, NissanConnect 5.8 inch touchscreen navigation, Bose premium audio, rear view camera, smart key with push button start, Bluetooth hands free calling and audio streaming, premium cloth seats, 17 inch gunmetal alloy wheels, rear spoiler, fog lamps, cruise control, SiriusXM satellite radio ready, CD and auxiliary input, side and overhead airbags, traction control and ABS. One of the roomiest back seats and trunks in the compact class. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
     "highlights": [
       "SR trim",
@@ -1170,6 +1170,182 @@
     "dealerCenterUrl": ""
   },
   {
+    "year": 2014,
+    "make": "Subaru",
+    "model": "Impreza",
+    "trim": "2.0i Premium",
+    "price": 9450,
+    "mileage": 84812,
+    "exteriorColor": "Red",
+    "interiorColor": "Black",
+    "engine": "2.0L H4",
+    "transmission": "CVT",
+    "drivetrain": "AWD",
+    "fuelType": "Gasoline",
+    "bodyStyle": "Hatchback",
+    "bodyStyleSlug": "hatchbacks",
+    "makeSlug": "subaru",
+    "vin": "JF1GPAC63EH339804",
+    "condition": "Used",
+    "inspected": true,
+    "inspection": true,
+    "carfax": true,
+    "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
+    "stockNumber": "J10263",
+    "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202610-bc4452e1c54145d2a3f725e2710b7bb9.jpg",
+    "photoUrls": [
+      "https://imagesdl.dealercenter.net/1289/856/202610-bc4452e1c54145d2a3f725e2710b7bb9.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-7cc61db9c46341a7a37f3ae623ddea86.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-575716d962bf44d7a59897f1d6946f23.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-35cf7798c7284a66babbb5e494df3c93.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-97a4bcb9b87248e09d0fe0a1b90cd318.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-72cf158c88a94cfb81a709f06fe28551.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-0d64d899c85d4f52b9029b280b659b71.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-7c7d604401864b909fa07c8db03265aa.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-9451236c8d16460da9f3433cda83dc8d.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-1e062b91d2034a67b8c673e7e6ff546c.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-19eb1fbfecdb4b599026e69a422ba039.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-0c3a225678064c8bb896cf685c56364c.jpg",
+      "https://imagesdl.dealercenter.net/1289/856/202610-cea520ff647a45d6b62c6e541534ce41.jpg"
+    ],
+    "photos": {
+      "exterior": 13,
+      "interior": 0,
+      "source": "dealercenter"
+    },
+    "status": "available",
+    "slug": "2014-subaru-impreza-2-0i-premium-j10263",
+    "dateAdded": "2026-12-20",
+    "featured": true,
+    "sortOrder": 0,
+    "dealRating": "GOOD_PRICE",
+    "priceSavings": 1196,
+    "description": "2014 Subaru Impreza 2.0i Premium hatchback: Symmetrical all wheel drive, 36 mpg highway, heated seats, 52 cubic feet of cargo with the seats down. Venetian red on black cloth, Lineartronic CVT automatic, 2.0L boxer four. The all weather hatchback that costs a sedan to run, with no dealer fees. Key features: 2.0 liter boxer four with Subaru Symmetrical all wheel drive standard, Lineartronic CVT, 27 city and 36 highway, 22.4 cubic feet of cargo behind the rear seat and 52.4 with the 60/40 seats folded, heated front seats, Bluetooth hands free and audio streaming, cruise control, alloy wheels, rear spoiler, rear defroster. A longer wheelbase than most compacts gives the back seat real legroom. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today No dealer fees, transparent all in pricing Financing for all credit levels Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore. Call or text (847) 510-8947 for a same day appointment. Every car inspected. Every price transparent. Every car documented.",
+    "highlights": [
+      "2.0i Premium trim",
+      "84,812 miles",
+      "Fully inspected, free CARFAX"
+    ],
+    "features": [
+      "All wheel drive",
+      "Heated front seats",
+      "Bluetooth",
+      "Alloy wheels",
+      "Cruise control",
+      "Rear spoiler"
+    ],
+    "featureTiers": {
+      "headline": [
+        {
+          "label": "35 MPG highway",
+          "sub": "27 city, EPA estimate",
+          "icon": "local_gas_station"
+        },
+        {
+          "label": "All wheel drive",
+          "sub": "Chicago winters",
+          "icon": "ac_unit"
+        }
+      ],
+      "love": [
+        {
+          "label": "Heated front seats",
+          "icon": "whatshot",
+          "group": "Winter ready"
+        },
+        {
+          "label": "Bluetooth",
+          "icon": "bluetooth",
+          "group": "Tech"
+        },
+        {
+          "label": "Alloy wheels",
+          "icon": "radio_button_unchecked",
+          "group": "Wheels and exterior"
+        },
+        {
+          "label": "Cruise control",
+          "icon": "speed",
+          "group": "Comfort"
+        }
+      ],
+      "comfort": [
+        "Rear spoiler"
+      ],
+      "standard": [
+        "Air conditioning",
+        "Power locks",
+        "Power mirrors",
+        "Power windows",
+        "Rear defroster",
+        "AM/FM stereo",
+        "Aux input",
+        "CD player",
+        "Cloth seats",
+        "ABS brakes",
+        "Automatic transmission",
+        "Overhead airbags",
+        "Side airbags",
+        "Traction control"
+      ],
+      "groups": {
+        "Winter ready": [
+          "All wheel drive",
+          "Heated front seats"
+        ],
+        "Tech": [
+          "Bluetooth"
+        ],
+        "Comfort": [
+          "Cruise control"
+        ],
+        "Wheels and exterior": [
+          "Alloy wheels",
+          "Rear spoiler"
+        ],
+        "Standard": [
+          "Air conditioning",
+          "Power locks",
+          "Power mirrors",
+          "Power windows",
+          "Rear defroster",
+          "AM/FM stereo",
+          "Aux input",
+          "CD player",
+          "Cloth seats",
+          "ABS brakes",
+          "Automatic transmission",
+          "Overhead airbags",
+          "Side airbags",
+          "Traction control"
+        ]
+      }
+    },
+    "mpg": "27 city / 35 hwy",
+    "mpgCity": 27,
+    "mpgHwy": 35,
+    "winter": {
+      "have": [
+        {
+          "key": "awd",
+          "label": "All wheel drive",
+          "icon": "ac_unit"
+        },
+        {
+          "key": "heated_front",
+          "label": "Heated front seats",
+          "icon": "whatshot"
+        }
+      ],
+      "count": 2,
+      "total": 6,
+      "extras": []
+    },
+    "photoPrefix": "2014-subaru-impreza-2-0i-premium",
+    "photoPath": "",
+    "dealerCenterUrl": ""
+  },
+  {
     "year": 2015,
     "make": "Nissan",
     "model": "Juke",
@@ -1492,7 +1668,7 @@
     "make": "Hyundai",
     "model": "Tucson",
     "trim": "SE",
-    "price": 10350,
+    "price": 9955,
     "mileage": 94859,
     "exteriorColor": "Burgundy",
     "interiorColor": "Tan",
@@ -1539,8 +1715,8 @@
     "dateAdded": "2026-10-27",
     "featured": true,
     "sortOrder": 0,
-    "dealRating": "",
-    "priceSavings": 0,
+    "dealRating": "GOOD_PRICE",
+    "priceSavings": 1549,
     "description": "2017 Hyundai Tucson SE AWD: all wheel drive, remote start, rear view camera, Bluetooth, power driver seat, alloy wheels. Burgundy over tan cloth, 6 speed Shiftronic automatic, 2.0L four cylinder. The compact SUV for a Skokie commuter who wants all wheel drive for the snow and an easy monthly payment, with no dealer fees. This Tucson has the 2.0L engine, not the Theta II engine behind Hyundai's big engine recall, and the federal NHTSA check on this VIN shows zero open recalls as of November 18, 2026. Key features: 2.0L four cylinder with 164 horsepower and 151 lb ft of torque, all wheel drive with a lockable mode for slush and snow, remote start to warm up the cabin before you head out on a cold morning, 6 speed Shiftronic automatic, rear view camera, Bluetooth hands free phone and audio streaming, steering wheel audio controls, power driver seat, cruise control, SiriusXM satellite radio ready, CD and auxiliary input, alloy wheels, side and overhead airbags, traction control and ABS. 21 city, 26 highway mpg. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
     "highlights": [
       "SE trim",
@@ -1899,7 +2075,7 @@
     "make": "Kia",
     "model": "Forte",
     "trim": "EX",
-    "price": 5900,
+    "price": 5450,
     "mileage": 97101,
     "exteriorColor": "Silver",
     "interiorColor": "Gray",
@@ -1946,8 +2122,8 @@
     "dateAdded": "2026-11-06",
     "featured": true,
     "sortOrder": 0,
-    "dealRating": "",
-    "priceSavings": 0,
+    "dealRating": "GREAT_PRICE",
+    "priceSavings": 1390,
     "description": "2013 Kia Forte EX: 36 highway mpg, Bluetooth, cruise control, steering wheel audio controls, power windows, locks and mirrors, satellite radio ready. Silver over gray cloth, 6 speed Sportmatic automatic, 2.0L four cylinder. The easy compact sedan for a first car or a Skokie commuter who wants a small payment and cheap fuel stops, with no dealer fees. Key features: 2.0L four cylinder with 156 horsepower and 144 lb ft of torque, 6 speed automatic with Sportmatic manual mode, 26 city and 36 highway mpg, Bluetooth hands free phone, steering wheel audio controls, cruise control, air conditioning, power windows, locks and mirrors, remote keyless entry, tilt and telescopic steering wheel, AM FM CD audio with satellite radio ready and an auxiliary input, cloth seats with a split folding rear seat, rear defroster, front, side and overhead airbags, traction control and ABS. A 14.7 cubic foot trunk, one of the biggest in the compact class. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
     "highlights": [
       "EX trim",
