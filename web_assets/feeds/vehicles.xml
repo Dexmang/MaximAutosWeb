@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-20T00:30:16.901Z</lastBuildDate>
+  <lastBuildDate>2026-12-20T01:00:21.518Z</lastBuildDate>
   <item>
     <g:id>1N4AL3AP5DC227543</g:id>
     <g:title>2013 Nissan Altima 2.5 SV</g:title>
@@ -323,7 +323,7 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-effbe8b2c7f449f9bdab2dd0b2e62278.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-f20de29941fd48c6b6e08cae6b381497.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>8950 USD</g:price>
+    <g:price>8450 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Volkswagen</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -343,7 +343,7 @@
     <g:custom_label_0>age_0_30</g:custom_label_0>
     <g:custom_label_1>hatchback</g:custom_label_1>
     <g:custom_label_2>price_8k_to_12k</g:custom_label_2>
-    <g:custom_label_3>cg_unrated</g:custom_label_3>
+    <g:custom_label_3>cg_great_deal</g:custom_label_3>
     <g:custom_label_4>two_wheel_drive</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Volkswagen Golf inspected before sale?</g:question>
@@ -508,7 +508,7 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-4c7cfe65836d430385a61b8e865587e8.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-d75b2d6c432240e2ab0ece1194ff3e6d.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>9895 USD</g:price>
+    <g:price>9450 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Hyundai</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -528,7 +528,7 @@
     <g:custom_label_0>age_0_30</g:custom_label_0>
     <g:custom_label_1>suv</g:custom_label_1>
     <g:custom_label_2>price_8k_to_12k</g:custom_label_2>
-    <g:custom_label_3>cg_unrated</g:custom_label_3>
+    <g:custom_label_3>cg_good_deal</g:custom_label_3>
     <g:custom_label_4>awd_4wd</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Hyundai Santa Fe Sport inspected before sale?</g:question>
@@ -608,7 +608,7 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-ec32ad17811342b08097b1e08d5f4846.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-c35ed231b7084ff1878597e74db314b5.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>9895 USD</g:price>
+    <g:price>9655 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Nissan</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -628,7 +628,7 @@
     <g:custom_label_0>age_31_60</g:custom_label_0>
     <g:custom_label_1>suv</g:custom_label_1>
     <g:custom_label_2>price_8k_to_12k</g:custom_label_2>
-    <g:custom_label_3>cg_unrated</g:custom_label_3>
+    <g:custom_label_3>cg_good_deal</g:custom_label_3>
     <g:custom_label_4>two_wheel_drive</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Nissan Juke inspected before sale?</g:question>
@@ -877,12 +877,12 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>5XYZUDLB3FG235494</g:identifier>
+      <g:identifier>JN8AF5MR5FT510459</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>JN8AF5MR5FT510459</g:identifier>
+      <g:identifier>5XYZUDLB3FG235494</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
