@@ -1,21 +1,33 @@
 {
-  "last_updated": "2026-12-21T23:56:58.316Z",
+  "last_updated": "2026-12-22T00:30:17.387Z",
   "period": {
-    "start": "2026-12-14",
-    "end": "2026-12-21"
+    "start": "2026-12-15",
+    "end": "2026-12-22"
   },
   "totals": {
     "impressions": 0,
-    "srp_views": 9254,
-    "vdp_views": 663,
+    "srp_views": 7897,
+    "vdp_views": 555,
     "leads_total": 0,
-    "leads_email": 19,
+    "leads_email": 18,
     "leads_phone": 2,
     "leads_chat": 0,
-    "website_clicks": 10,
+    "website_clicks": 7,
     "map_clicks": 3
   },
   "daily": [
+    {
+      "date": "2026-12-22",
+      "impressions": 0,
+      "srp_views": 0,
+      "vdp_views": 0,
+      "leads_total": 0,
+      "leads_email": 0,
+      "leads_phone": 0,
+      "leads_chat": 0,
+      "website_clicks": 0,
+      "map_clicks": 0
+    },
     {
       "date": "2026-12-21",
       "impressions": 861,
@@ -99,22 +111,16 @@
       "leads_chat": 0,
       "website_clicks": 0,
       "map_clicks": 0
-    },
-    {
-      "date": "2026-12-14",
-      "impressions": 1357,
-      "srp_views": 0,
-      "vdp_views": 0,
-      "leads_total": 1,
-      "leads_email": 0,
-      "leads_phone": 0,
-      "leads_chat": 0,
-      "website_clicks": 0,
-      "map_clicks": 0
     }
   ],
   "raw": {
     "daily_stats": [
+      {
+        "impressions": 0,
+        "leads": 0,
+        "clicks": 0,
+        "date": "2026-12-22"
+      },
       {
         "impressions": 861,
         "leads": 2,
@@ -156,17 +162,11 @@
         "leads": 4,
         "clicks": 68,
         "date": "2026-12-15"
-      },
-      {
-        "impressions": 1357,
-        "leads": 1,
-        "clicks": 108,
-        "date": "2026-12-14"
       }
     ],
-    "leads_email": 19,
-    "srps": 9254,
-    "vdps": 663,
+    "leads_email": 18,
+    "srps": 7897,
+    "vdps": 555,
     "chat_leads": 0,
     "sms_leads": 3,
     "phone_leads": 2,
@@ -174,7 +174,7 @@
     "twitter_clicks": 0,
     "instagram_clicks": 0,
     "printouts": 0,
-    "website_clicks": 10,
+    "website_clicks": 7,
     "map_clicks": 3,
     "you_tube_clicks": 0,
     "success": true
