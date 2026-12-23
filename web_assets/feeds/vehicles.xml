@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-23T00:30:22.527Z</lastBuildDate>
+  <lastBuildDate>2026-12-23T01:00:20.601Z</lastBuildDate>
   <item>
     <g:id>1N4AL3AP5DC227543</g:id>
     <g:title>2013 Nissan Altima 2.5 SV</g:title>
@@ -313,7 +313,7 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-23cef130c9c54634806aeef68014c5f4.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-1bf9797762f54362a799200a4ecba9c8.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>7995 USD</g:price>
+    <g:price>7450 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Kia</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -333,7 +333,7 @@
     <g:custom_label_0>age_0_30</g:custom_label_0>
     <g:custom_label_1>suv</g:custom_label_1>
     <g:custom_label_2>price_under_8k</g:custom_label_2>
-    <g:custom_label_3>cg_unrated</g:custom_label_3>
+    <g:custom_label_3>cg_good_deal</g:custom_label_3>
     <g:custom_label_4>two_wheel_drive</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Kia Sorento inspected before sale?</g:question>
@@ -703,7 +703,7 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-b076da0a54b24d23a3f78266c9129167.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-11b9564052b8499e8e8a67f8795f59c6.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>13995 USD</g:price>
+    <g:price>12995 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Toyota</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -723,7 +723,7 @@
     <g:custom_label_0>age_31_60</g:custom_label_0>
     <g:custom_label_1>suv</g:custom_label_1>
     <g:custom_label_2>price_12k_plus</g:custom_label_2>
-    <g:custom_label_3>cg_unrated</g:custom_label_3>
+    <g:custom_label_3>cg_good_deal</g:custom_label_3>
     <g:custom_label_4>two_wheel_drive</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Toyota 4Runner inspected before sale?</g:question>
@@ -882,7 +882,7 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>5XYKW4A73EG445747</g:identifier>
+      <g:identifier>KM8J3CAL2MU288555</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -972,12 +972,12 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>YV4A22PK8G1072955</g:identifier>
+      <g:identifier>JTEZT14R470027866</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>JTEZT14R470027866</g:identifier>
+      <g:identifier>YV4A22PK8G1072955</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
