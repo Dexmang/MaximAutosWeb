@@ -1,24 +1,36 @@
 {
-  "last_updated": "2026-12-24T22:23:42.032Z",
+  "last_updated": "2026-12-25T00:30:23.746Z",
   "period": {
-    "start": "2026-12-17",
-    "end": "2026-12-24"
+    "start": "2026-12-18",
+    "end": "2026-12-25"
   },
   "totals": {
     "impressions": 0,
-    "srp_views": 8723,
-    "vdp_views": 575,
+    "srp_views": 7607,
+    "vdp_views": 479,
     "leads_total": 0,
-    "leads_email": 17,
-    "leads_phone": 3,
+    "leads_email": 16,
+    "leads_phone": 2,
     "leads_chat": 0,
-    "website_clicks": 6,
-    "map_clicks": 5
+    "website_clicks": 5,
+    "map_clicks": 4
   },
   "daily": [
     {
+      "date": "2026-12-25",
+      "impressions": 0,
+      "srp_views": 0,
+      "vdp_views": 0,
+      "leads_total": 0,
+      "leads_email": 0,
+      "leads_phone": 0,
+      "leads_chat": 0,
+      "website_clicks": 0,
+      "map_clicks": 0
+    },
+    {
       "date": "2026-12-24",
-      "impressions": 528,
+      "impressions": 639,
       "srp_views": 0,
       "vdp_views": 0,
       "leads_total": 1,
@@ -99,26 +111,20 @@
       "leads_chat": 0,
       "website_clicks": 0,
       "map_clicks": 0
-    },
-    {
-      "date": "2026-12-17",
-      "impressions": 1227,
-      "srp_views": 0,
-      "vdp_views": 0,
-      "leads_total": 1,
-      "leads_email": 0,
-      "leads_phone": 0,
-      "leads_chat": 0,
-      "website_clicks": 0,
-      "map_clicks": 0
     }
   ],
   "raw": {
     "daily_stats": [
       {
-        "impressions": 528,
+        "impressions": 0,
+        "leads": 0,
+        "clicks": 0,
+        "date": "2026-12-25"
+      },
+      {
+        "impressions": 639,
         "leads": 1,
-        "clicks": 33,
+        "clicks": 36,
         "date": "2026-12-24"
       },
       {
@@ -156,26 +162,20 @@
         "leads": 2,
         "clicks": 57,
         "date": "2026-12-18"
-      },
-      {
-        "impressions": 1227,
-        "leads": 1,
-        "clicks": 99,
-        "date": "2026-12-17"
       }
     ],
-    "leads_email": 17,
-    "srps": 8723,
-    "vdps": 575,
+    "leads_email": 16,
+    "srps": 7607,
+    "vdps": 479,
     "chat_leads": 0,
     "sms_leads": 3,
-    "phone_leads": 3,
+    "phone_leads": 2,
     "facebook_clicks": 0,
     "twitter_clicks": 0,
     "instagram_clicks": 0,
     "printouts": 0,
-    "website_clicks": 6,
-    "map_clicks": 5,
+    "website_clicks": 5,
+    "map_clicks": 4,
     "you_tube_clicks": 0,
     "success": true
   }
