@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-25T06:00:28.435Z",
+  "last_updated": "2026-12-25T06:30:18.671Z",
   "period_start": "2026-12-18",
   "period_end": "2026-12-25",
   "by_vin": {
     "3VVVX7B25RM005747": {
       "srp_views": 61,
       "vdp_views": 10,
-      "leads_email": 1,
-      "leads_phone": 1,
+      "leads_email": 0,
+      "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,
       "map_clicks": 0
@@ -78,20 +78,29 @@
     "WAUGFAFC8GN006353": {
       "srp_views": 863,
       "vdp_views": 34,
-      "leads_email": 3,
+      "leads_email": 0,
       "leads_phone": 1,
       "leads_chat": 0,
-      "website_clicks": 3,
+      "website_clicks": 0,
       "map_clicks": 0
     },
     "YV4A22PK8G1072955": {
       "srp_views": 214,
       "vdp_views": 18,
-      "leads_email": 1,
+      "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
-      "website_clicks": 1,
+      "website_clicks": 0,
       "map_clicks": 0
+    },
+    "JTEZT14R470027866": {
+      "srp_views": 2402,
+      "vdp_views": 214,
+      "leads_email": 0,
+      "leads_phone": 0,
+      "leads_chat": 0,
+      "website_clicks": 0,
+      "map_clicks": 2
     },
     "5XYKW4A73EG445747": {
       "srp_views": 129,
@@ -102,28 +111,19 @@
       "website_clicks": 0,
       "map_clicks": 0
     },
-    "JTEZT14R470027866": {
-      "srp_views": 2402,
-      "vdp_views": 214,
-      "leads_email": 4,
-      "leads_phone": 0,
-      "leads_chat": 0,
-      "website_clicks": 0,
-      "map_clicks": 1
-    },
-    "3VW217AU4GM047262": {
-      "srp_views": 586,
-      "vdp_views": 27,
-      "leads_email": 1,
+    "5XYZUDLB3FG235494": {
+      "srp_views": 351,
+      "vdp_views": 26,
+      "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,
       "map_clicks": 0
     },
-    "5XYZUDLB3FG235494": {
-      "srp_views": 351,
-      "vdp_views": 26,
-      "leads_email": 2,
+    "3VW217AU4GM047262": {
+      "srp_views": 586,
+      "vdp_views": 27,
+      "leads_email": 1,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,
@@ -141,7 +141,7 @@
     "3N1AB7APXEY279332": {
       "srp_views": 223,
       "vdp_views": 19,
-      "leads_email": 3,
+      "leads_email": 0,
       "leads_phone": 0,
       "leads_chat": 0,
       "website_clicks": 0,

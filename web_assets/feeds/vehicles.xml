@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-25T06:00:30.222Z</lastBuildDate>
+  <lastBuildDate>2026-12-25T06:30:20.374Z</lastBuildDate>
   <item>
     <g:id>1N4AL3AP5DC227543</g:id>
     <g:title>2013 Nissan Altima 2.5 SV</g:title>
@@ -93,11 +93,6 @@
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
       <g:identifier>3N1AB7APXEY279332</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KNAFU4A25D5728313</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
@@ -193,11 +188,6 @@
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
       <g:identifier>1N4AL3AP5DC227543</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KNAFU4A25D5728313</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
@@ -986,106 +976,6 @@
     </g:related_product>
   </item>
   <item>
-    <g:id>KNAFU4A25D5728313</g:id>
-    <g:title>2013 Kia Forte EX</g:title>
-    <g:description>2013 Kia Forte EX: 36 highway mpg, Bluetooth, cruise control, steering wheel audio controls, power windows, locks and mirrors, satellite radio ready. Silver over gray cloth, 6 speed Sportmatic automatic, 2.0L four cylinder. The easy compact sedan for a first car or a Skokie commuter who wants a small payment and cheap fuel stops, with no dealer fees. Key features: 2.0L four cylinder with 156 horsepower and 144 lb ft of torque, 6 speed automatic with Sportmatic manual mode, 26 city and 36 highway mpg, Bluetooth hands free phone, steering wheel audio controls, cruise control, air conditioning, power windows, locks and mirrors, remote keyless entry, tilt and telescopic steering wheel, AM FM CD audio with satellite radio ready and an auxiliary input, cloth seats with a split folding rear seat, rear defroster, front, side and overhead airbags, traction control and ABS. A 14.7 cubic foot trunk, one of the biggest in the compact class. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
-    <g:link>https://www.maximautos.com/vehicle/2013-kia-forte-ex-j10283</g:link>
-    <g:link_template>https://www.maximautos.com/vehicle/2013-kia-forte-ex-j10283?store={store_code}</g:link_template>
-    <g:image_link>https://imagesdl.dealercenter.net/1289/856/202611-5cadc28a33134d1192235bf7c1fdba26.jpg</g:image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-f5ff1a71ff9a47cc9eb5cb4c2f4a0731.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-d0e93538e0bf4ee4bf1742b7f75a92ed.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-0ebcd1737bfb42eb845b1fbe7a607679.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-e4e61f6e3d9b43e4816e2d03ccb9f14d.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-6e8435509bdc4bddbace0da05972b8c6.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-adc41eb90ae042cba18ec1691f1a2df8.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-87248230c7834ec1976af2c619ebb209.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-b378f5738ab04fb6bc9eaf8de9535c3e.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-015f6f2815964ac8b1be03bc22cf7179.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202611-8c677140a4e84e1bb71decbfcf56f556.jpg</g:additional_image_link>
-    <g:condition>used</g:condition>
-    <g:price>5450 USD</g:price>
-    <g:availability>in_stock</g:availability>
-    <g:brand>Kia</g:brand>
-    <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
-    <g:excluded_destination>Shopping_ads</g:excluded_destination>
-    <g:excluded_destination>Free_listings</g:excluded_destination>
-    <g:vin>KNAFU4A25D5728313</g:vin>
-    <g:year>2013</g:year>
-    <g:model>Forte</g:model>
-    <g:mileage>97101 Miles</g:mileage>
-    <g:store_code>08861907241419503398</g:store_code>
-    <g:vehicle_fulfillment>
-      <g:option>in_store</g:option>
-    </g:vehicle_fulfillment>
-    <g:color>Silver</g:color>
-    <g:trim>EX</g:trim>
-    <g:body_style>sedan</g:body_style>
-    <g:custom_label_0>age_31_60</g:custom_label_0>
-    <g:custom_label_1>sedan</g:custom_label_1>
-    <g:custom_label_2>price_under_8k</g:custom_label_2>
-    <g:custom_label_3>cg_great_deal</g:custom_label_3>
-    <g:custom_label_4>two_wheel_drive</g:custom_label_4>
-    <g:question_and_answer>
-      <g:question>Is this used Kia Forte inspected before sale?</g:question>
-      <g:answer>Every car is inspected before it goes on the lot, and a free CARFAX comes with it. Ask Jerry what was checked on any car before you decide.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Does this Kia Forte come with a CARFAX report?</g:question>
-      <g:answer>Yes. A CARFAX vehicle history report is included with every used vehicle at Maxim Autos at no extra cost.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I get financing on this Kia Forte?</g:question>
-      <g:answer>Yes. Maxim Autos offers financing for all credit levels, including first time buyers and those rebuilding credit. Start with the short financing form or a call to Jerry: neither touches your credit. A full application does include a credit check, and approval is never guaranteed.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Are there dealer fees or doc fees on this Kia Forte?</g:question>
-      <g:answer>No. Maxim Autos never charges dealer fees. No doc fee, no processing fee, no surprise extras at signing. The listed price is what you pay plus standard Illinois tax, title and license.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I drive this Kia Forte home the same day?</g:question>
-      <g:answer>Yes. Maxim Autos is an authorized Illinois CVR (Computer Vehicle Registration) electronic registration dealer. Metal plates are issued the same visit for cars registered in Illinois. Buyers registering in another state receive an Illinois drive away permit and plate the car at home.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Is this Kia Forte all wheel drive?</g:question>
-      <g:answer>No. This 2013 Kia Forte EX is front wheel drive.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What transmission does this Kia Forte have?</g:question>
-      <g:answer>This 2013 Kia Forte EX has an automatic transmission.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What is the fuel economy of this Kia Forte?</g:question>
-      <g:answer>EPA estimated 26 city and 36 highway MPG for this 2013 Kia Forte EX.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>What engine is in this Kia Forte?</g:question>
-      <g:answer>This 2013 Kia Forte EX has a 2.0L I4 engine.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Where can I see this Kia Forte in person?</g:question>
-      <g:answer>At Maxim Autos, 9101 Terminal Ave, Skokie, IL 60077, serving Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, Glenview, Wilmette and Park Ridge. Hours: Monday, Tuesday, Thursday and Friday 1 PM to 7 PM, Saturday 10 AM to 5 PM, Wednesday by appointment, Sunday closed. Call or text (847) 510-8947.</g:answer>
-    </g:question_and_answer>
-    <g:question_and_answer>
-      <g:question>Can I trade in my current car toward this Kia Forte?</g:question>
-      <g:answer>Yes. Maxim Autos accepts trade ins and also buys cars outright. Text the VIN of your car to (847) 510-8947 for a quick offer, no obligation.</g:answer>
-    </g:question_and_answer>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>3N1AB7APXEY279332</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>1N4AL3AP5DC227543</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WAUGFAFC8GN006353</g:identifier>
-    </g:related_product>
-  </item>
-  <item>
     <g:id>WAUGFAFC8GN006353</g:id>
     <g:title>2016 Audi A6 2.0T Premium Plus</g:title>
     <g:description>2016 Audi A6 2.0T Premium Plus quattro: quattro all wheel drive, navigation, sunroof, heated leather seats front and rear, heated steering wheel, blind spot monitor. White over black leather, 8 speed Tiptronic automatic, 2.0L turbocharged four cylinder. The midsize luxury sedan for a North Shore commuter who wants Audi quattro grip for winter and 32 highway mpg, with no dealer fees. Key features: 2.0L TFSI turbocharged four cylinder with 252 horsepower and 273 lb ft of torque, quattro all wheel drive, 8 speed Tiptronic automatic, 22 city and 32 highway mpg, Premium Plus with the Technology Package, MMI navigation system, leather seats with heated front and rear seats, heated steering wheel, memory power front seats, power sunroof, rear view camera with front and rear parking sensors, blind spot monitor, smart key with push button start, Bluetooth hands free phone and audio streaming, satellite radio ready, CD and auxiliary input, cruise control, alloy wheels, side and overhead airbags, traction control and ABS. Around 6 seconds to 60 and a 14.1 cubic foot trunk. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Located in Skokie, IL, minutes from Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines and the North Shore Chicago area. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
@@ -1178,11 +1068,6 @@
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
       <g:identifier>3N1AB7APXEY279332</g:identifier>
-    </g:related_product>
-    <g:related_product>
-      <g:relationship_type>substitute</g:relationship_type>
-      <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KNAFU4A25D5728313</g:identifier>
     </g:related_product>
   </item>
   <item>
