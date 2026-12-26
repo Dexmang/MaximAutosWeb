@@ -1,6 +1,6 @@
 {
   "source": "https://www.cargurus.com/Cars/m-Maxim-Autos-sp457703",
-  "fetchedAt": "2026-12-26T00:00:03Z",
+  "fetchedAt": "2026-12-26T06:30:06Z",
   "note": "CarGurus deal ratings read from the PKA machine (the GitHub runner gets HTTP 406). build-inventory.js uses this when its own fetch fails and only applies a rating whose cgPrice equals the DealerCenter price.",
   "by_vin": {
     "1N4AL3AP5DC227543": {
@@ -9,7 +9,7 @@
       "priceSavings": 1079,
       "cgPrice": 6850,
       "imv": 7929,
-      "daysOnMarket": 49
+      "daysOnMarket": 50
     },
     "3N1AB7APXEY279332": {
       "stock": "J10279",
@@ -17,7 +17,7 @@
       "priceSavings": 756,
       "cgPrice": 6450,
       "imv": 7206,
-      "daysOnMarket": 59
+      "daysOnMarket": 60
     },
     "3VW217AU4GM047262": {
       "stock": "J10291",
@@ -25,7 +25,7 @@
       "priceSavings": 1706,
       "cgPrice": 8450,
       "imv": 10156,
-      "daysOnMarket": 31
+      "daysOnMarket": 32
     },
     "5N1AZ2MH6FN251280": {
       "stock": "J10251",
@@ -33,7 +33,7 @@
       "priceSavings": 1144,
       "cgPrice": 10850,
       "imv": 11994,
-      "daysOnMarket": 101
+      "daysOnMarket": 102
     },
     "5XYKW4A73EG445747": {
       "stock": "J10299",
@@ -49,7 +49,7 @@
       "priceSavings": 1240,
       "cgPrice": 9450,
       "imv": 10690,
-      "daysOnMarket": 35
+      "daysOnMarket": 36
     },
     "JF1GPAC63EH339804": {
       "stock": "J10263",
@@ -73,7 +73,7 @@
       "priceSavings": 689,
       "cgPrice": 9655,
       "imv": 10344,
-      "daysOnMarket": 37
+      "daysOnMarket": 38
     },
     "JTEZT14R470027866": {
       "stock": "J10287",
@@ -81,7 +81,7 @@
       "priceSavings": 1346,
       "cgPrice": 12995,
       "imv": 14341,
-      "daysOnMarket": 37
+      "daysOnMarket": 38
     },
     "KM8J3CA48HU259737": {
       "stock": "J10277",
@@ -89,7 +89,7 @@
       "priceSavings": 1835,
       "cgPrice": 9955,
       "imv": 11790,
-      "daysOnMarket": 59
+      "daysOnMarket": 60
     },
     "KM8J3CAL2MU288555": {
       "stock": "J10297",
@@ -105,7 +105,7 @@
       "priceSavings": 922,
       "cgPrice": 10450,
       "imv": 11372,
-      "daysOnMarket": 48
+      "daysOnMarket": 49
     },
     "YV4A22PK8G1072955": {
       "stock": "J10268",
