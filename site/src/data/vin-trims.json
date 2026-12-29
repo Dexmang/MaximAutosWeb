@@ -1,6 +1,6 @@
 {
   "source": "pka_hub.db ma_vehicles",
-  "generated_at": "2026-12-29T01:30:05.652Z",
+  "generated_at": "2026-12-29T08:00:05.826Z",
   "by_vin": {
     "JTJBK1BA4E2462410": "AWD",
     "1FMCU0J95HUE21095": "Titanium",
@@ -205,7 +205,7 @@
     "WDCTG4GB6JJ407110": "GLA 250 4MATIC",
     "5XYKW4A73EG445747": "SX",
     "WA1BNAFY9K2076525": "Premium Plus",
-    "1GCVKREC9FZ377518": "LT",
+    "1GCVKREC9FZ377518": "Z71 LT",
     "5YFBURHE9GP432586": "LE"
   }
 }

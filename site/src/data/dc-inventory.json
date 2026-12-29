@@ -2,6 +2,211 @@
   "source": "pka_hub.db ma_vehicles + vPIC",
   "generated_at": "2026-12-29",
   "by_vin": {
+    "1GCVKREC9FZ377518": {
+      "year": 2015,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "trim": "Z71 LT Pickup 4D 6 1/2 ft",
+      "price": 14995,
+      "mileage": 119404,
+      "exteriorColor": "Gray",
+      "interiorColor": "Black",
+      "engine": "5.3L V8",
+      "transmission": "Automatic",
+      "drivetrain": "4WD",
+      "fuelType": "Gasoline",
+      "bodyStyle": "Truck",
+      "bodyStyleSlug": "trucks",
+      "makeSlug": "chevrolet",
+      "vin": "1GCVKREC9FZ377518",
+      "condition": "Used",
+      "inspected": true,
+      "inspection": true,
+      "carfax": true,
+      "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
+      "stockNumber": "J10301",
+      "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202612-704f3fbef13b4546866a174eb2b09b2e.jpg",
+      "photoUrls": [
+        "https://imagesdl.dealercenter.net/1289/856/202612-704f3fbef13b4546866a174eb2b09b2e.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-bcfa9b86e367414b83d924a7d9041ce6.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-5ffc74a90fdd4a3083f32e8812bd5520.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-0439f091f0b34542874543646b06843e.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-c23dd883c5f348bba9a0307422d0f4d8.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-b0708c8f20584ba18cbefbaf1b0ec68e.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-0afe891153e248b68c3b8e97fe29b484.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-ed992ef2ac2948aa95306c30df4de6d4.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-fd8125b8f7f84a8dacc7170fcc118163.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-a35fde902bc64943a657811631135d7b.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-3f948306315649228bb8b86b58aa7600.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-b689cecdb3844d2e800faa7cda152af3.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-a0435a981bd845b8b551df8f9b6011b4.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-38041036b9934897816aacff7b3d98c5.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-b0cfa7f22fc84973b8e49234384160ab.jpg"
+      ],
+      "photos": {
+        "exterior": 15,
+        "interior": 0,
+        "source": "dealercenter"
+      },
+      "status": "available",
+      "slug": "2015-chevrolet-silverado-1500-z71-lt-pickup-4d-6-1-2-ft-j10301",
+      "dateAdded": "2026-12-29",
+      "featured": true,
+      "sortOrder": 0,
+      "dealRating": "",
+      "priceSavings": 0,
+      "description": "2015 Chevrolet Silverado 1500 LT Double Cab 4WD: 5.3 liter V8, Z71 package, heated front seats, remote start, 22 MPG highway. Tungsten Gray on black cloth, 6 speed automatic, 355 hp V8. A capable four wheel drive truck for work, towing and winter roads, with no dealer fees. Key features: EPA rated 16 city and 22 highway MPG, 5.3 liter flex fuel V8 with 355 hp and 383 lb-ft of torque, four wheel drive, Z71 package, tow hitch, remote start, heated front seats, power driver seat, touchscreen audio, Bluetooth, steering wheel controls, cruise control, power windows and locks, window visors, all terrain tires, and alloy wheels. Double Cab with four doors and a 6.5 foot bed. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, North Shore Chicago. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
+      "highlights": [
+        "Z71 LT Pickup 4D 6 1/2 ft trim",
+        "119,404 miles",
+        "Fully inspected, free CARFAX"
+      ],
+      "features": [
+        "Four wheel drive",
+        "Heated front seats",
+        "Remote start",
+        "Tow hitch",
+        "Bluetooth",
+        "Power driver seat",
+        "Alloy wheels",
+        "Cruise control",
+        "Flex fuel",
+        "SiriusXM ready"
+      ],
+      "featureTiers": {
+        "headline": [
+          {
+            "label": "22 MPG highway",
+            "sub": "16 city, EPA estimate",
+            "icon": "local_gas_station"
+          },
+          {
+            "label": "Four wheel drive",
+            "sub": "Chicago winters",
+            "icon": "ac_unit"
+          }
+        ],
+        "love": [
+          {
+            "label": "Heated front seats",
+            "icon": "whatshot",
+            "group": "Winter ready"
+          },
+          {
+            "label": "Remote start",
+            "icon": "key",
+            "group": "Winter ready"
+          },
+          {
+            "label": "Tow hitch",
+            "icon": "rv_hookup",
+            "group": "Family and cargo"
+          },
+          {
+            "label": "Bluetooth",
+            "icon": "bluetooth",
+            "group": "Tech"
+          },
+          {
+            "label": "Power driver seat",
+            "icon": "chair",
+            "group": "Comfort"
+          },
+          {
+            "label": "Alloy wheels",
+            "icon": "radio_button_unchecked",
+            "group": "Wheels and exterior"
+          }
+        ],
+        "comfort": [
+          "Cruise control",
+          "Flex fuel",
+          "SiriusXM ready"
+        ],
+        "standard": [
+          "Air conditioning",
+          "Power locks",
+          "Power mirrors",
+          "Power windows",
+          "AM/FM stereo",
+          "Aux input",
+          "CD player",
+          "Cloth seats",
+          "ABS brakes",
+          "Automatic transmission",
+          "Overhead airbags",
+          "Side airbags",
+          "Traction control"
+        ],
+        "groups": {
+          "Winter ready": [
+            "Four wheel drive",
+            "Heated front seats",
+            "Remote start"
+          ],
+          "Tech": [
+            "Bluetooth",
+            "SiriusXM ready"
+          ],
+          "Comfort": [
+            "Power driver seat",
+            "Cruise control"
+          ],
+          "Family and cargo": [
+            "Tow hitch"
+          ],
+          "Performance": [
+            "Flex fuel"
+          ],
+          "Wheels and exterior": [
+            "Alloy wheels"
+          ],
+          "Standard": [
+            "Air conditioning",
+            "Power locks",
+            "Power mirrors",
+            "Power windows",
+            "AM/FM stereo",
+            "Aux input",
+            "CD player",
+            "Cloth seats",
+            "ABS brakes",
+            "Automatic transmission",
+            "Overhead airbags",
+            "Side airbags",
+            "Traction control"
+          ]
+        }
+      },
+      "mpg": "16 city / 22 hwy",
+      "mpgCity": 16,
+      "mpgHwy": 22,
+      "winter": {
+        "have": [
+          {
+            "key": "awd",
+            "label": "Four wheel drive",
+            "icon": "ac_unit"
+          },
+          {
+            "key": "heated_front",
+            "label": "Heated front seats",
+            "icon": "whatshot"
+          },
+          {
+            "key": "remote_start",
+            "label": "Remote start",
+            "icon": "key"
+          }
+        ],
+        "count": 3,
+        "total": 6,
+        "extras": []
+      },
+      "photoPrefix": "2015-chevrolet-silverado-1500-z71-lt-pickup-4d-6-1-2-ft",
+      "photoPath": "",
+      "dealerCenterUrl": ""
+    },
     "1N4AL3AP5DC227543": {
       "year": 2013,
       "make": "Nissan",
@@ -1927,6 +2132,265 @@
         "extras": []
       },
       "photoPrefix": "2021-hyundai-tucson-sel",
+      "photoPath": "",
+      "dealerCenterUrl": ""
+    },
+    "WA1BNAFY9K2076525": {
+      "year": 2019,
+      "make": "Audi",
+      "model": "Q5",
+      "trim": "Premium Plus",
+      "price": 13495,
+      "mileage": 103170,
+      "exteriorColor": "Blue",
+      "interiorColor": "Tan",
+      "engine": "248 hp 2.0L I4",
+      "transmission": "Automatic",
+      "drivetrain": "AWD",
+      "fuelType": "Gasoline",
+      "bodyStyle": "SUV",
+      "bodyStyleSlug": "suvs",
+      "makeSlug": "audi",
+      "vin": "WA1BNAFY9K2076525",
+      "condition": "Used",
+      "inspected": true,
+      "inspection": true,
+      "carfax": true,
+      "warranty": "Illinois 15 day / 500 mile statutory powertrain protection on qualifying cars",
+      "stockNumber": "J10300",
+      "primaryPhotoUrl": "https://imagesdl.dealercenter.net/1289/856/202612-09609c157c3b412e810d8b9992338438.jpg",
+      "photoUrls": [
+        "https://imagesdl.dealercenter.net/1289/856/202612-09609c157c3b412e810d8b9992338438.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-2742b741a14c4430b12ca2a6dbafe73d.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-6cecf6ffa8ef44aa9a2bf8cf88e23459.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-cc9e2117df6d4d6998e7a3c706c4edce.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-9575ae633e274617aa0ec8e6434c9dfc.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-da955a30bb5d419db05693701bbde1ba.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-6d3b367d20a945758f77ec4ebe337bb0.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-28db61cc12ac4d40b534fbf16d520299.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-22c1c01cc3e346649be499e41dc082ca.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-0089a541682049f79c291832e0e15186.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-8ec1f51b60cf42e597f9fa835a2fdb60.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-cf67732820e84b1db08bf28ea2a278be.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-ff45883d01a8472db23e9c604447df99.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-d1871d6d082448b1b22496630eebefe3.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-bbae6654b129427882d1e5bdaf356cc9.jpg",
+        "https://imagesdl.dealercenter.net/1289/856/202612-78625c9e2a774008a4afe30f67a675f3.jpg"
+      ],
+      "photos": {
+        "exterior": 16,
+        "interior": 0,
+        "source": "dealercenter"
+      },
+      "status": "available",
+      "slug": "2019-audi-q5-premium-plus-j10300",
+      "dateAdded": "2026-12-29",
+      "featured": true,
+      "sortOrder": 0,
+      "dealRating": "",
+      "priceSavings": 0,
+      "description": "2019 Audi Q5 Premium Plus: quattro all wheel drive, panoramic sunroof, beige leather, navigation, 27 MPG highway. Moonlight Blue on beige leather, 7 speed automatic, 2.0 liter turbo four cylinder. A comfortable, sure footed luxury SUV for Chicago winters, with no dealer fees. Key features: EPA rated 22 city and 27 highway MPG, 2.0 liter turbo with 248 hp and 273 lb-ft of torque, quattro all wheel drive, panoramic sunroof, leather seats, heated front seats, power driver seat with memory, navigation, Apple CarPlay and Android Auto, digital instrument cluster, blind spot monitor, rear view camera, parking sensors, power liftgate, smart key, rear air conditioning, Bluetooth, cruise control, and alloy wheels. Tows up to 4,400 lbs. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, North Shore Chicago. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
+      "highlights": [
+        "Premium Plus trim",
+        "103,170 miles",
+        "Fully inspected, free CARFAX"
+      ],
+      "features": [
+        "All wheel drive",
+        "Apple CarPlay and Android Auto",
+        "Heated front seats",
+        "Leather seats",
+        "Panoramic sunroof",
+        "Blind spot monitor",
+        "Navigation",
+        "Power liftgate",
+        "Push button start",
+        "Parking sensors",
+        "Turbocharged engine",
+        "Rear climate control",
+        "Convenience Package",
+        "Bluetooth",
+        "Backup camera",
+        "Power driver seat",
+        "Memory seats",
+        "Alloy wheels",
+        "Cruise control",
+        "SiriusXM ready"
+      ],
+      "featureTiers": {
+        "headline": [
+          {
+            "label": "27 MPG highway",
+            "sub": "22 city, EPA estimate",
+            "icon": "local_gas_station"
+          },
+          {
+            "label": "All wheel drive",
+            "sub": "Chicago winters",
+            "icon": "ac_unit"
+          }
+        ],
+        "love": [
+          {
+            "label": "Apple CarPlay and Android Auto",
+            "icon": "smartphone",
+            "group": "Tech"
+          },
+          {
+            "label": "Heated front seats",
+            "icon": "whatshot",
+            "group": "Winter ready"
+          },
+          {
+            "label": "Leather seats",
+            "icon": "chair",
+            "group": "Comfort"
+          },
+          {
+            "label": "Panoramic sunroof",
+            "icon": "wb_sunny",
+            "group": "Comfort"
+          },
+          {
+            "label": "Blind spot monitor",
+            "icon": "visibility",
+            "group": "Safety"
+          },
+          {
+            "label": "Navigation",
+            "icon": "navigation",
+            "group": "Tech"
+          },
+          {
+            "label": "Power liftgate",
+            "icon": "luggage",
+            "group": "Family and cargo"
+          },
+          {
+            "label": "Push button start",
+            "icon": "power_settings_new",
+            "group": "Comfort"
+          },
+          {
+            "label": "Parking sensors",
+            "icon": "sensors",
+            "group": "Safety"
+          },
+          {
+            "label": "Turbocharged engine",
+            "icon": "bolt",
+            "group": "Performance"
+          },
+          {
+            "label": "Rear climate control",
+            "icon": "mode_fan",
+            "group": "Family and cargo"
+          },
+          {
+            "label": "Convenience Package",
+            "icon": "inventory_2",
+            "group": "Packages"
+          }
+        ],
+        "comfort": [
+          "Bluetooth",
+          "Backup camera",
+          "Power driver seat",
+          "Memory seats",
+          "Alloy wheels",
+          "Cruise control",
+          "SiriusXM ready"
+        ],
+        "standard": [
+          "Air conditioning",
+          "Power locks",
+          "Power mirrors",
+          "Power windows",
+          "Rear defroster",
+          "AM/FM stereo",
+          "Aux input",
+          "CD player",
+          "ABS brakes",
+          "Automatic transmission",
+          "Overhead airbags",
+          "Side airbags",
+          "Traction control"
+        ],
+        "groups": {
+          "Winter ready": [
+            "All wheel drive",
+            "Heated front seats"
+          ],
+          "Tech": [
+            "Apple CarPlay and Android Auto",
+            "Navigation",
+            "Bluetooth",
+            "SiriusXM ready"
+          ],
+          "Comfort": [
+            "Leather seats",
+            "Panoramic sunroof",
+            "Push button start",
+            "Power driver seat",
+            "Memory seats",
+            "Cruise control"
+          ],
+          "Safety": [
+            "Blind spot monitor",
+            "Parking sensors",
+            "Backup camera"
+          ],
+          "Family and cargo": [
+            "Power liftgate",
+            "Rear climate control"
+          ],
+          "Performance": [
+            "Turbocharged engine"
+          ],
+          "Packages": [
+            "Convenience Package"
+          ],
+          "Wheels and exterior": [
+            "Alloy wheels"
+          ],
+          "Standard": [
+            "Air conditioning",
+            "Power locks",
+            "Power mirrors",
+            "Power windows",
+            "Rear defroster",
+            "AM/FM stereo",
+            "Aux input",
+            "CD player",
+            "ABS brakes",
+            "Automatic transmission",
+            "Overhead airbags",
+            "Side airbags",
+            "Traction control"
+          ]
+        }
+      },
+      "mpg": "22 city / 27 hwy",
+      "mpgCity": 22,
+      "mpgHwy": 27,
+      "winter": {
+        "have": [
+          {
+            "key": "awd",
+            "label": "All wheel drive",
+            "icon": "ac_unit"
+          },
+          {
+            "key": "heated_front",
+            "label": "Heated front seats",
+            "icon": "whatshot"
+          }
+        ],
+        "count": 2,
+        "total": 6,
+        "extras": []
+      },
+      "photoPrefix": "2019-audi-q5-premium-plus",
       "photoPath": "",
       "dealerCenterUrl": ""
     },
