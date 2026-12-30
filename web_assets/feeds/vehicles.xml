@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-30T06:00:23.081Z</lastBuildDate>
+  <lastBuildDate>2026-12-30T06:30:21.734Z</lastBuildDate>
   <item>
     <g:id>1GCVKREC9FZ377518</g:id>
     <g:title>2015 Chevrolet Silverado 1500 Z71 LT Pickup 4D 6 1/2 ft</g:title>
@@ -752,12 +752,12 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WA1BNAFY9K2076525</g:identifier>
+      <g:identifier>KM8J3CAL2MU288555</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KM8J3CAL2MU288555</g:identifier>
+      <g:identifier>WA1BNAFY9K2076525</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -963,7 +963,7 @@
   <item>
     <g:id>WA1BNAFY9K2076525</g:id>
     <g:title>2019 Audi Q5 Premium Plus</g:title>
-    <g:description>2019 Audi Q5 Premium Plus: quattro all wheel drive, panoramic sunroof, beige leather, navigation, 27 MPG highway. Moonlight Blue on beige leather, 7 speed automatic, 2.0 liter turbo four cylinder. A comfortable, sure footed luxury SUV for Chicago winters, with no dealer fees. Key features: EPA rated 22 city and 27 highway MPG, 2.0 liter turbo with 248 hp and 273 lb-ft of torque, quattro all wheel drive, panoramic sunroof, leather seats, heated front seats, power driver seat with memory, navigation, Apple CarPlay and Android Auto, digital instrument cluster, blind spot monitor, rear view camera, parking sensors, power liftgate, smart key, rear air conditioning, Bluetooth, cruise control, and alloy wheels. Tows up to 4,400 lbs. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, North Shore Chicago. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
+    <g:description>2019 Audi Q5 45 TFSI quattro Premium Plus in Moonlight Blue over Atlas Beige leather. Original MSRP $52,295. 2.0L turbo with 248 hp, 7-speed S tronic, quattro all-wheel drive, EPA 22 city / 27 highway. The factory Premium Plus package adds a panoramic sunroof, Audi virtual cockpit, MMI Navigation plus, LED headlights, 19-inch wheels, blind spot monitoring (Audi side assist), parking sensors, advanced key, driver&apos;s seat memory, power-folding mirrors, and Audi phone box with rear USB ports. Also equipped with Apple CarPlay and Android Auto, heated front seats, three-zone climate control, power tailgate, rearview camera, and walnut wood inlays. No dealer fees. Free CARFAX. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, North Shore Chicago. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.</g:description>
     <g:link>https://www.maximautos.com/vehicle/2019-audi-q5-premium-plus-j10300</g:link>
     <g:link_template>https://www.maximautos.com/vehicle/2019-audi-q5-premium-plus-j10300?store={store_code}</g:link_template>
     <g:image_link>https://imagesdl.dealercenter.net/1289/856/202612-6cecf6ffa8ef44aa9a2bf8cf88e23459.jpg</g:image_link>
@@ -975,10 +975,10 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-28db61cc12ac4d40b534fbf16d520299.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-0089a541682049f79c291832e0e15186.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-8ec1f51b60cf42e597f9fa835a2fdb60.jpg</g:additional_image_link>
+    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-307f9880e1d9418bb124155bcc5573be.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-cf67732820e84b1db08bf28ea2a278be.jpg</g:additional_image_link>
-    <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-ff45883d01a8472db23e9c604447df99.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>13495 USD</g:price>
+    <g:price>13695 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Audi</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -998,7 +998,7 @@
     <g:custom_label_0>age_0_30</g:custom_label_0>
     <g:custom_label_1>suv</g:custom_label_1>
     <g:custom_label_2>price_12k_plus</g:custom_label_2>
-    <g:custom_label_3>cg_unrated</g:custom_label_3>
+    <g:custom_label_3>cg_good_deal</g:custom_label_3>
     <g:custom_label_4>awd_4wd</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Audi Q5 inspected before sale?</g:question>
