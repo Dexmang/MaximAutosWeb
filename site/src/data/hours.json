@@ -13,7 +13,7 @@
   "special": {
     "2026-12-24": { "state": "open", "opens": "13:00", "closes": "19:00", "label": "Christmas Eve", "label_es": "Nochebuena" },
     "2026-12-25": { "state": "closed", "label": "Christmas Day", "label_es": "Navidad" },
-    "2026-12-31": { "state": "unconfirmed", "label": "New Year's Eve", "label_es": "Fin de Año" },
+    "2026-12-31": { "state": "open", "opens": "13:00", "closes": "19:00", "label": "New Year's Eve", "label_es": "Fin de Año" },
     "2027-01-01": { "state": "closed", "label": "New Year's Day", "label_es": "Año Nuevo" }
   }
 }
