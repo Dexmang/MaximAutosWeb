@@ -19,6 +19,9 @@
  * backgrounds of hidden boxes, so a browser downloads Santa only on his two days, and only the
  * size it shows. Nothing moves, so there is no reduced motion case.
  *
+ * Look "newyear" (Jerry, 2026-12-30): a period with "look": "newyear" swaps the colored lights,
+ * snow line and flakes for a gold garland and fireworks. The script sets data-holiday-look.
+ *
  * The flakes stay off the headline side: one beside a price read like a footnote mark.
  * The greeting carries data-nosnippet, so Google does not quote it in January.
  */
@@ -26,6 +29,9 @@ import { holidayOn, holidayPeriods } from '../lib/holiday';
 import lights from '../assets/holiday/lights.svg?raw';
 import flakes from '../assets/holiday/flakes.svg?raw';
 import drift from '../assets/holiday/drift.svg?raw';
+import garland from '../assets/holiday/garland-gold.svg?raw';
+import fireworks from '../assets/holiday/fireworks.svg?raw';
+import fireworksPhone from '../assets/holiday/fireworks-phone.svg?raw';
 
 interface Props {
   part: 'scene' | 'sky' | 'santa' | 'greeting' | 'band';
@@ -36,6 +42,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const uri = (svg: string) => `url("data:image/svg+xml,${encodeURIComponent(svg.trim())}")`;
 const on = 'html[data-holiday]';
 const santa = 'html[data-holiday-santa]';
+const ny = 'html[data-holiday-look="newyear"]';
 
 const shared = `
 [data-hol]{display:none;pointer-events:none}
@@ -51,6 +58,7 @@ ${santa} [data-hol="santa-band"]{display:block;flex:none;width:74px;aspect-ratio
 [data-hol="band"] p span{display:inline}
 ${santa} [data-hol="santa-band"]{width:78px;margin-left:6px}
 }
+${ny} [data-hol="band"]{background-image:${uri(garland)}}
 `.replace(/\n/g, '');
 
 const css = `${shared}
@@ -84,9 +92,22 @@ ${santa} [data-hol="santa-desk"]{display:block;position:absolute;right:18px;bott
 @media(min-width:1024px) and (max-width:1279px){${santa} [data-hol-hero] [data-review-rotator]{display:none}}
 @media(min-width:1280px){${santa} [data-hol="santa-desk"]{right:326px;width:262px}}
 @media(min-width:1340px){${santa} [data-hol="santa-desk"]{right:328px;width:302px}}
+${ny} [data-hol="lights"]{background-image:${uri(garland)}}
+${ny} [data-hol="drift"]{display:none}
+${ny} [data-hol-copy]{padding-bottom:12px}
+${ny} [data-hol="fireworks-phone"]{display:block;float:right;width:76px;aspect-ratio:110/80;margin:-6px -14px -24px 0;background:${uri(fireworksPhone)} center/100% 100% no-repeat}
+@media(max-width:767px){${ny} [data-hol-hero] h1{font-size:22.5px}}
+@media(max-width:359px){${ny} [data-hol="fireworks-phone"]{display:none}}
+@media(min-width:768px) and (max-width:1023px){${ny} [data-hol="flakes"]{width:34%!important}}
+@media(min-width:768px){
+${ny} [data-hol="fireworks-phone"]{display:none!important}
+${ny} [data-hol-copy]{padding-bottom:20px}
+${ny} [data-hol-hero] [data-review-rotator]{bottom:20px}
+${ny} [data-hol="flakes"]{inset:0 0 0 auto;width:50%;background:${uri(fireworks)} center/contain no-repeat;-webkit-mask:none;mask:none}
+}
 `.replace(/\n/g, '');
 
-const dates = holidayPeriods.map(p => [p.from, p.to, p.santa ? 1 : 0]);
+const dates = holidayPeriods.map(p => [p.from, p.to, p.santa ? 1 : 0, p.look ?? '']);
 ---
 {holidayOn && (part === 'scene' || part === 'band') && (
   <>
@@ -101,6 +122,7 @@ const dates = holidayPeriods.map(p => [p.from, p.to, p.santa ? 1 : 0]);
           if (day < d[0] || day > d[1]) return;
           document.documentElement.setAttribute('data-holiday', i);
           if (d[2]) document.documentElement.setAttribute('data-holiday-santa', '');
+          if (d[3]) document.documentElement.setAttribute('data-holiday-look', d[3]);
         });
       } catch (e) { /* an old browser keeps the normal page */ }
     </script>
@@ -128,7 +150,12 @@ const dates = holidayPeriods.map(p => [p.from, p.to, p.santa ? 1 : 0]);
     <div data-hol="santa-desk" aria-hidden="true"></div>
   </>
 )}
-{holidayOn && part === 'santa' && <div data-hol="santa-phone" aria-hidden="true"></div>}
+{holidayOn && part === 'santa' && (
+  <>
+    <div data-hol="santa-phone" aria-hidden="true"></div>
+    <div data-hol="fireworks-phone" aria-hidden="true"></div>
+  </>
+)}
 {holidayOn && part === 'greeting' && holidayPeriods.map((p, i) => (
   <p data-hol={`msg-${i}`} data-nosnippet class="text-[15px] md:text-base font-bold text-white mb-1 leading-snug">{p[lang]}{p[`${lang}_note`] && <span class="font-normal">{' ' + p[`${lang}_note`]}</span>}</p>
 ))}

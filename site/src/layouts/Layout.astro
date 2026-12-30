@@ -12,6 +12,7 @@ import fontsData from '../data/fonts.json';
 import TrustPair from '../components/TrustPair.astro';
 import Icon from '../components/Icon.astro';
 import Holiday from '../components/Holiday.astro';
+import LocationBar from '../components/LocationBar.astro';
 import { heroName } from '../lib/hero-season';
 
 interface Props {
@@ -335,6 +336,7 @@ const fontPreloads: string[] = selfFonts ? ((fontsData as any).preload || []) : 
   </head>
   <body class="bg-surface font-body text-gray-900 antialiased">
     <slot name="header" />
+    <LocationBar lang={lang} />
 
     <!-- Differentiator strip, every page. Fee first; the Google rating lives in the pinned
          header chip. Below lg it is white on navy since 2026-12-11 (Jerry's yes to the orange
