@@ -14,6 +14,7 @@ import OpenToday from '../../components/OpenToday.astro';
 import VdpFeatures from '../../components/VdpFeatures.astro';
 import TextJerryDialog from '../../components/TextJerryDialog.astro';
 import Icon from '../../components/Icon.astro';
+import { mapsUrl } from '../../lib/location';
 import vehicles from '../../data/vehicles.json';
 import facts from '../../data/facts.json';
 // CarGurus VIN-level stats (refreshed by scripts/sync-cargurus-vin-stats.js).
@@ -1093,6 +1094,10 @@ if (mpgCityNum > 0 && mpgHwyNum > 0) {
       <Icon name="call" class="text-xl" fill />
       <span class="text-xs font-bold">Call</span>
     </a>
+    <a href={mapsUrl} target="_blank" rel="noopener noreferrer" data-cta="sticky_vdp" data-cta-name="directions" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 text-navy hover:bg-gray-50 transition-colors border-r border-gray-200">
+      <Icon name="location_on" class="text-xl text-orange scale-[1.35]" fill />
+      <span class="text-xs font-bold">Directions</span>
+    </a>
     <a href={`${base}/apply${stockNumber ? `?stock=${encodeURIComponent(stockNumber)}` : ''}`} data-cta="sticky_vdp" data-cta-name="apply" class="flex-1 flex flex-col items-center justify-center py-3 gap-0.5 text-navy hover:bg-gray-50 transition-colors">
       <Icon name="edit_note" class="text-xl" fill />
       <span class="text-xs font-bold">Credit App</span>
@@ -1107,7 +1112,7 @@ if (mpgCityNum > 0 && mpgHwyNum > 0) {
 </Layout>
 
 <style is:inline>
-  /* Hide the global footer sticky bar on VDP — page has its own 3-button bar */
+  /* Hide the global footer sticky bar on VDP — page has its own 4-button bar */
   #footer-sticky-cta, #footer-sticky-spacer { display: none !important; }
 
   /* Header card CarGurus slot: the plain pill shows until the SDK paints the official badge

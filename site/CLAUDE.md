@@ -120,6 +120,8 @@ Other data files:
 
 `src/components/OpenToday.astro` — one line in the vehicle page call ahead box: open now, opens later today, closed, by appointment, or holiday hours, computed in the visitor's browser in Chicago time from `hours.json`.
 
+`src/components/LocationBar.astro`: the address with the pin and a Directions pill, under the header on every page below lg (Jerry, 2026-12-30). The Google Maps link for every tappable address is `src/lib/location.ts`. The holiday look takes an optional `look: "newyear"` per period in `holiday.json` (gold garland and fireworks instead of colored lights and snow).
+
 `src/components/TextJerryDialog.astro` — vehicle page only. On a device with a mouse, a click on any `sms:` link opens this dialog instead (the switch lives in Layout's click listener): the number, a build time QR code (`src/lib/qr-svg.ts`) that opens a text naming the car, and a question form posting to the contact Formspree endpoint with a subject starting `Vehicle Question:`. Phones are untouched.
 
 `src/pages/vehicle/[slug].astro` — vehicle detail page. Has two separate slider-based payment calculators: mobile (prefix `m-fin-`) and desktop sidebar (prefix `sb-fin-`). The page reads vehicle price from `data-vehicle-price` on a DOM element.

@@ -8,7 +8,7 @@
 // To see another build date locally: HOLIDAY_DATE=2026-12-24 npm run build
 import cfg from '../data/holiday.json';
 
-export interface HolidayPeriod { from: string; to: string; santa: boolean; en: string; es: string; en_note: string; es_note: string }
+export interface HolidayPeriod { from: string; to: string; santa: boolean; look?: 'newyear'; en: string; es: string; en_note: string; es_note: string }
 
 export const holidayPeriods = cfg.periods as HolidayPeriod[];
 

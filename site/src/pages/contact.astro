@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { holidayRows, holidaySchema } from '../lib/holiday-hours';
+import { mapsUrl } from '../lib/location';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import reviewsMeta from '../data/reviews_meta.json';
@@ -114,7 +115,11 @@ const hours = [
               <span class="material-symbols-outlined text-orange text-2xl mt-0.5" style="font-variation-settings: 'FILL' 1;">location_on</span>
               <div>
                 <p class="font-bold text-gray-900">Address</p>
-                <p class="text-gray-600">9101 Terminal Ave<br/>Skokie, IL 60077</p>
+                <a href={mapsUrl} target="_blank" rel="noopener noreferrer" data-cta="body" data-cta-name="directions" class="block text-gray-600 hover:text-navy underline underline-offset-2 transition-colors">9101 Terminal Ave<br/>Skokie, IL 60077</a>
+                <a href={mapsUrl} target="_blank" rel="noopener noreferrer" data-cta="body" data-cta-name="directions" class="inline-flex items-center gap-2 min-h-[48px] mt-3 mb-1 px-6 bg-navy text-white rounded-xl font-bold hover:bg-navy-light transition-colors">
+                  <span class="material-symbols-outlined text-orange" style="font-variation-settings: 'FILL' 1;">location_on</span>
+                  Get Directions
+                </a>
                 <p class="text-sm text-gray-500 mt-1.5">Before you drive over, text or call to confirm the car you want is still here. Our cars sell fast.</p>
               </div>
             </div>

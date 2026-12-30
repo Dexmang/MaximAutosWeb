@@ -1,0 +1,24 @@
+---
+/**
+ * LocationBar: the address with the pin, a full width tap target near the top of every phone and
+ * tablet page (Jerry, 2026-12-30: "make the location link and the pin on mobile prominent so
+ * people can find it easier"). Before it, a vehicle page on a phone had no directions link outside
+ * the menu. From lg up the header already prints the address.
+ */
+import Icon from './Icon.astro';
+import { mapsUrl } from '../lib/location';
+const { lang = 'en' } = Astro.props as { lang?: string };
+const es = lang === 'es';
+---
+<a href={mapsUrl} target="_blank" rel="noopener noreferrer" data-cta="location_bar" data-cta-name="directions"
+   aria-label={es ? 'Direcciones a Maxim Autos, 9101 Terminal Ave, Skokie, IL' : 'Directions to Maxim Autos, 9101 Terminal Ave, Skokie, IL'}
+   class="lg:hidden flex items-center justify-between sm:justify-center gap-2 sm:gap-4 min-h-[48px] px-4 bg-white border-b border-gray-200 text-navy active:bg-gray-50">
+  <span class="flex items-center gap-1.5 min-w-0">
+    <Icon name="location_on" class="text-[28px] text-orange shrink-0" fill />
+    <span class="font-extrabold text-[15px] leading-tight">9101 Terminal Ave, Skokie</span>
+  </span>
+  <span class="shrink-0 inline-flex items-center gap-0.5 bg-navy text-white text-[13px] font-bold rounded-full pl-3 pr-1.5 py-1.5">
+    {es ? 'Direcciones' : 'Directions'}
+    <Icon name="chevron_right" class="text-base" />
+  </span>
+</a>
