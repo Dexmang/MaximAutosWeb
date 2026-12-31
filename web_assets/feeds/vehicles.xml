@@ -4,7 +4,7 @@
   <title>Maxim Autos Vehicle Inventory</title>
   <link>https://www.maximautos.com/</link>
   <description>Used vehicles for sale at Maxim Autos in Skokie, IL 60077. Phone +18475108947.</description>
-  <lastBuildDate>2026-12-31T00:30:20.875Z</lastBuildDate>
+  <lastBuildDate>2026-12-31T01:00:19.414Z</lastBuildDate>
   <item>
     <g:id>1GCVKREC9FZ377518</g:id>
     <g:title>2015 Chevrolet Silverado 1500 Z71 LT Pickup 4D 6 1/2 ft</g:title>
@@ -108,7 +108,7 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-8404e10a6ea7421996d04d3f9bc9d0e3.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-dbc67c99c4c64a89b407d861092a8d80.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>6850 USD</g:price>
+    <g:price>6450 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Nissan</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -128,7 +128,7 @@
     <g:custom_label_0>age_31_60</g:custom_label_0>
     <g:custom_label_1>sedan</g:custom_label_1>
     <g:custom_label_2>price_under_8k</g:custom_label_2>
-    <g:custom_label_3>cg_unrated</g:custom_label_3>
+    <g:custom_label_3>cg_great_deal</g:custom_label_3>
     <g:custom_label_4>two_wheel_drive</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Nissan Altima inspected before sale?</g:question>
@@ -752,12 +752,12 @@
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>KM8J3CAL2MU288555</g:identifier>
+      <g:identifier>WA1BNAFY9K2076525</g:identifier>
     </g:related_product>
     <g:related_product>
       <g:relationship_type>substitute</g:relationship_type>
       <g:identifier_type>id</g:identifier_type>
-      <g:identifier>WA1BNAFY9K2076525</g:identifier>
+      <g:identifier>KM8J3CAL2MU288555</g:identifier>
     </g:related_product>
   </item>
   <item>
@@ -978,7 +978,7 @@
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-307f9880e1d9418bb124155bcc5573be.jpg</g:additional_image_link>
     <g:additional_image_link>https://imagesdl.dealercenter.net/1289/856/202612-cf67732820e84b1db08bf28ea2a278be.jpg</g:additional_image_link>
     <g:condition>used</g:condition>
-    <g:price>13595 USD</g:price>
+    <g:price>13450 USD</g:price>
     <g:availability>in_stock</g:availability>
     <g:brand>Audi</g:brand>
     <g:google_product_category>Vehicles &amp; Parts &gt; Vehicles &gt; Motor Vehicles &gt; Cars, Trucks &amp; Vans</g:google_product_category>
@@ -998,7 +998,7 @@
     <g:custom_label_0>age_0_30</g:custom_label_0>
     <g:custom_label_1>suv</g:custom_label_1>
     <g:custom_label_2>price_12k_plus</g:custom_label_2>
-    <g:custom_label_3>cg_unrated</g:custom_label_3>
+    <g:custom_label_3>cg_good_deal</g:custom_label_3>
     <g:custom_label_4>awd_4wd</g:custom_label_4>
     <g:question_and_answer>
       <g:question>Is this used Audi Q5 inspected before sale?</g:question>
