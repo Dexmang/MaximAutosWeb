@@ -58,14 +58,14 @@ const primaryLinks = isSpanish
       { href: `${base}/es/inventario`, label: 'Inventario' },
       { href: `${base}/es/financiamiento`, label: 'Financiamiento' },
       { href: `${base}/es/vender-intercambiar`, label: 'Vender / Cambiar' },
-      { href: `${base}/es/compra-en-linea`, label: 'Entrega a Domicilio' },
-      { href: `${base}/es/sobre-nosotros`, label: 'Nosotros' },
+      { href: `${base}/es/compra-en-linea`, label: 'Envío a Todo EE.UU.', ship: true },
+      { href: `${base}/es/sobre-nosotros`, label: 'Nosotros', wide: true },
     ]
   : [
       { href: `${base}/inventory`, label: 'Inventory' },
       { href: `${base}/financing`, label: 'Financing' },
       { href: `${base}/sell-trade`, label: 'Sell / Trade' },
-      { href: `${base}/ship`, label: 'Delivered Anywhere' },
+      { href: `${base}/ship`, label: 'We Ship Nationwide', ship: true },
       { href: `${base}/about`, label: 'About' },
     ];
 
@@ -85,6 +85,7 @@ const secondaryLinks = isSpanish
 const directionsUrl = 'https://www.google.com/search?q=Maxim+Autos+9101+Terminal+Ave+Skokie+IL+60077+directions';
 
 // Full credit application, surfaced in the header chrome on every page
+const shipHref = isSpanish ? `${base}/es/compra-en-linea#delivery` : `${base}/ship#delivery`;
 const applyHref = isSpanish ? `${base}/es/aplicacion-de-credito` : `${base}/apply`;
 
 const chrome = isSpanish
@@ -93,8 +94,8 @@ const chrome = isSpanish
       textJerry: 'Escribe a Jerry',
       callOrText: 'Llama o Escribe',
       applyFull: 'Solicitud Completa de Crédito',
-      applyBand: 'Solicitud completa de crédito',
-      applyBandSub: 'unos 5 minutos',
+      applyBand: 'Solicitud de crédito',
+      shipBand: 'Envío a todo EE.UU.',
       directionsAria: 'Obtener direcciones a Maxim Autos',
       toggleMenuAria: 'Abrir menú',
       directionsMobile: 'Direcciones, 9101 Terminal Ave, Skokie IL',
@@ -104,8 +105,8 @@ const chrome = isSpanish
       textJerry: 'Text Jerry',
       callOrText: 'Call or Text',
       applyFull: 'Full Credit Application',
-      applyBand: 'Full credit application',
-      applyBandSub: 'about 5 minutes',
+      applyBand: 'Credit application',
+      shipBand: 'We ship nationwide',
       directionsAria: 'Get directions to Maxim Autos',
       toggleMenuAria: 'Toggle menu',
       directionsMobile: 'Directions, 9101 Terminal Ave, Skokie IL',
@@ -157,26 +158,34 @@ const chrome = isSpanish
       <!-- CARFAX shield from 640 up. Below that its width goes to legible rating type. -->
       <img src={`${base}/brand/carfax/advantage-dealer.png`} alt="CARFAX Advantage Dealer"
            width="714" height="525"
-           class="hidden sm:block h-9 md:h-10 w-auto shrink-0" loading="eager" />
+           class="hidden sm:block lg:hidden xl:block h-9 md:h-10 w-auto shrink-0" loading="eager" />
     </div>
 
     <!-- Desktop Nav -->
-    <div class="hidden lg:flex items-center gap-6">
+    <div class="hidden lg:flex items-center gap-3.5 xl:gap-5 whitespace-nowrap">
       {primaryLinks.map(link => (
         <a
-          href={link.href}
-          class:list={[
-            'text-sm font-medium transition-colors duration-200',
-            currentPath.startsWith(link.href)
-              ? 'text-navy border-b-2 border-orange pb-1'
-              : 'text-gray-500 hover:text-navy',
-          ]}
+          href={(link as any).ship ? shipHref : link.href}
+          data-cta={(link as any).ship ? 'header' : undefined}
+          data-cta-name={(link as any).ship ? 'ship_nationwide' : undefined}
+          class:list={(link as any).ship
+            // Nationwide shipping is a button, not a gray link (Jerry, 2026-12-31: "very hard to
+            // see that we ship nationwide"). This bar is pinned, so it stays on every page.
+            ? ['inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-2.5 xl:px-3 py-2 text-sm font-bold text-white bg-navy hover:bg-navy-light transition-colors']
+            : [
+                'text-sm font-medium transition-colors duration-200',
+                (link as any).wide && 'hidden xl:inline',
+                currentPath.startsWith(link.href)
+                  ? 'text-navy border-b-2 border-orange pb-1'
+                  : 'text-gray-500 hover:text-navy',
+              ]}
         >
+          {(link as any).ship && <Icon name="local_shipping" class="text-base text-orange" fill />}
           {link.label}
         </a>
       ))}
       <a href={directionsUrl} target="_blank" rel="noopener"
-         class="flex items-center gap-1 text-sm font-medium text-gray-500 hover:text-navy transition-colors duration-200">
+         class:list={["hidden items-center gap-1 text-sm font-medium text-gray-500 hover:text-navy transition-colors duration-200", isSpanish ? "2xl:flex" : "xl:flex"]}>
         <Icon name="location_on" class="text-base" fill />
         {chrome.directions}
       </a>
@@ -197,7 +206,7 @@ const chrome = isSpanish
       <div class="hidden lg:flex items-center gap-2 bg-surface border border-gray-200 rounded-lg px-3 py-2">
         <Icon name="phone" class="text-base text-navy" fill />
         <div class="leading-none">
-          <p class="text-sm font-bold text-navy leading-none">(847) 510-8947</p>
+          <p class="text-sm font-bold text-navy leading-none whitespace-nowrap">(847) 510-8947</p>
           <p class="text-xs text-gray-400 mt-0.5">{chrome.callOrText}</p>
         </div>
       </div>
@@ -232,15 +241,20 @@ const chrome = isSpanish
        like navy type on orange. It is 2.69:1, under the 4.5:1 line, and he chose it knowing that
        (navy was 5.77:1, 2026-12-10 to 2026-12-11). The small line is semibold to help it read.
        -->
+  <!-- Two halves since 2026-12-31 (Jerry: "very hard to see that we ship nationwide"): the
+       credit application on orange, nationwide shipping on navy, landing on its ZIP box. -->
   {!onApplyPage && (
     <div data-apply-band class="lg:hidden absolute inset-x-0 top-[57px] md:top-[61px] h-9 overflow-hidden">
-      <a href={applyHref} data-cta="header_band" data-cta-name="apply"
-         class="h-9 flex items-center justify-center gap-2 bg-orange text-white text-sm font-bold px-4 hover:bg-orange-dark transition-colors">
-        <Icon name="edit_note" class="text-base" fill />
-        <span>{chrome.applyBand}</span>
-        <span class="font-semibold text-xs">{chrome.applyBandSub}</span>
-        <Icon name="chevron_right" class="text-base" />
-      </a>
+      <div class="h-9 grid grid-cols-2 text-white text-[13px] min-[375px]:text-sm font-bold whitespace-nowrap">
+        <a href={applyHref} data-cta="header_band" data-cta-name="apply"
+           class="flex items-center justify-center gap-1.5 bg-orange hover:bg-orange-dark transition-colors">
+          <Icon name="edit_note" class="text-base" fill />{chrome.applyBand}
+        </a>
+        <a href={shipHref} data-cta="header_band" data-cta-name="ship_nationwide"
+           class="flex items-center justify-center gap-1.5 bg-navy hover:bg-navy-light transition-colors">
+          <Icon name="local_shipping" class="text-base text-orange" fill />{chrome.shipBand}
+        </a>
+      </div>
     </div>
   )}
 
@@ -279,12 +293,12 @@ const chrome = isSpanish
   </div>
 </nav>
 <!-- Holds the band's place at the top of the page; the band itself is laid over it. -->
-{!onApplyPage && <div class="lg:hidden h-9 bg-orange" aria-hidden="true"></div>}
+{!onApplyPage && <div class="lg:hidden h-9 bg-navy" aria-hidden="true"></div>}
 
 <style is:global>
-  [data-apply-band] > a { transition: transform 0.2s ease, background-color 0.15s ease; }
+  [data-apply-band] > div { transition: transform 0.2s ease; }
   html.apply-band-off [data-apply-band] { visibility: hidden; transition: visibility 0s 0.2s; }
-  html.apply-band-off [data-apply-band] > a { transform: translateY(-100%); }
+  html.apply-band-off [data-apply-band] > div { transform: translateY(-100%); }
   /* A bar pinned under the header (the inventory sort and filter row) gives its title line
      back to the header while the band is away, so the freed space reaches the cars. Phones
      only: from md up that bar is a single row. */
@@ -293,7 +307,7 @@ const chrome = isSpanish
     html.apply-band-off .pinned-under-band { top: 23px; }
   }
   @media (prefers-reduced-motion: reduce) {
-    [data-apply-band] > a, .pinned-under-band { transition: none; }
+    [data-apply-band] > div, .pinned-under-band { transition: none; }
   }
 </style>
 
