@@ -1,6 +1,6 @@
 {
   "source": "pka_hub.db ma_vehicles + vPIC",
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "by_vin": {
     "1GCVKREC9FZ377518": {
       "year": 2015,
@@ -212,7 +212,7 @@
       "make": "Nissan",
       "model": "Altima",
       "trim": "2.5 SV",
-      "price": 6850,
+      "price": 6450,
       "mileage": 94730,
       "exteriorColor": "Gray",
       "interiorColor": "Black",
@@ -1939,7 +1939,7 @@
       "make": "Audi",
       "model": "Q5",
       "trim": "Premium Plus",
-      "price": 13595,
+      "price": 13450,
       "mileage": 103170,
       "exteriorColor": "Blue",
       "interiorColor": "Beige",
@@ -2011,8 +2011,8 @@
       "dateAdded": "2026-12-29",
       "featured": true,
       "sortOrder": 0,
-      "dealRating": "",
-      "priceSavings": 0,
+      "dealRating": "GOOD_PRICE",
+      "priceSavings": 461,
       "description": "2019 Audi Q5 45 TFSI quattro Premium Plus in Moonlight Blue over Atlas Beige leather. Original MSRP $52,295. 2.0L turbo with 248 hp, 7-speed S tronic, quattro all-wheel drive, EPA 22 city / 27 highway. The factory Premium Plus package adds a panoramic sunroof, Audi virtual cockpit, MMI Navigation plus, LED headlights, 19-inch wheels, blind spot monitoring (Audi side assist), parking sensors, advanced key, driver's seat memory, power-folding mirrors, and Audi phone box with rear USB ports. Also equipped with Apple CarPlay and Android Auto, heated front seats, three-zone climate control, power tailgate, rearview camera, and walnut wood inlays. No dealer fees. Free CARFAX. The Maxim Autos Difference Independent inspection report included with every vehicle Metal plates issued on the spot, drive home today, skip the DMV No dealer fees at Maxim Autos, ever. The price you see is the price you pay, plus tax, title, and license. Financing for all credit levels Skokie, IL, Evanston, Niles, Morton Grove, Lincolnwood, Des Plaines, North Shore Chicago. Call or text (847) 510-8947 to confirm it is still available. Every car inspected. Every price transparent. Every car documented.",
       "highlights": [
         "Premium Plus trim",
