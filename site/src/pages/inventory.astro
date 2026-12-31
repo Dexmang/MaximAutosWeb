@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import VehicleCard from '../components/VehicleCard.astro';
 import Icon from '../components/Icon.astro';
+import DeliveryCallout from '../components/DeliveryCallout.astro';
 import vehicles from '../data/vehicles.json';
 import suburbs from '../data/suburbs.json';
 import facts from '../data/facts.json';
@@ -230,6 +231,7 @@ const driveChips = [
         <Icon name="sms" class="text-xl text-orange shrink-0" fill />
         <span><span class="font-extrabold text-navy">Our cars sell fast</span> and the site updates a few times a day, so a car can sell before its page comes down. Call or text <a href="tel:8475108947" data-cta="body" data-cta-name="confirm_availability" class="font-bold text-navy underline underline-offset-2 whitespace-nowrap">(847) 510-8947</a> before you drive over and Jerry will confirm the one you want is still here.</span>
       </p>
+      <DeliveryCallout variant="line" lang="en" class="-mt-2 mb-1" />
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="vehicle-grid">
         {liveVehicles.map((v, i) => (
           <div
@@ -270,16 +272,8 @@ const driveChips = [
       <!-- Payment disclaimer -->
       <p class="text-sm text-gray-600 mt-4">* Est. payment based on 10% down, 9.9% APR, 60-month term. For illustrative purposes only. Actual terms vary by credit.</p>
 
-      <!-- Shipping callout: one instance, below the grid at every breakpoint, so nothing
-           sits between the pinned bar and the first car (R1-08). The "complete online"
-           sentence is gone; September 4D killed that claim unqualified. -->
-      <div class="mt-6 rounded-xl border border-navy/10 bg-navy/5 px-4 py-3 flex items-center gap-3">
-        <Icon name="local_shipping" class="text-xl text-navy" fill />
-        <p class="text-sm text-gray-700">
-          <span class="font-bold text-navy">Not local?</span> Any of these can be delivered to your door, anywhere in the U.S.
-          <a href={`${base}/ship`} class="text-orange-ink font-bold hover:underline ml-1">How it works →</a>
-        </p>
-      </div>
+      <!-- Delivery band (Jerry, 2026-12-31): below the grid, reached from the line above it. -->
+      <DeliveryCallout variant="band" lang="en" class="mt-6" />
 
       <!-- No Results -->
       <div id="no-results" class="hidden text-center py-20">

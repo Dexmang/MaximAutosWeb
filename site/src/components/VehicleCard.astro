@@ -1,6 +1,7 @@
 ---
 import TrustPair from './TrustPair.astro';
 import Icon from './Icon.astro';
+import DeliveryCallout from './DeliveryCallout.astro';
 import { isDcPhoto as isDcUrl, dcResize, dcWebpSrcset } from '../lib/dc-image';
 
 interface Props {
@@ -172,6 +173,7 @@ const fullSrc = isDcPhoto && photoSrc ? dcResize(photoSrc, 1024, 768) : undefine
       <span class="text-xl font-extrabold text-navy">${price.toLocaleString()}</span>
       <TrustPair variant="fee" lang={lang} />
     </div>
+    <DeliveryCallout variant="card" lang={lang} class="mt-2" />
     {/* The CarGurus deal rating, when the car has one. No CARFAX label or link on a card: the
         report shows on the car page only (Jerry, 2026-11-27). */}
     {dealBadge && (

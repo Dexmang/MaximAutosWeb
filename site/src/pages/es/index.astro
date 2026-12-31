@@ -6,6 +6,7 @@ import VehicleCard from '../../components/VehicleCard.astro';
 import PriceBandNote from '../../components/PriceBandNote.astro';
 import ReviewRotator from '../../components/ReviewRotator.astro';
 import Icon from '../../components/Icon.astro';
+import DeliveryCallout from '../../components/DeliveryCallout.astro';
 import vehicles from '../../data/vehicles.json';
 import reviews from '../../data/reviews.json';
 import { heroName } from '../../lib/hero-season';
@@ -148,7 +149,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
         {/* Paired note, required. See PriceBandNote.astro and the unpaired-segment-band
             rule in scripts/lint-copy.mjs. Guardrail D4: every English disclosure needs its
             Spanish equivalent on the matching /es/ page. */}
-        <PriceBandNote lang="es" class="text-white mb-3 max-w-lg md:max-w-2xl" />
+        <PriceBandNote lang="es" class="text-white mb-1 max-w-lg md:max-w-2xl" />
+        <DeliveryCallout variant="line" lang="es" onDark />
         {/* Chips: apuntaban a /es/inventario?price= y ?body=, que robots.txt bloquea con
             `Disallow: /es/inventario?`. Ahora apuntan a /es/inventario sin parámetros
             (September P1-21). Como los tres llevan a la misma URL, se ocultan bajo md y en
@@ -240,14 +242,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
           Ver Todo el Inventario <Icon name="arrow_forward" />
         </a>
       </div>
-      <!-- Entrega nacional -->
-      <div class="mt-8 flex items-center justify-center gap-3 bg-navy/5 border border-navy/10 rounded-xl px-6 py-4">
-        <Icon name="local_shipping" class="text-2xl text-navy shrink-0" fill />
-        <p class="text-sm text-gray-700">
-          <span class="font-bold text-navy">Prefiero comprar desde casa?</span> Completa toda la compra en línea, local o a nivel nacional. Recoge en Skokie o pide entrega a domicilio.
-          <a href={`${base}/es/compra-en-linea`} class="text-orange-ink font-bold hover:underline ml-1">Cómo funciona →</a>
-        </p>
-      </div>
+      <!-- Delivery band (Jerry, 2026-12-31): replaces the pale one line box. -->
+      <DeliveryCallout variant="band" lang="es" class="mt-8" />
     </div>
   </section>
 
