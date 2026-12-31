@@ -94,6 +94,33 @@ export const IL_FEES = {
 };
 
 /**
+ * Buyers outside Illinois, for the delivered price in OtdEstimate.astro (Jerry, 2026-12-31).
+ *
+ * pickupTax   IDOR Form ST-58 (R-04/26), read 2026-12-31: the states whose residents pay
+ *             Illinois tax when they take the car HERE, and the rate. Every state not listed is
+ *             reciprocal, 0 at pickup with a signed ST-588 and a drive away permit or their own
+ *             plates. A car delivered outside Illinois carries no Illinois tax for any state
+ *             (ST-556 instructions, Section 5, box F). Recheck ST-58 every January and July.
+ * shipping    Estimates to the buyer, open transport. Bands come from the /ship table and from
+ *             Maxim's own loads (Madison WI 450, Atlanta area 850). A state with no band prints
+ *             "quoted", never a guess: one Maxim load from California cost 1,600 in 2026.
+ */
+const band = (low, high, states) => Object.fromEntries(states.split(' ').map(st => [st, [low, high]]));
+export const OUT_OF_STATE = {
+  validFrom: '2026-04-01',
+  source: 'IDOR Form ST-58 (R-04/26); shipping bands from the /ship table and Maxim loads, 2026',
+  pickupTax: { AZ: 0.056, CA: 0.0625, FL: 0.06, HI: 0.04, IN: 0.0625, MA: 0.0625, MI: 0.06, SC: 0.05 },
+  pickupTaxMax: { SC: 500 },
+  shipping: {
+    ...band(350, 500, 'WI IN MO IA'),
+    ...band(450, 650, 'MI MN OH KY'),
+    ...band(700, 900, 'NY GA NC SC VA WV PA MD DC DE AL AR NE KS'),
+    ...band(850, 1075, 'TX FL TN NJ CT RI MA VT NH ME LA MS OK SD ND'),
+    ...band(950, 1225, 'CO'),
+  },
+};
+
+/**
  * Derive every live fact.
  *
  * @param {object}   input
@@ -243,6 +270,7 @@ export function deriveFacts({ vehicles = [], reviews = {}, suburbs = [], now = n
       collarPct: pct(IL_VEHICLE_TAX.collar),
       statePct: pct(IL_VEHICLE_TAX.state),
     },
+    outOfState: OUT_OF_STATE,
     fees: {
       validFrom: IL_FEES.validFrom,
       source: IL_FEES.source,

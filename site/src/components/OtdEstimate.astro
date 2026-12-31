@@ -22,8 +22,11 @@
  *     (475.360(d)). No savings counter.
  *   - Split ZIPs resolve to the higher rate (zip-regions.json), and a Cook ZIP that contains
  *     Chicago addresses (zip-regions.chicagoSplit, from the Census place file) starts with the
- *     Chicago switch on, so the estimate can only overstate, never understate. Out of state
- *     ZIPs get no number (ST-58 varies by state).
+ *     Chicago switch on, so the estimate can only overstate, never understate.
+ *   - Out of state ZIPs (Jerry, 2026-12-31) get a delivered price: the car plus a shipping
+ *     estimate, or the pickup figure with the ST-58 tax. The figures live in the ledger
+ *     (facts.outOfState). A state with no shipping band reads "quoted", and the buyer's own
+ *     state tax and registration are always named as not included.
  *   - The ERT filing is a real per deal charge (Jerry, 2026-10-13). It is its own labelled
  *     line inside the title and plates group, on every surface that states a total, so no
  *     buyer meets it for the first time at the desk. Its value lives in the ledger; at 0 the
@@ -94,7 +97,36 @@ const t = es
       capRest: '',
       heading: 'Tu total estimado al firmar',
       zipLabel: 'Código postal',
-      zipHint: 'Escribe tu código postal para ver el impuesto de Illinois de tu dirección.',
+      zipHint: 'Escribe tu código postal. Fuera de Illinois verás el precio con entrega.',
+      foldOut: '¿Vives en otro estado? Mira tu precio con entrega',
+      subOut: 'El auto y el envío a tu puerta, antes del impuesto y registro de tu estado.',
+      how: '¿Cómo lo quieres?',
+      deliver: 'Con entrega',
+      pickup: 'Lo recojo',
+      rowShip: 'Envío estimado',
+      quoted: 'Jerry lo cotiza',
+      rowDelivered: 'Estimado con entrega',
+      rowPickup: 'Precio más impuesto de Illinois',
+      range: '{a} a {b}',
+      plusShip: '{a} más envío',
+      toState: 'Entrega en {state}',
+      fromState: 'Recoges en Skokie, registras en {state}',
+      miniDeliver: 'envío estimado incluido',
+      miniQuote: 'envío por cotizar',
+      miniPickup: 'sin envío',
+      taxDelivered: 'Entregado fuera de Illinois',
+      taxPickup: 'Tasa para {state}, {pct}',
+      noteShip: 'El envío es un estimado en transporte abierto. Jerry te da la cotización exacta antes de que te comprometas.',
+      noteQuote: 'Jerry te da la cotización exacta del envío a {state} antes de que te comprometas.',
+      noteDelivered: 'Illinois no cobra impuesto de venta cuando entregamos el auto fuera de Illinois.',
+      notePickupZero: 'Illinois no cobra impuesto de venta si registras el auto en {state} y firmas el formulario estatal de no residente.',
+      notePickupTax: 'Si recoges el auto aquí, Illinois cobra {pct} a los residentes de {state}. Es posible que {state} te lo acredite al registrarlo.',
+      notePermit: 'El permiso de Illinois para manejar a casa es aparte y se confirma al firmar.',
+      noteHome: 'No incluye el impuesto, título y registro de {state}, que pagas en tu estado. Confirma tu total final con tu estado.',
+      ctaZip: 'Enviar mi código postal',
+      smsDeliver: 'Hola Jerry, me interesa el {title}{stockPart}, precio {price}. Mi código postal es {zip}, {state}. Su sitio estimó {total} con entrega. ¿Cuál es la cotización exacta del envío?',
+      smsPickup: 'Hola Jerry, me interesa el {title}{stockPart}, precio {price}. Mi código postal es {zip}, {state}, y quiero recogerlo en Skokie. ¿Cuál sería mi total exacto?',
+      mapLabel: 'Mapa de la ruta de Skokie a {state}',
       zipMore: 'Sigue escribiendo, cinco dígitos.',
       platesLegend: 'Placas',
       platesNew: 'Placas nuevas',
@@ -142,7 +174,36 @@ const t = es
       capRest: '',
       heading: 'Your estimated total at signing',
       zipLabel: 'ZIP code',
-      zipHint: 'Enter your ZIP to see the Illinois tax for your address.',
+      zipHint: 'Enter your ZIP. Outside Illinois, you see a delivered price.',
+      foldOut: 'Out of state? See your delivered price',
+      subOut: 'The car plus shipping to your door, before your own state tax and registration.',
+      how: 'How do you want it?',
+      deliver: 'Deliver it',
+      pickup: 'Pick it up',
+      rowShip: 'Shipping estimate',
+      quoted: 'Jerry quotes it',
+      rowDelivered: 'Delivered estimate',
+      rowPickup: 'Price plus Illinois tax',
+      range: '{a} to {b}',
+      plusShip: '{a} plus shipping',
+      toState: 'Delivered to {state}',
+      fromState: 'Pick up in Skokie, register in {state}',
+      miniDeliver: 'shipping estimate included',
+      miniQuote: 'shipping quoted for you',
+      miniPickup: 'no shipping',
+      taxDelivered: 'Delivered outside Illinois',
+      taxPickup: 'Rate for {state}, {pct}',
+      noteShip: 'Shipping is an estimate for open transport. Jerry gives you the exact quote before you commit.',
+      noteQuote: 'Jerry gives you the exact shipping quote to {state} before you commit.',
+      noteDelivered: 'Illinois collects no sales tax when we deliver the car outside Illinois.',
+      notePickupZero: 'Illinois collects no sales tax when you register the car in {state} and sign the state nonresident form.',
+      notePickupTax: 'When you pick the car up here, Illinois collects {pct} from {state} residents. {state} may credit it when you register.',
+      notePermit: 'The Illinois permit to drive it home is extra and confirmed at signing.',
+      noteHome: 'Not included: {state} tax, title and registration, which you pay at home. Confirm your final number with your state.',
+      ctaZip: 'Text Jerry my ZIP',
+      smsDeliver: 'Hi Jerry, I am looking at the {title}{stockPart}, price {price}. My ZIP is {zip}, {state}. Your site estimated {total} delivered. What is the exact shipping quote?',
+      smsPickup: 'Hi Jerry, I am looking at the {title}{stockPart}, price {price}. My ZIP is {zip}, {state}, and I want to pick it up in Skokie. What would my exact total be?',
+      mapLabel: 'Map of the route from Skokie to {state}',
       zipMore: 'Keep typing, five digits.',
       platesLegend: 'Plates',
       platesNew: 'New plates',
@@ -227,14 +288,17 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
   {collapsible && (
     <summary class="list-none [&::-webkit-details-marker]:hidden cursor-pointer select-none">
       <span class="flex items-baseline justify-between gap-3">
-        <span class="font-headline text-sm font-bold text-navy">{t.rowTotal}</span>
-        <span class="inline-flex items-center gap-1 shrink-0">
+        <span data-otd-mini-lbl class="font-headline text-sm font-bold text-navy">{t.rowTotal}</span>
+        <span class="inline-flex items-center justify-end gap-1 min-w-0 text-right">
           <span data-otd-mini-total class="font-headline text-lg font-extrabold text-navy tabular-nums">{money(defaultTotal)}</span>
           <Icon name="expand_more" class="text-xl text-gray-500 transition-transform duration-200 group-open:rotate-180" />
         </span>
       </span>
       <span class="block mt-0.5 text-sm leading-snug text-gray-600" data-nosnippet>
         <span data-otd-mini-rate>{t.regions.default}</span><span aria-hidden="true"> · </span><span data-otd-mini-plates>{t.platesNewWord}</span><span class="group-open:hidden"><span aria-hidden="true"> · </span><span class="font-semibold text-navy underline underline-offset-2">{t.foldOpen}</span></span>
+      </span>
+      <span data-otd-fold-out class="group-open:hidden mt-1 flex items-center gap-1.5 text-sm font-semibold text-navy">
+        <Icon name="local_shipping" class="text-lg text-orange" fill /><span class="underline underline-offset-2">{t.foldOut}</span>
       </span>
     </summary>
   )}
@@ -247,14 +311,14 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
         <Icon name="calculate" class="text-2xl text-orange shrink-0 mt-0.5" fill />
         <div>
           <Heading class="font-headline text-base md:text-lg font-extrabold leading-tight">{t.headline}</Heading>
-          <p class="text-sm text-white/80 leading-snug mt-0.5">{t.sub}</p>
+          <p data-otd-sub class="text-sm text-white/80 leading-snug mt-0.5">{t.sub}</p>
         </div>
       </div>
       <p class="text-sm text-gray-700 leading-snug">
         <span class="font-bold text-green-700">{t.capLead}</span>{t.capRest && <>{' '}{t.capRest}</>}
       </p>
 
-      <p class="font-headline text-sm font-bold text-navy mt-3 uppercase tracking-wide">{t.heading}</p>
+      <p class="font-headline text-sm font-bold text-navy mt-3 uppercase tracking-wide" data-otd-il>{t.heading}</p>
     </>
   )}
   {collapsible && <div class="mt-2.5 border-t border-gray-200" aria-hidden="true"></div>}
@@ -273,7 +337,7 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
              placeholder="60077" aria-label={t.zipLabel}
              class="w-24 h-11 border border-gray-300 rounded-lg px-2.5 text-base font-semibold text-navy tabular-nums focus:border-orange focus:ring-1 focus:ring-orange" />
     </label>
-    <fieldset class="flex items-center gap-3">
+    <fieldset data-otd-il class="flex items-center gap-3">
       <legend class="sr-only">{t.platesLegend}</legend>
       <label class="flex items-center gap-1.5 h-11"><input type="radio" name={`otd-plates-${uid}`} value="new" checked data-otd-plates class="accent-orange w-4 h-4" />{t.platesNew}</label>
       <label class="flex items-center gap-1.5 h-11"><input type="radio" name={`otd-plates-${uid}`} value="transfer" data-otd-plates class="accent-orange w-4 h-4" />{t.platesTransfer}</label>
@@ -284,25 +348,49 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
   </label>
   <p data-otd-where class="mt-1 text-sm text-gray-600">{t.zipHint}</p>
 
+  {/* Outside Illinois: deliver or pick up, and the route. The map file loads only then. */}
+  <div data-otd-away class="hidden">
+    <fieldset class="mt-1 grid grid-cols-2 gap-2 text-sm">
+      <legend class="sr-only">{t.how}</legend>
+      {[['deliver', t.deliver], ['pickup', t.pickup]].map(([value, text]) => (
+        <label class="flex items-center justify-center min-h-[44px] px-2 py-1.5 text-center leading-tight font-semibold text-navy border border-gray-300 rounded-lg cursor-pointer has-[:checked]:border-navy has-[:checked]:bg-navy/5 has-[:checked]:ring-1 has-[:checked]:ring-navy has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-orange">
+          <input type="radio" name={`otd-how-${uid}`} value={value} checked={value === 'deliver'} data-otd-how class="sr-only" />{text}
+        </label>
+      ))}
+    </fieldset>
+    <svg data-otd-map data-src={`${base}/brand/us-map.svg`} viewBox="-58 8 1016 600" role="img" class="block w-full max-w-[380px] mx-auto mt-2">
+      <image data-otd-map-img x="-58" y="8" width="1016" height="600" />
+      <path data-otd-route fill="none" stroke="#f08010" stroke-width="7" stroke-linecap="round" />
+      <circle data-otd-from r="12" fill="#0a2540" stroke="#fff" stroke-width="4" />
+      <circle data-otd-to r="12" fill="#f08010" stroke="#fff" stroke-width="4" />
+    </svg>
+  </div>
+
   <dl class="mt-2 text-sm tabular-nums divide-y divide-gray-100">
     <div class="flex justify-between gap-3 py-1.5"><dt class="text-gray-700">{t.rowPrice}</dt><dd data-otd-price-out class="font-semibold text-navy">{money(price)}</dd></div>
     <div class="flex justify-between gap-3 py-1.5"><dt class="text-gray-700">{t.rowFees}</dt><dd class="font-bold text-green-700">{money(0)}</dd></div>
+    <div data-otd-ship-row class="hidden flex justify-between gap-3 py-1.5" data-nosnippet>
+      <dt class="text-gray-700">{t.rowShip}</dt><dd data-otd-ship class="font-semibold text-navy shrink-0"></dd>
+    </div>
     <div class="flex justify-between gap-3 py-1.5" data-nosnippet>
       <dt class="text-gray-700">{t.rowTax}<span data-otd-rate class="block text-sm text-gray-500">{t.regions.default}</span></dt>
       <dd data-otd-tax class="font-semibold text-navy shrink-0">{money(defaultTax)}</dd>
     </div>
-    <div class="flex justify-between gap-3 py-1.5"><dt class="text-gray-700">{t.rowTitle}</dt><dd class="font-semibold text-navy">{money(F.title)}</dd></div>
+    <div data-otd-il class="flex justify-between gap-3 py-1.5"><dt class="text-gray-700">{t.rowTitle}</dt><dd class="font-semibold text-navy">{money(F.title)}</dd></div>
     {F.ert > 0 && (
-      <div class="flex justify-between gap-3 py-1.5"><dt class="text-gray-700">{t.rowErt}</dt><dd class="font-semibold text-navy shrink-0">{money(F.ert)}</dd></div>
+      <div data-otd-il class="flex justify-between gap-3 py-1.5"><dt class="text-gray-700">{t.rowErt}</dt><dd class="font-semibold text-navy shrink-0">{money(F.ert)}</dd></div>
     )}
-    <div class="flex justify-between gap-3 py-1.5"><dt data-otd-plates-lbl class="text-gray-700">{t.rowPlatesNew}</dt><dd data-otd-plates-out class="font-semibold text-navy">{money(F.plates)}</dd></div>
+    <div data-otd-il class="flex justify-between gap-3 py-1.5"><dt data-otd-plates-lbl class="text-gray-700">{t.rowPlatesNew}</dt><dd data-otd-plates-out class="font-semibold text-navy">{money(F.plates)}</dd></div>
     <div class="flex justify-between items-baseline gap-3 pt-2.5" data-nosnippet>
-      <dt class="font-bold text-navy">{t.rowTotal}</dt>
+      <dt data-otd-total-lbl class="font-bold text-navy">{t.rowTotal}</dt>
       <dd data-otd-total class={`font-headline ${hasPicker ? 'text-lg' : collapsible ? 'text-xl' : 'text-2xl'} font-extrabold text-navy text-right`}>{money(defaultTotal)}</dd>
     </div>
   </dl>
 
-  <p class="mt-2 text-sm leading-snug text-gray-600">{t.note}</p>
+  <p data-otd-il class="mt-2 text-sm leading-snug text-gray-600">{t.note}</p>
+  <div data-otd-away-note class="hidden mt-2 text-sm leading-snug text-gray-700 bg-navy/5 rounded-lg p-3">
+    <span data-otd-away-text></span>{' '}<a href={t.outHref} class="font-semibold text-navy underline underline-offset-2" data-cta-name="ship_how_it_works">{t.outLink}</a>
+  </div>
   <div data-otd-out class="hidden mt-2 text-sm leading-snug text-gray-700 bg-navy/5 rounded-lg p-3">
     {t.out}{' '}<a href={t.outHref} class="font-semibold text-navy underline underline-offset-2" data-cta-name="ship_how_it_works">{t.outLink}</a>
   </div>
@@ -310,7 +398,7 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
   <div class="mt-3 flex flex-wrap gap-2">
     <a data-otd-sms href={`sms:8475108947&body=${encodeURIComponent(defaultSms)}`}
        class="flex-1 min-w-[170px] h-11 inline-flex items-center justify-center gap-1.5 bg-orange text-white font-bold text-sm rounded-xl hover:bg-orange-light transition-colors">
-      <Icon name="sms" class="text-base" fill />{t.ctaText}
+      <Icon name="sms" class="text-base" fill /><span data-otd-cta>{t.ctaText}</span>
     </a>
     <a href="tel:8475108947"
        class="flex-1 min-w-[150px] h-11 inline-flex items-center justify-center gap-1.5 border-2 border-navy text-navy font-bold text-sm rounded-xl hover:bg-navy/5 transition-colors">
@@ -323,7 +411,10 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
 <script>
   import regions from '../data/zip-regions.json';
   import facts from '../data/facts.json';
+  import states from '../data/zip-states.json';
 
+  const OOS = facts.outOfState;
+  const stateOf = zip => states.ex[zip] || states.prefix[zip.slice(0, 3)] || null;
   const T = facts.taxes;
   const F = facts.fees;
   const cook = new Set(regions.cook);
@@ -331,6 +422,9 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
   const il = new Set(regions.il);
   const chicagoSplit = new Set(regions.chicagoSplit || []);
   const rules = regions.rules;
+
+  // Skokie on the same Albers grid as us-map.svg.
+  const SKOKIE = [636, 223];
 
   function region(zip) {
     if (!/^\d{5}$/.test(zip)) return null;
@@ -361,6 +455,65 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
       total: q('[data-otd-total]'), out: q('[data-otd-out]'), sms: q('[data-otd-sms]'),
       priceBig: q('[data-otd-price-big]'),
       miniTotal: q('[data-otd-mini-total]'), miniRate: q('[data-otd-mini-rate]'), miniPlates: q('[data-otd-mini-plates]'),
+      miniLbl: q('[data-otd-mini-lbl]'), foldOut: q('[data-otd-fold-out]'), sub: q('[data-otd-sub]'),
+      away: q('[data-otd-away]'), map: q('[data-otd-map]'), shipRow: q('[data-otd-ship-row]'), ship: q('[data-otd-ship]'),
+      totalLbl: q('[data-otd-total-lbl]'), note: q('[data-otd-away-note]'), noteText: q('[data-otd-away-text]'), cta: q('[data-otd-cta]'),
+    };
+    const ilOnly = Array.from(sec.querySelectorAll('[data-otd-il]'));
+    const howInputs = Array.from(sec.querySelectorAll('[data-otd-how]'));
+    const names = document.documentElement.lang.startsWith('es') ? { ...states.names, ...states.namesEs } : states.names;
+    const usd = n => '$' + Math.round(n).toLocaleString('en-US');
+
+    // Skokie to the middle of the buyer's state, over the outline map.
+    const drawRoute = (st, name) => {
+      const to = states.points[st];
+      el.map.classList.toggle('hidden', !to);
+      if (!to) return;
+      const img = el.map.querySelector('[data-otd-map-img]');
+      if (!img.getAttribute('href')) img.setAttribute('href', el.map.dataset.src);
+      const from = SKOKIE;
+      const lift = Math.min(70, Math.hypot(to[0] - from[0], to[1] - from[1]) / 4);
+      el.map.querySelector('[data-otd-route]').setAttribute('d', `M${from} Q${(from[0] + to[0]) / 2},${(from[1] + to[1]) / 2 - lift} ${to}`);
+      [['from', from], ['to', to]].forEach(([k, p]) => {
+        const c = el.map.querySelector(`[data-otd-${k}]`);
+        c.setAttribute('cx', p[0]); c.setAttribute('cy', p[1]);
+      });
+      el.map.setAttribute('aria-label', fill(s.mapLabel, { state: name }));
+    };
+
+    // Everything the block says for a buyer in a known state other than Illinois.
+    const renderAway = (st, z, price, title, stockPart) => {
+      const name = names[st];
+      const deliver = (howInputs.find(i => i.checked) || {}).value !== 'pickup';
+      const rate = OOS.pickupTax[st] || 0;
+      const pctText = Number((rate * 100).toFixed(2)) + '%';
+      const tax = deliver ? 0 : Math.round(Math.min(price * rate, OOS.pickupTaxMax[st] || Infinity) * 100) / 100;
+      const ship = OOS.shipping[st];
+      const total = !deliver ? money(price + tax)
+        : ship ? fill(s.range, { a: usd(price + ship[0]), b: usd(price + ship[1]) })
+        : fill(s.plusShip, { a: usd(price) });
+      const label = deliver ? s.rowDelivered : s.rowPickup;
+
+      el.where.textContent = fill(deliver ? s.toState : s.fromState, { state: name });
+      el.shipRow.classList.toggle('hidden', !deliver);
+      el.ship.textContent = ship ? fill(s.range, { a: usd(ship[0]), b: usd(ship[1]) }) : s.quoted;
+      el.tax.textContent = money(tax);
+      el.rate.textContent = deliver ? s.taxDelivered : fill(s.taxPickup, { state: name, pct: pctText });
+      el.total.textContent = total;
+      el.totalLbl.textContent = label;
+      el.noteText.textContent = (deliver
+        ? [ship ? s.noteShip : s.noteQuote, s.noteDelivered, s.noteHome]
+        : [rate ? s.notePickupTax : s.notePickupZero, s.notePermit, s.noteHome]
+      ).map(x => fill(x, { state: name, pct: pctText })).join(' ');
+      el.sms.href = 'sms:8475108947&body=' + encodeURIComponent(
+        fill(deliver ? s.smsDeliver : s.smsPickup, { title, stockPart, price: usd(price), zip: z, state: name, total }));
+      if (el.miniTotal) {
+        el.miniLbl.textContent = label;
+        el.miniTotal.textContent = total;
+        el.miniRate.textContent = el.where.textContent;
+        el.miniPlates.textContent = deliver ? (ship ? s.miniDeliver : s.miniQuote) : s.miniPickup;
+      }
+      drawRoute(st, name);
     };
     // Folded form (vehicle page on a phone): the summary repeats the total, the rate text and
     // the plates choice the block is using, so the folded figure never disagrees with the open one.
@@ -401,8 +554,24 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
       el.price.textContent = money(price);
       if (el.priceBig) el.priceBig.textContent = '$' + Math.round(price).toLocaleString('en-US');
       chiWrap.classList.toggle('hidden', r !== 'cook');
-      el.out.classList.toggle('hidden', r !== 'out');
+      const st = r === 'out' ? stateOf(z) : null;
+      const away = !!(st && st !== 'IL');
+      ilOnly.forEach(e => e.classList.toggle('hidden', away));
+      el.away.classList.toggle('hidden', !away);
+      el.note.classList.toggle('hidden', !away);
+      el.shipRow.classList.toggle('hidden', !away);
+      el.out.classList.toggle('hidden', r !== 'out' || away);
+      // A range is longer than one figure: one line, one size down, still under the price.
+      ['whitespace-nowrap', '!text-lg'].forEach(k => el.total.classList.toggle(k, away));
+      if (el.miniTotal) el.miniTotal.classList.toggle('whitespace-nowrap', away);
+      el.cta.textContent = r === 'out' ? s.ctaZip : s.ctaText;
+      el.totalLbl.textContent = s.rowTotal;
+      if (el.sub) el.sub.textContent = away ? s.subOut : s.sub;
+      if (el.miniLbl) el.miniLbl.textContent = s.rowTotal;
+      if (el.foldOut) el.foldOut.classList.toggle('hidden', !!r);
+      if (r) { try { localStorage.setItem('maxim_zip', z); } catch (e) { /* private mode */ } }
 
+      if (away) { renderAway(st, z, price, title, stockPart); return; }
       if (r === 'out') {
         el.where.textContent = '';
         el.rate.textContent = s.regions.out;
@@ -427,13 +596,13 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
         r ? fill(s.smsIn, { title, stockPart, price: '$' + Math.round(price).toLocaleString('en-US'), zip: z, total: money(total), plates: platesWord })
           : fill(s.smsDefault, { title, stockPart })
       );
-      if (r) { try { localStorage.setItem('maxim_zip', z); } catch (e) { /* private mode */ } }
       mirror(money(total), platesWord);
     }
 
     zipEl.addEventListener('input', render);
     chi.addEventListener('change', render);
     plateInputs.forEach(i => i.addEventListener('change', render));
+    howInputs.forEach(i => i.addEventListener('change', render));
     if (picker) {
       picker.addEventListener('change', () => {
         const o = picker.selectedOptions[0];
