@@ -4,6 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import VehicleCard from '../../components/VehicleCard.astro';
 import Icon from '../../components/Icon.astro';
+import DeliveryCallout from '../../components/DeliveryCallout.astro';
 import vehicles from '../../data/vehicles.json';
 import facts from '../../data/facts.json';
 
@@ -146,6 +147,7 @@ const driveChips = [
         <Icon name="sms" class="text-xl text-orange shrink-0" fill />
         <span><span class="font-extrabold text-navy">Nuestros autos se venden rápido</span> y el sitio se actualiza unas veces al día, así que un auto puede venderse antes de que baje su página. Llama o escribe al <a href="tel:8475108947" data-cta="body" data-cta-name="confirm_availability" class="font-bold text-navy underline underline-offset-2 whitespace-nowrap">(847) 510-8947</a> antes de venir y Jerry confirma que el auto que buscas sigue aquí.</span>
       </p>
+      <DeliveryCallout variant="line" lang="es" class="-mt-2 mb-1" />
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="vehicle-grid">
         {liveVehicles.map((v, i) => (
           <div
@@ -186,14 +188,8 @@ const driveChips = [
 
       <p class="text-sm text-gray-600 mt-4">* Pago estimado con 10% de enganche, 9.9% APR, plazo de 60 meses. Solo para fines ilustrativos. Los términos reales varían según el crédito.</p>
 
-      <!-- Entrega nacional: una sola vez, debajo de la cuadricula (R1-08). -->
-      <div class="mt-6 rounded-xl border border-navy/10 bg-navy/5 px-4 py-3 flex items-center gap-3">
-        <Icon name="local_shipping" class="text-xl text-navy" fill />
-        <p class="text-sm text-gray-700">
-          <span class="font-bold text-navy">¿No estás en el área?</span> Cualquiera de estos autos puede entregarse en tu puerta, en cualquier parte de EE.UU.
-          <a href={`${base}/es/compra-en-linea`} class="text-orange-ink font-bold hover:underline ml-1">Cómo funciona →</a>
-        </p>
-      </div>
+      <!-- Delivery band (Jerry, 2026-12-31): below the grid, reached from the line above it. -->
+      <DeliveryCallout variant="band" lang="es" class="mt-6" />
 
       <div id="no-results" class="hidden text-center py-20">
         <Icon name="search_off" class="text-6xl text-gray-300 mb-4" />

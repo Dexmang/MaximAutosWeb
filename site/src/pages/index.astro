@@ -6,6 +6,7 @@ import VehicleCard from '../components/VehicleCard.astro';
 import PriceBandNote from '../components/PriceBandNote.astro';
 import ReviewRotator from '../components/ReviewRotator.astro';
 import Icon from '../components/Icon.astro';
+import DeliveryCallout from '../components/DeliveryCallout.astro';
 import vehicles from '../data/vehicles.json';
 import reviews from '../data/reviews.json';
 import { heroName } from '../lib/hero-season';
@@ -184,7 +185,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
             it, so this note is not optional decoration. See PriceBandNote.astro, and
             the unpaired-segment-band rule in scripts/lint-copy.mjs which fails the build
             gate if the two ever get separated. */}
-        <PriceBandNote class="text-white mb-3 max-w-lg md:max-w-2xl" />
+        <PriceBandNote class="text-white mb-1 max-w-lg md:max-w-2xl" />
+        <DeliveryCallout variant="line" lang="en" onDark />
         <div class="flex flex-wrap gap-2 mt-3 mb-3">
           {/* These chips pointed at /inventory?price=under10k and ?body=SUV.
               Why they were repointed at the landing pages instead:
@@ -291,14 +293,8 @@ const offGoogleSources = [...new Set(heroReviews.filter(r => r.source !== 'Googl
           View All Inventory <Icon name="arrow_forward" />
         </a>
       </div>
-      <!-- Shipping callout -->
-      <div class="mt-8 flex items-center justify-center gap-3 bg-navy/5 border border-navy/10 rounded-xl px-6 py-4">
-        <Icon name="local_shipping" class="text-2xl text-navy shrink-0" fill />
-        <p class="text-sm text-gray-700">
-          <span class="font-bold text-navy">Rather buy from home?</span> Complete the entire purchase online, local or nationwide. Pick up or get it delivered.
-          <a href={`${base}/ship`} class="text-orange-ink font-bold hover:underline ml-1">How it works →</a>
-        </p>
-      </div>
+      <!-- Delivery band (Jerry, 2026-12-31): replaces the pale one line box. -->
+      <DeliveryCallout variant="band" lang="en" class="mt-8" />
     </div>
   </section>
 

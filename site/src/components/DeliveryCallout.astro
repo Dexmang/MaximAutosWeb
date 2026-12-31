@@ -1,0 +1,138 @@
+---
+/**
+ * DeliveryCallout  ::  the delivery message for buyers outside Illinois (Jerry, 2026-12-31).
+ *
+ *   line  one tappable line near the top of a page, jumps to the band (#delivery)
+ *   band  navy block: map, ZIP box that answers with the shipping estimate, a real Google
+ *         review from a buyer who had the car delivered, one orange button
+ *   card  one small line on an inventory card
+ *
+ * The ZIP is saved as maxim_zip, the key OtdEstimate reads, so every car page the visitor
+ * opens next already shows the delivered price. Shipping figures come from facts.outOfState;
+ * a state with no band says Jerry quotes it. Never type a shipping figure here.
+ * The review is an unbroken excerpt of a published Google review, English on both languages.
+ */
+import facts from '../data/facts.json';
+import zipStates from '../data/zip-states.json';
+import reviews from '../data/reviews.json';
+import Icon from './Icon.astro';
+
+interface Props { variant: 'line' | 'band' | 'card'; lang?: string; onDark?: boolean; class?: string }
+const { variant, lang = 'en', onDark = false, class: className = '' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const es = lang === 'es';
+const excerpt = 'despite being located in Atlanta, Georgia the car was efficiently delivered and taken care of meticulously.';
+const review = (reviews as any[]).find(r => r.source === 'Google' && r.text.includes(excerpt));
+const t = es ? {
+  lead: '¿Fuera de Illinois?', line: 'Te lo llevamos.', card: 'Entrega en todo EE.UU.',
+  kicker: 'Entrega en todo el país', head: 'Tu próximo auto, entregado en tu puerta.',
+  body: 'Escribe tu código postal y mira cuánto cuesta el envío. Después, cada auto te muestra su precio con entrega.',
+  zip: 'Tu código postal', go: 'Ver mi envío', how: 'Cómo funciona', howHref: `${base}/es/compra-en-linea`,
+  cars: 'Ver los autos', carsHref: `${base}/es/inventario`, by: 'reseña de Google',
+  ship: 'Envío a {state}: {lo} a {hi}, estimado.', quote: 'Envío a {state}: Jerry te da la cotización exacta.',
+  tax: 'Illinois no cobra impuesto de venta cuando entregamos el auto fuera del estado. Pagas el impuesto y registro de tu estado en casa.',
+  local: 'Estás en Illinois. Ven a verlo en Skokie, o abre un auto para ver tu costo total.',
+  bad: 'Escribe un código postal de 5 dígitos de EE.UU.',
+} : {
+  lead: 'Out of state?', line: 'We deliver to your door.', card: 'Delivery anywhere in the U.S.',
+  kicker: 'Nationwide delivery', head: 'Your next car, delivered to your door.',
+  body: 'Enter your ZIP to see what shipping costs. After that, every car shows you its delivered price.',
+  zip: 'Your ZIP code', go: 'See my shipping', how: 'How it works', howHref: `${base}/ship`,
+  cars: 'See the cars', carsHref: `${base}/inventory`, by: 'Google review',
+  ship: 'Shipping to {state}: {lo} to {hi}, estimated.', quote: 'Shipping to {state}: Jerry gives you the exact quote.',
+  tax: 'Illinois collects no sales tax when we deliver the car outside the state. You pay your own state tax and registration at home.',
+  local: 'You are in Illinois. Come see it in Skokie, or open any car for your out the door cost.',
+  bad: 'Enter a 5 digit U.S. ZIP code.',
+};
+const data = variant === 'band' ? JSON.stringify({
+  prefix: zipStates.prefix, ex: zipStates.ex, points: zipStates.points,
+  names: es ? { ...zipStates.names, ...zipStates.namesEs } : zipStates.names, shipping: facts.outOfState.shipping,
+  ship: t.ship, quote: t.quote, tax: t.tax, local: t.local, bad: t.bad,
+}).replace(/</g, '\\u003c') : '';
+---
+{variant === 'line' && (
+  <a href="#delivery" data-cta="body" data-cta-name="delivery_line"
+     class={`inline-flex items-center gap-2 min-h-[44px] text-sm font-semibold ${onDark ? 'text-white' : 'text-navy hover:text-orange-ink'} ${className}`}>
+    <Icon name="local_shipping" class="text-xl text-orange shrink-0" fill />
+    <span><span class="font-extrabold">{`${t.lead} `}</span><span class="underline underline-offset-2">{t.line}</span></span>
+  </a>
+)}
+{variant === 'card' && (
+  <p class={`flex items-center gap-1.5 text-xs font-semibold text-navy ${className}`}>
+    <Icon name="local_shipping" class="text-base text-orange shrink-0" fill />{t.card}
+  </p>
+)}
+{variant === 'band' && (
+  <section id="delivery" data-delivery class={`bg-navy text-white rounded-2xl overflow-hidden scroll-mt-36 ${className}`}>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 items-center p-5 sm:p-8">
+      <div class="min-w-0">
+        <p class="text-orange font-bold uppercase tracking-widest text-xs mb-2">{t.kicker}</p>
+        <h2 class="font-headline text-2xl md:text-3xl font-extrabold leading-tight">{t.head}</h2>
+        <p class="text-white/80 mt-2 leading-relaxed">{t.body}</p>
+        <form data-del-form class="mt-4 flex items-end gap-2" novalidate>
+          <label class="min-w-0 flex-1 sm:flex-none">
+            <span class="block text-sm font-semibold mb-1">{t.zip}</span>
+            <input data-del-zip type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="53704"
+                   class="w-full sm:w-36 h-12 rounded-xl px-3 text-lg font-bold text-navy bg-white border-0 placeholder:text-gray-400 placeholder:font-normal" />
+          </label>
+          <button type="submit" data-cta="body" data-cta-name="delivery_zip"
+                  class="h-12 px-5 rounded-xl bg-orange text-navy font-bold whitespace-nowrap hover:bg-orange-light transition-colors">{t.go}</button>
+        </form>
+        <div data-del-out role="status" class="hidden mt-3">
+          <p data-del-head class="text-lg font-extrabold"></p>
+          <p data-del-note class="text-sm text-white/80 mt-1"></p>
+        </div>
+        <p class="mt-3 flex flex-wrap gap-x-6 text-sm font-bold">
+          <a href={t.carsHref} data-cta="body" data-cta-name="delivery_cars" class="inline-flex items-center min-h-[44px] underline underline-offset-2">{t.cars}</a>
+          <a href={t.howHref} data-cta="body" data-cta-name="delivery_how" class="inline-flex items-center min-h-[44px] underline underline-offset-2">{t.how}</a>
+        </p>
+      </div>
+      <div class="min-w-0">
+        <div class="relative" aria-hidden="true">
+          <img src={`${base}/brand/us-map.svg`} alt="" width="1016" height="600" loading="lazy" class="w-full h-auto opacity-30" />
+          <svg data-del-map viewBox="-58 8 1016 600" class="absolute inset-0 w-full h-full"></svg>
+        </div>
+        {review && (
+          <blockquote class="mt-3 border-l-4 border-orange pl-4">
+            <p lang="en" class="text-base font-semibold leading-snug">"...{excerpt}"</p>
+            <footer class="text-sm text-white/80 mt-1">{`${review.name} · ${'★'.repeat(review.rating)} ${t.by}`}</footer>
+          </blockquote>
+        )}
+      </div>
+    </div>
+    <script type="application/json" data-del-data set:html={data} />
+  </section>
+)}
+<script>
+  document.querySelectorAll('[data-delivery]').forEach(root => {
+    const q = (s: string) => root.querySelector(s) as any;
+    const d = JSON.parse(q('[data-del-data]').textContent);
+    const map = q('[data-del-map]'), zip = q('[data-del-zip]'), out = q('[data-del-out]');
+    // Skokie on the same Albers grid as us-map.svg (OtdEstimate uses the same point).
+    const [sx, sy] = [636, 223];
+    const draw = (list: string[]) => {
+      map.innerHTML = list.filter(s => d.points[s]).map(s => {
+        const [x, y] = d.points[s];
+        return `<path d="M${sx} ${sy}Q${(sx + x) / 2} ${Math.min(sy, y) - 40} ${x} ${y}" fill="none" stroke="#f08010" stroke-width="5" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="10" fill="#f08010" stroke="#fff" stroke-width="3"/>`;
+      }).join('') + `<circle cx="${sx}" cy="${sy}" r="13" fill="#fff" stroke="#f08010" stroke-width="6"/>`;
+    };
+    const all = ['WA', 'CA', 'CO', 'TX', 'FL', 'GA', 'NY', 'MN', 'NE'];
+    const usd = (n: number) => '$' + n.toLocaleString('en-US');
+    const show = (loud: boolean) => {
+      const z = zip.value.replace(/\D/g, '');
+      const st = z.length === 5 ? d.ex[z] || d.prefix[z.slice(0, 3)] : null;
+      if (!st && !loud) return;
+      const band = st && d.shipping[st];
+      const fill = (s: string) => s.replace('{state}', d.names[st]).replace('{lo}', band && usd(band[0])).replace('{hi}', band && usd(band[1]));
+      q('[data-del-head]').textContent = !st ? d.bad : st === 'IL' ? d.local : fill(band ? d.ship : d.quote);
+      q('[data-del-note]').textContent = st && st !== 'IL' ? d.tax : '';
+      out.classList.remove('hidden');
+      draw(st && st !== 'IL' && d.points[st] ? [st] : st === 'IL' ? [] : all);
+      if (st) try { localStorage.setItem('maxim_zip', z); } catch (e) { /* private mode */ }
+    };
+    draw(all);
+    try { zip.value = localStorage.getItem('maxim_zip') || ''; } catch (e) { /* private mode */ }
+    if (zip.value) show(false);
+    q('[data-del-form]').addEventListener('submit', (e: Event) => { e.preventDefault(); show(true); });
+  });
+</script>
