@@ -49,7 +49,8 @@ const resolvedDescription = description ?? defaultDescription;
 
 const trust = isSpanish
   ? {
-      heading: 'Por qué confían en nosotros',
+      shipping: 'Envío a Todo EE.UU.',
+      shippingHref: `${base}/es/compra-en-linea#delivery`,
       protection: 'Inspeccionado y Documentado',
       protectionDetail: 'CARFAX Gratis',
       protectionHref: `${base}/es/sobre-nosotros`,
@@ -63,7 +64,8 @@ const trust = isSpanish
       pricingHref: `${base}/es/sin-cargos-de-dealer`,
     }
   : {
-      heading: 'Why Buyers Trust Us',
+      shipping: 'We Ship Nationwide',
+      shippingHref: `${base}/ship#delivery`,
       protection: 'Inspected & Documented',
       protectionDetail: 'Free CARFAX',
       protectionHref: `${base}/about`,
@@ -349,7 +351,10 @@ const fontPreloads: string[] = selfFonts ? ((fontsData as any).preload || []) : 
       <div class="max-w-7xl mx-auto px-4">
         <TrustPair variant="strip" lang={lang} class="lg:hidden" />
         <div class="hidden lg:flex flex-wrap items-center gap-x-3 gap-y-1 py-2 text-xs">
-          <span class="font-bold uppercase tracking-widest">{trust.heading}</span>
+          <a href={trust.shippingHref} data-cta="strip" data-cta-name="ship_nationwide" class="flex items-center gap-1.5 text-sm hover:underline">
+            <Icon name="local_shipping" class="text-base" fill />
+            <span class="font-extrabold">{trust.shipping}</span>
+          </a>
           <span class="opacity-40" aria-hidden="true">|</span>
           <a href={trust.pricingHref} class="flex items-center gap-1 hover:underline">
             <Icon name="sell" class="text-sm" fill />
