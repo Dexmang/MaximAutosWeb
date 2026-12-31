@@ -564,6 +564,9 @@ const defaultSms = t.smsDefault.replace('{title}', title).replace('{stockPart}',
       // A range is longer than one figure: one line, one size down, still under the price.
       ['whitespace-nowrap', '!text-lg'].forEach(k => el.total.classList.toggle(k, away));
       if (el.miniTotal) el.miniTotal.classList.toggle('whitespace-nowrap', away);
+      // Too narrow for both (desktop sidebar): the figure drops under its label.
+      ['flex-wrap', 'gap-y-0'].forEach(k => el.total.parentElement.classList.toggle(k, away));
+      el.total.classList.toggle('ml-auto', away);
       el.cta.textContent = r === 'out' ? s.ctaZip : s.ctaText;
       el.totalLbl.textContent = s.rowTotal;
       if (el.sub) el.sub.textContent = away ? s.subOut : s.sub;
